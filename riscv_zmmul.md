@@ -1,0 +1,12 @@
+# Extension: `Zmmul`
+
+*   Branch: [`riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/riscv-zmmul)
+*   Tracking PR: [#19 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/19)
+*   Mailing List:
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121685.html) (2022-07-09)
+    *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-July/121791.html) (2022-07-13)
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-July/121810.html) (2022-07-14)
+
+# Feature Description
+
+This branch implements `Zmmul` recently ratified extension from [latest master branch of riscv-isa-manual](https://github.com/riscv/riscv-isa-manual/tree/master) ([commit `f518c25`](https://github.com/riscv/riscv-isa-manual/commit/f518c259c008f926eba4aba67804f62531b6e94b)).

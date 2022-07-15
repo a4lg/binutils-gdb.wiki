@@ -1,0 +1,33 @@
+For ongoing work, see [Patch Queue](./Patch-Queue).
+
+# For 2.39
+
+## Merged
+
+*   [QUICK fix on Li's `Zhinx` implementation](./riscv_zhinx_quick_fix) (all functional part)
+*   [Combined floating point enhancements](./riscv_float_combined) (only partially)
+*   [Extension: Privileged Arch 1.12 and More CSRs](./riscv_priv_arch_1.12_csrs) (only Privileged Architecture 1.12 CSRs are merged)
+*   [Extension: `Smstateen`, `Sscofpmf` and `Sstc` CSRs](./riscv_s_exts_csrs) (with additional CSR feature gate handling)
+*   [Extension: `Zicbom`, `Zicbop` and `Zicboz`](./riscv_CMOs_with_paren)
+*   [Extension: version of `Zihintpause`](./riscv_zihintpause_ver)
+*   [Extension Handling: Fix canonical extension order (`K` and `J`)](./riscv_ext_order_kj)
+*   [Extension Handling: Canonical ordering of `H`](./riscv_h_canonical)
+*   [Fix: Fix mask for some `fcvt` instructions](./riscv_fix_fcvt_mask)
+*   [Fix: Make ISA parser stricter (with code clarity improvement)](./riscv_isa_parser_stricter) (strict parser was based on my misunderstandings but small optimization is merged)
+*   [Fix: Remove RV128-only `fmv` instructions](./riscv_fmv_rv128)
+*   [Fix: `RV32Q` conflict no longer exists](./riscv_ext_rv32q_fix)
+*   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (RISC-V portion is merged)
+*   [I18N: Enablement on error messages (required extension names)](./riscv_ext_i18n_prepare)
+
+## Rejected
+
+*   [Fix: Make ISA parser stricter (with code clarity improvement)](./riscv_isa_parser_stricter) (main portion is rejected because it was based on my misunderstandings)
+
+# For 2.40
+
+## Withdrawn
+
+*   [Disassembler: Fix `zip`/`unzip` on disassembler](./riscv_dis_rv32_zip)  
+    (superseded by [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias))
+*   [Disassembler: Rounding mode on widening instructions](./riscv_dis_float_rounding_widening)  
+    (superseded by [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings))

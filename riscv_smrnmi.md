@@ -1,0 +1,10 @@
+# Draft Extension: `Smrnmi`
+
+*   Branch: [`riscv-smrnmi`](https://github.com/a4lg/binutils-gdb/tree/riscv-smrnmi)
+*   Tracking PR: [#13 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/13)
+*   Mailing List:
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121689.html) (2022-07-09)
+
+# Feature Description
+
+This branch implements `Smrnmi` draft extension from [RNMI draft PR (v0.4) from riscv-isa-manual](https://github.com/riscv/riscv-isa-manual/pull/766).

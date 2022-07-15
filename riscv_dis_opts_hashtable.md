@@ -1,0 +1,28 @@
+# Disassembler: Use faster hash table
+
+*   Branch: [`riscv-dis-opts-hashtable`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-hashtable)
+*   Tracking PR: [#4 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/4)
+*   Mailing List:
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121672.html) (2022-07-09)
+
+# Conflicts With
+
+*   Pending: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)  
+    It also changes the core disassembler.
+*   Pending (RFC): [Disassembler: Check shift amount against XLEN (disassembler)](./riscv_dis_shift_xlen)  
+    It also changes the core disassembler.
+
+# Feature Description
+
+This patchset intends to improve performance on disassembling RISC-V code (which may possibly contain invalid data).  It replaces `riscv_hash` (on `opcodes/riscv-dis.c`) with much faster data structure: sorted and partitioned hash table.
+
+This is a technique actually used on SPARC architecture (`opcodes/sparc-dis.c`) and I simplified the algorithm even further. Unlike SPARC, RISC-V hashed opcode table is not a table to linked lists, it's just a table, pointing "start" elements of the sorted opcode list (sorted by hash code) and a global tail.
+
+I benchmarked some of the programs and I measure somewhat between 2-10% performance increase while disassembling code section of RISC-V ELF files (`objdump -d $FILE`).  That is not significant but not bad for such a small modification (with about 11KB heap memory allocation on 64-bit environment).
+
+This is not the end.  This structure significantly improves plain binary file handling (on objdump, `objdump -b binary -m riscv:rv[32|64] -D $FILE`).  I tested on a big vmlinux image with debug symbols and I got over 50% performance improvements.  This is due to the fact that, disassembling about one quarter of invalid "instruction" words required iterating over one thousand opcode entries (348 or more being vector instructions with OP-V, that can be easily skipped with this new data structure).
+
+# Other Fixes
+
+*   Matching/printing phase is splitted (just like [`riscv-dis-generics`](./riscv_dis_generics))
+*   `Zfinx` with `-M numeric` generates correct disassembly (just like [`riscv-float-combined`](./riscv_float_combined))
