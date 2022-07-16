@@ -107,6 +107,8 @@ On disassembling linked RISC-V ELF files using `objdump`, performance improvemen
 
 This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 
+TODO: `PATCH 1/7` is slightly changed since the last benchmark.  Although the performance impact of this modification is marginal (almost zero), rerun the benchmark before submission.
+
 ## `objdump` (near regular cases)
 
 | Program                          | Improvements    |
