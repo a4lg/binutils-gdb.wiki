@@ -12,6 +12,12 @@
 *   Pending (RFC): [Disassembler: Check shift amount against XLEN (disassembler)](./riscv_dis_shift_xlen)  
     It also changes the core disassembler.
 
+# Project: Disassembler Performance Improvements
+
+1.  (You are here) Disassembler: Use faster hash table
+2.  [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
+3.  [Disassembler: Cache instruction class support](./riscv_dis_opts_cache_support)
+
 # Feature Description
 
 This patchset intends to improve performance on disassembling RISC-V code (which may possibly contain invalid data).  It replaces `riscv_hash` (on `opcodes/riscv-dis.c`) with much faster data structure: sorted and partitioned hash table.

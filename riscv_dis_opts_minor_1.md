@@ -10,6 +10,12 @@
 
 *   [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)  
 
+# Project: Disassembler Performance Improvements
+
+1.  [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
+2.  (You are here) Disassembler: Minor optimizations (batch 1)
+3.  [Disassembler: Cache instruction class support](./riscv_dis_opts_cache_support)
+
 # Feature Description
 
 This patchset intends to organize the core disassembler for minor optimizations (contained in this patchset), future optimizations with bigger performance improvements and clarity.

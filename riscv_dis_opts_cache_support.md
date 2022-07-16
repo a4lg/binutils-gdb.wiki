@@ -11,6 +11,12 @@
 *   [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
     *   Requires: [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
 
+# Project: Disassembler Performance Improvements
+
+1.  [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
+2.  [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
+3.  (You are here) Disassembler: Cache instruction class support
+
 # Feature Description
 
 As I mentioned in [the previous patchset](./riscv_dis_opts_minor_1), calling `riscv_subset_supports` repeatedly harms the performance in a measurable way (about 3-13% in total).
