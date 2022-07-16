@@ -33,13 +33,13 @@ On disassembling linked RISC-V ELF files using `objdump`, performance improvemen
 
 ## `objdump` (ELF)
 
-| Program                          | Improvements    |
-|:-------------------------------- | ---------------:|
-| Busybox 1.35.1 (`RV64GC`)        |      17.5-19.8% |
-| OpenSBI 1.1 (generic `fw_*.elf`) |      18.2-19.1% |
-| Linux kernel 5.18 (`vmlinux`)    |      15.6-16.7% |
-| Linux kernel 5.18 (`vmlinux.o`)  |        0.4-6.7% |
-| glibc (`libc.so.6`)              |      15.1-18.9% |
+| Program                          | Improvements    | Notes              |
+|:-------------------------------- | ---------------:| ------------------ |
+| Busybox 1.35.1 (`RV64GC`)        |      17.5-19.8% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |      18.2-19.1% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |      15.6-16.7% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |        0.4-6.7% | Not finally linked |
+| glibc (`libc.so.6`)              |      15.1-18.9% |                    |
 
 ## `objdump` (ELF-based archive)
 
