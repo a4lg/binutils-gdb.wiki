@@ -84,10 +84,9 @@ To support this behavior, I added `~` special operand modifier.  Any fields afte
 
 On `FENCE.I`, non-zero *rd* and *rs1* are ignored and printed as a `fence.i` instruction.
 
-On `FENCE`, (TODO: confirmation required for `fence.tso`)
+On `FENCE`,
 
-*   Print `fence.tso` as a `fence.tso` instruction (`fence.tso` should have a mask of `0xffffffff` as per latest [riscv-opcodes](https://github.com/riscv/riscv-opcodes) and [riscv-isa-manual](https://github.com/riscv/riscv-isa-manual)).
-*   If not,
-    *   Non-zero *rd*, non-zero *rs1* are ignored.
-    *   Reserved *fm+pred+succ* combinations are considered regular fence (*fm* is ignored but *pred* and *succ* are respected).
-    *   Printed as a `fence` instruction with two operands.
+*   Non-zero *rd*, non-zero *rs1* are ignored.
+*   Reserved *fm+pred+succ* combinations are considered regular fence (*fm* is ignored but *pred* and *succ* are respected).
+*   Print reserved `fence.tso` as a `fence.tso` instruction (with no operands).
+*   Print reserved `fence` as a `fence` instruction with two operands.
