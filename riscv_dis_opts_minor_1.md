@@ -117,7 +117,7 @@ This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 | Random files (`/dev/urandom`)    |     2.7-3.4% |
 | 1M (1048576) CSR instructions    |        72.1% |
 
-## `gdb`: near all code region of `disas`
+## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements    |
 |:------------------------------------------------ | ---------------:|

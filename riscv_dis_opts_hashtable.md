@@ -56,7 +56,7 @@ On disassembling linked RISC-V ELF files using `objdump`, performance improvemen
 | Random files (`/dev/urandom`)    |      96.0-97.9% |
 | 1M (1048576) CSR instructions    |          104.5% |
 
-## `gdb`: near all code region of `disas`
+## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements    |
 |:------------------------------------------------ | ---------------:|

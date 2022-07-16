@@ -42,7 +42,7 @@ This is relative to [the previous optimization](./riscv_dis_opts_minor_1).
 | Random files (`/dev/urandom`)    |     7.4-7.9% |
 | 1M (1048576) CSR instructions    |        34.8% |
 
-## `gdb`: near all code region of `disas`
+## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements    |
 |:------------------------------------------------ | ---------------:|
