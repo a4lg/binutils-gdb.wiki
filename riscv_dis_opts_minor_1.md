@@ -19,7 +19,7 @@ There are some big performance improvements on certain circumstances but they ar
 It will be a prerequisite of upcoming core disassembler changes:
 
 *   [RV32E disassembler support](./riscv_dis_rv32e)
-*   [Further optimization (another 4-8% performance boost)](./riscv_dis_opts_cache_support)
+*   [Further optimization (another 6-8% performance boost)](./riscv_dis_opts_cache_support)
 *   *Upcoming RFC PATCH v3:* [`arch` disassembler option](./riscv_dis_arch)
 
 ## 1a. New state initialization functions with minimized calls (`PATCH 1/7`)
