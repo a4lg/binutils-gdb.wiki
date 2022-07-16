@@ -96,7 +96,7 @@ So, I replaced `init_csr` with a file scope static variable `is_init_csr` and re
 
 On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 2-6%.  Not bad for simple changes.
 
-This is relative to [the previous optimization](./riscv_dis_hashtable).
+This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 
 ## `objdump` (near regular cases)
 
