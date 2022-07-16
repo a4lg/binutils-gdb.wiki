@@ -26,3 +26,40 @@ This is not the end.  This structure significantly improves plain binary file ha
 
 *   Matching/printing phase is splitted (just like [`riscv-dis-generics`](./riscv_dis_generics))
 *   `Zfinx` with `-M numeric` generates correct disassembly (just like [`riscv-float-combined`](./riscv_float_combined))
+
+# Performance Improvements
+
+On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 15-20%.  Pretty good for such a simple change.
+
+## `objdump` (ELF)
+
+| Program                          | Improvements    |
+|:-------------------------------- | ---------------:|
+| Busybox 1.35.1 (`RV64GC`)        |      17.5-19.8% |
+| OpenSBI 1.1 (generic `fw_*.elf`) |      18.2-19.1% |
+| Linux kernel 5.18 (`vmlinux`)    |      15.6-16.7% |
+| Linux kernel 5.18 (`vmlinux.o`)  |        0.4-6.7% |
+| glibc (`libc.so.6`)              |      15.1-18.9% |
+
+## `objdump` (ELF-based archive)
+
+| Program                          | Improvements    |
+|:-------------------------------- | ---------------:|
+| glibc (`libc.a`)                 |        1.5-1.9% |
+| newlib (`libc.a`)                |        0.7-3.9% |
+
+## `objdump` (binary)
+
+| Program                          | Improvements    |
+|:-------------------------------- | ---------------:|
+| Linux kernel 5.18 (`vmlinux`)    |      70.9-92.7% |
+| Random files (`/dev/urandom`)    |      96.0-97.9% |
+| 1M (1048576) CSR instructions    |          104.5% |
+
+## `gdb`: near all code region of `disas`
+
+| Program                                          | Improvements    |
+|:------------------------------------------------ | ---------------:|
+| Linux kernel 5.18 (`vmlinux`) with debug info    |            0.9% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |            2.1% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |        2.2-3.4% |
