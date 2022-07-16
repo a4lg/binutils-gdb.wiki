@@ -10,8 +10,10 @@
 
 *   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)  
     This is mutually exclusive idea of fixing shift amount issue.
+*   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)  
+    It also touches the same location. Merging is easy (this patch takes precedence).
 
-It doesn't conflict with other patches unlike Idea 1.
+Unlike idea 1, conflicts are minimal.
 
 # Issue Solved
 

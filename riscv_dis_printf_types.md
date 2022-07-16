@@ -5,6 +5,11 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121790.html) (2022-07-13)
 
+# Conflicts With
+
+*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)  
+    It also touches the same location.
+
 # Issue Solved
 
 On `printf`-like functions, `%x` requires `unsigned`, not `int`.
