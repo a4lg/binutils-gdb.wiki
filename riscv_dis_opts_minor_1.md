@@ -109,12 +109,12 @@ This is relative to [the previous optimization](./riscv_dis_hashtable).
 | glibc (`libc.so.6`)              |        3.1-3.5% |
 | glibc (`libc.a`)                 |     (-1.0)-0.2% |
 | newlib (`libc.a`)                |  (-2.1)-(-0.5)% |
-| Random files (`/dev/urandom`)    |        2.7-3.4% |
 
-## `objdump` (special case)
+## `objdump` (special cases)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
+| Random files (`/dev/urandom`)    |     2.7-3.4% |
 | 1M (1048576) CSR instructions    |        72.1% |
 
 ## `gdb`: near all code region of `disas`

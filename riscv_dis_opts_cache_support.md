@@ -34,12 +34,12 @@ This is relative to [the previous optimization](./riscv_dis_opts_minor_1).
 | glibc (`libc.so.6`)              |        6.3-6.9% |
 | glibc (`libc.a`)                 |  (-0.8)-(-0.4)% |
 | newlib (`libc.a`)                |     (-0.6)-1.2% |
-| Random files (`/dev/urandom`)    |        7.4-7.9% |
 
-## `objdump` (special case)
+## `objdump` (special cases)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
+| Random files (`/dev/urandom`)    |     7.4-7.9% |
 | 1M (1048576) CSR instructions    |        34.8% |
 
 ## `gdb`: near all code region of `disas`
