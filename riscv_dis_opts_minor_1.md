@@ -34,6 +34,7 @@ Current disassembler repeatedly checks current state per instruction:
 
 *   Whether `riscv_gpr_names` is initialized to a non-`NULL` value
 *   Whether the `Zfinx` extension is available
+*   Whether the hash table is initialized
 
 ... but they are not frequently changed.
 
@@ -47,6 +48,8 @@ Note that only a small part of per-instruction calls to `riscv_subset_supports` 
 *   Not initialized with disassembler options (in the first `print_insn_riscv` function call).
 
 We can safely initialize default disassembler options prior to the `print_insn_riscv` function call and this per-instruction checking of `riscv_gpr_names` can be safely removed.
+
+Whether the opcode hash table (both [optimized one](./riscv_dis_opts_hashtable) and old one) is initialized is checked per-instruction but can be replaced, too.  For now, first time initialization is sufficient.
 
 Instead, this patchset adds two new functions:
 
