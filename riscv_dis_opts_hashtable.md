@@ -26,7 +26,7 @@ This patchset intends to improve performance on disassembling RISC-V code (which
 
 This is a technique actually used on SPARC architecture (`opcodes/sparc-dis.c`) and I simplified the algorithm even further. Unlike SPARC, RISC-V hashed opcode table is not a table to linked lists, it's just a table, pointing "start" elements of the sorted opcode list (sorted by hash code) and a global tail.
 
-I benchmarked some of the programs and I measure somewhat between 14-20% performance increase while disassembling code section of RISC-V ELF files (`objdump -d $FILE`).  That is not significant but not bad for such a small modification (with about 11KB heap memory allocation on 64-bit environment).
+I benchmarked some of the programs and I measure somewhat between 14-20% performance increase while disassembling code section of RISC-V ELF files (`objdump -d $FILE`).  That is on the border of significance and pretty nice for such a small modification (with about 11KB heap memory allocation on 64-bit environment).
 
 This is not the end.  This structure significantly improves plain binary file handling (on objdump, `objdump -b binary -m riscv:rv[32|64] -D $FILE`).  I tested on a big vmlinux image with debug symbols and I got over 50% performance improvements.  This is due to the fact that, disassembling about one quarter of invalid "instruction" words required iterating over one thousand opcode entries (348 or more being vector instructions with OP-V, that can be easily skipped with this new data structure).
 
