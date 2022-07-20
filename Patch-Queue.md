@@ -9,7 +9,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
     *   Waiting for Parent Merge: [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
         *   Waiting for Parent Merge: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
         *   Waiting for Parent Merge: [Disassembler: Add `arch` disassembler option](./riscv_dis_arch)
-        *   Waiting for Parent Merge: [Disassembler: Make ELF `priv-spec` overridable](./riscv_dis_priv_spec.md)
+        *   Waiting for Parent Merge: [Disassembler: Make ELF `priv-spec` overridable](./riscv_dis_priv_spec)
         *   Waiting for Parent Merge: [Disassembler: Cache instruction class support](./riscv_dis_opts_cache_support)
     *   Waiting for Parent Merge: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   [Disassembler: Use `xlen` on `ADDIW` address sequence](./riscv_dis_use_xlen_on_addr_addiw)
