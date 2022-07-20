@@ -25,35 +25,40 @@ As a simple solution, this patch now caches instruction class support as a `sign
 
 # Performance Improvements
 
-On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 6-8%.  Not bad for a simple change.
+On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 5-8%.  Not bad for a simple change.
 
 This is relative to [the previous optimization](./riscv_dis_opts_minor_1).
 
-TODO: [`PATCH 1/7` of `riscv-dis-opts-minor-1`](./riscv_dis_opts_minor_1) is slightly changed since the last benchmark.  Although the performance impact of this modification is marginal (almost zero), rerun the benchmark before submission.
+## `objdump` (ELF)
 
-## `objdump` (near regular cases)
+| Program                          | Improvements | Notes              |
+|:-------------------------------- | ------------:| ------------------ |
+| Busybox 1.35.1 (`RV64GC`)        |     6.0-6.9% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |     4.6-8.0% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |     5.3-6.1% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |  (-0.5)-2.2% | Not finally linked |
+| glibc (`libc.so.6`)              |     5.6-6.9% |                    |
 
-| Program                          | Improvements    |
-|:-------------------------------- | ---------------:|
-| Busybox 1.35.1 (`RV64GC`)        |        6.3-6.9% |
-| OpenSBI 1.1 (generic `fw_*.elf`) |        5.8-7.4% |
-| Linux kernel 5.18 (`vmlinux`)    |        6.0-7.5% |
-| Linux kernel 5.18 (`vmlinux.o`)  |     (-1.5)-2.4% |
-| glibc (`libc.so.6`)              |        6.3-6.9% |
-| glibc (`libc.a`)                 |  (-0.8)-(-0.4)% |
-| newlib (`libc.a`)                |     (-0.6)-1.2% |
-
-## `objdump` (special cases)
+## `objdump` (ELF-based archive)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| Random files (`/dev/urandom`)    |     7.4-7.9% |
-| 1M (1048576) CSR instructions    |        34.8% |
+| glibc (`libc.a`)                 |     0.1-0.6% |
+| newlib (`libc.a`)                |     0.7-2.0% |
+
+## `objdump` (binary)
+
+| Program                          | Improvements |
+|:-------------------------------- | ------------:|
+| Linux kernel 5.18 (`vmlinux`)    |     7.9-9.4% |
+| Random files (`/dev/urandom`)    |     8.2-9.3% |
+| 1M (1048576) CSR instructions    |        40.4% |
 
 ## `gdb`: `disas` of near all code region
 
-| Program                                          | Improvements    |
-|:------------------------------------------------ | ---------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |            0.8% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |            1.3% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |        0.4-5.8% |
+| Program                                          | Improvements |
+|:------------------------------------------------ | ------------:|
+| Linux kernel 5.18 (`vmlinux`) with debug info    |         1.0% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |         1.3% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |     1.1-3.5% |
+| 1M (1048576) CSR instructions (ELF)              |         7.8% |

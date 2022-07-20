@@ -25,7 +25,7 @@ There are some big performance improvements on certain circumstances but they ar
 It will be a prerequisite of upcoming core disassembler changes:
 
 *   [RV32E disassembler support](./riscv_dis_rv32e)
-*   [Further optimization (another 6-8% performance boost)](./riscv_dis_opts_cache_support)
+*   [Further optimization (another 5-8% performance boost)](./riscv_dis_opts_cache_support)
 *   *Upcoming RFC PATCH v3:* [`arch` disassembler option](./riscv_dis_arch)
 
 ## 1a. New state initialization functions with minimized calls (`PATCH 1/7`)
@@ -103,35 +103,40 @@ So, I replaced `init_csr` with a file scope static variable `is_init_csr` and re
 
 # Performance Improvements
 
-On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 2-6%.  Not bad for simple changes.
+On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 4-8%.  Not bad for simple changes.
 
 This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 
-TODO: `PATCH 1/7` is slightly changed since the last benchmark.  Although the performance impact of this modification is marginal (almost zero), rerun the benchmark before submission.
+## `objdump` (ELF)
 
-## `objdump` (near regular cases)
+| Program                          | Improvements | Notes              |
+|:-------------------------------- | ------------:| ------------------ |
+| Busybox 1.35.1 (`RV64GC`)        |     4.6-5.5% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |     6.9-7.7% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |     4.5-4.9% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |  (-0.3)-1.8% | Not finally linked |
+| glibc (`libc.so.6`)              |     4.2-5.1% |                    |
 
-| Program                          | Improvements    |
-|:-------------------------------- | ---------------:|
-| Busybox 1.35.1 (`RV64GC`)        |        3.2-3.7% |
-| OpenSBI 1.1 (generic `fw_*.elf`) |        4.9-5.6% |
-| Linux kernel 5.18 (`vmlinux`)    |        2.7-4.1% |
-| Linux kernel 5.18 (`vmlinux.o`)  |     (-1.2)-1.0% |
-| glibc (`libc.so.6`)              |        3.1-3.5% |
-| glibc (`libc.a`)                 |     (-1.0)-0.2% |
-| newlib (`libc.a`)                |  (-2.1)-(-0.5)% |
-
-## `objdump` (special cases)
+## `objdump` (ELF-based archive)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| Random files (`/dev/urandom`)    |     2.7-3.4% |
-| 1M (1048576) CSR instructions    |        72.1% |
+| glibc (`libc.a`)                 |  (-0.1)-0.2% |
+| newlib (`libc.a`)                |     0.9-2.7% |
+
+## `objdump` (binary)
+
+| Program                          | Improvements |
+|:-------------------------------- | ------------:|
+| Linux kernel 5.18 (`vmlinux`)    |     5.3-6.3% |
+| Random files (`/dev/urandom`)    |     5.1-6.1% |
+| 1M (1048576) CSR instructions    |        73.1% |
 
 ## `gdb`: `disas` of near all code region
 
-| Program                                          | Improvements    |
-|:------------------------------------------------ | ---------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |           27.6% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |           83.4% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |      57.4-61.4% |
+| Program                                          | Improvements |
+|:------------------------------------------------ | ------------:|
+| Linux kernel 5.18 (`vmlinux`) with debug info    |        27.3% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |        83.0% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |   65.6-67.4% |
+| 1M (1048576) CSR instructions (ELF)              |       131.8% |
