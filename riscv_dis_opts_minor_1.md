@@ -10,7 +10,9 @@
 
 *   [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)  
 
-# Project: Disassembler Performance Improvements
+# [Project: Disassembler Performance Improvements](./proj_dis_perf_improvements_1)
+
+Aggregate performance benchmark should be available [here](./proj_dis_perf_improvements_1).
 
 1.  [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
 2.  (You are here) Disassembler: Minor optimizations (batch 1)

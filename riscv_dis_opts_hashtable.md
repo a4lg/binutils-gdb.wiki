@@ -12,7 +12,9 @@
 *   Pending (RFC): [Disassembler: Check shift amount against XLEN (disassembler)](./riscv_dis_shift_xlen)  
     It also changes the core disassembler.
 
-# Project: Disassembler Performance Improvements
+# [Project: Disassembler Performance Improvements](./proj_dis_perf_improvements_1)
+
+Aggregate performance benchmark should be available [here](./proj_dis_perf_improvements_1).
 
 1.  (You are here) Disassembler: Use faster hash table
 2.  [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
