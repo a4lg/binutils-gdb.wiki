@@ -4,6 +4,15 @@
 2.  [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
 3.  [Disassembler: Cache instruction class support](./riscv_dis_opts_cache_support)
 
+# Benchmarking System
+
+This benchmark is performed on:
+
+*   Ubuntu 22.04 LTS
+*   AMD Ryzen 5 PRO 5650G processor.
+
+In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; although the processor has 12 hardware threads, `-j12` just slowed the benchmark).
+
 # Aggregate Performance Improvements
 
 On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this project is about 26-35%.  Isn't it nice to have?
