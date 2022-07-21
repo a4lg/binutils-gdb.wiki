@@ -37,40 +37,63 @@ This is not the end.  This structure significantly improves plain binary file ha
 
 # Performance Improvements
 
-On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 14-20%.  Pretty good for such a simple change.
+On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is usually about 14-20%.  Pretty good for such a simple change.
 
-This is relative to the latest master (commit `76e4fa70e79`; when benchmarked on 2022-07-19).
+This is relative to the latest master (commit `1bc99604e84`).
 
 ## `objdump` (ELF)
 
 | Program                          | Improvements | Notes              |
 |:-------------------------------- | ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |   17.5-20.0% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |   17.0-19.2% |                    |
-| Linux kernel 5.18 (`vmlinux`)    |   15.2-15.9% |                    |
-| Linux kernel 5.18 (`vmlinux.o`)  |     0.5-6.9% | Not finally linked |
-| glibc (`libc.so.6`)              |   13.8-18.9% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |   15.8-19.4% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |   22.8-23.0% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |   14.6-15.8% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |     0.3-6.5% | Not finally linked |
+| glibc (`libc.so.6`)              |   14.3-17.9% |                    |
 
 ## `objdump` (ELF-based archive)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| glibc (`libc.a`)                 |     1.6-2.0% |
-| newlib (`libc.a`)                |     0.7-4.1% |
+| glibc (`libc.a`)                 |     1.1-1.7% |
+| newlib (`libc.a`)                |     0.1-3.6% |
 
 ## `objdump` (binary)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| Linux kernel 5.18 (`vmlinux`)    |   69.5-89.0% |
-| Random files (`/dev/urandom`)    |   94.3-95.3% |
-| 1M (1048576) CSR instructions    |       103.8% |
+| Linux kernel 5.18 (`vmlinux`)    |   69.4-90.2% |
+| Random files (`/dev/urandom`)    |   92.6-95.7% |
+| 1M (1048576) CSR instructions    |       104.2% |
 
 ## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements |
 |:------------------------------------------------ | ------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |         1.5% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |         2.5% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |     3.0-3.7% |
-| 1M (1048576) CSR instructions (ELF)              |        24.9% |
+| Linux kernel 5.18 (`vmlinux`) with debug info    |         1.3% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |         1.9% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |     3.0-3.2% |
+| 1M (1048576) CSR instructions (ELF)              |        27.4% |
+
+## Batch: `objdump` on Linux distribution
+
+### Serial Run: All `/usr/bin` Programs
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |        15.1% |
+| Debian unstable (as of 2022-07-20)             |  269 |        15.3% |
+
+### Parallel Run: Top 100 in Size (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |         7.5% |
+| Debian unstable (as of 2022-07-20)             |  100 |         1.3% |
+
+### Parallel Run: All (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         7.0% |
+| Debian unstable (as of 2022-07-20)             |  946 |         2.4% |

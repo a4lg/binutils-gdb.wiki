@@ -27,7 +27,7 @@ As a simple solution, this patch now caches instruction class support as a `sign
 
 # Performance Improvements
 
-On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 5-8%.  Not bad for a simple change.
+On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 5-6%.  Not bad for a simple change.
 
 This is relative to [the previous optimization](./riscv_dis_opts_minor_1).
 
@@ -35,32 +35,55 @@ This is relative to [the previous optimization](./riscv_dis_opts_minor_1).
 
 | Program                          | Improvements | Notes              |
 |:-------------------------------- | ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |     6.0-6.9% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |     4.6-8.0% |                    |
-| Linux kernel 5.18 (`vmlinux`)    |     5.3-6.1% |                    |
-| Linux kernel 5.18 (`vmlinux.o`)  |  (-0.5)-2.2% | Not finally linked |
-| glibc (`libc.so.6`)              |     5.6-6.9% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |     5.5-6.2% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |     6.1-6.5% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |     5.1-5.6% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |     0.1-1.9% | Not finally linked |
+| glibc (`libc.so.6`)              |     5.1-5.7% |                    |
 
 ## `objdump` (ELF-based archive)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| glibc (`libc.a`)                 |     0.1-0.6% |
-| newlib (`libc.a`)                |     0.7-2.0% |
+| glibc (`libc.a`)                 |     0.9-1.0% |
+| newlib (`libc.a`)                |     1.1-1.9% |
 
 ## `objdump` (binary)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| Linux kernel 5.18 (`vmlinux`)    |     7.9-9.4% |
-| Random files (`/dev/urandom`)    |     8.2-9.3% |
-| 1M (1048576) CSR instructions    |        40.4% |
+| Linux kernel 5.18 (`vmlinux`)    |     6.5-7.0% |
+| Random files (`/dev/urandom`)    |     7.0-7.5% |
+| 1M (1048576) CSR instructions    |        38.4% |
 
 ## `gdb`: `disas` of near all code region
 
-| Program                                          | Improvements |
-|:------------------------------------------------ | ------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |         1.0% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |         1.3% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |     1.1-3.5% |
-| 1M (1048576) CSR instructions (ELF)              |         7.8% |
+| Program                                          | Improvements   |
+|:------------------------------------------------ | --------------:|
+| Linux kernel 5.18 (`vmlinux`) with debug info    |          -1.7% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |          -1.5% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 | (-0.8)-(-0.5)% |
+| 1M (1048576) CSR instructions (ELF)              |           5.1% |
+
+## Batch: `objdump` on Linux distribution
+
+### Serial Run: All `/usr/bin` Programs
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |         5.0% |
+| Debian unstable (as of 2022-07-20)             |  269 |         4.9% |
+
+### Parallel Run: Top 100 in Size (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |         2.5% |
+| Debian unstable (as of 2022-07-20)             |  100 |         0.7% |
+
+### Parallel Run: All (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         2.3% |
+| Debian unstable (as of 2022-07-20)             |  946 |         0.5% |
