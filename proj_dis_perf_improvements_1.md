@@ -15,7 +15,7 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 
 # Aggregate Performance Improvements
 
-On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this project is usually about 25-35%.  Isn't it nice to have?
+On disassembling linked RISC-V ELF programs using `objdump`, performance improvements achieved by this project is usually about 25-35%.  Isn't it nice to have?
 
 Note that a few percent may be compensated by future non-performance changes.
 

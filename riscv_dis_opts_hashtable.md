@@ -36,7 +36,7 @@ This is not the end.  This structure significantly improves plain binary file ha
 
 # Performance Improvements
 
-On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is usually about 14-20%.  Pretty good for such a simple change.
+On disassembling linked RISC-V ELF programs using `objdump`, performance improvements achieved by this patchset is usually about 14-20%.  Pretty good for such a simple change.
 
 This is relative to the latest master (commit `1bc99604e84`).
 

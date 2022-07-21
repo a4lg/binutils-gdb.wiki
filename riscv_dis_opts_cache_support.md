@@ -27,7 +27,7 @@ As a simple solution, this patch now caches instruction class support as a `sign
 
 # Performance Improvements
 
-On disassembling linked RISC-V ELF files using `objdump`, performance improvements achieved by this patchset is about 5-6%.  Not bad for a simple change.
+On disassembling linked RISC-V ELF programs using `objdump`, performance improvements achieved by this patchset is about 5-6%.  Not bad for a simple change.
 
 This is relative to [the previous optimization](./riscv_dis_opts_minor_1).
 
