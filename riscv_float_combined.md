@@ -14,7 +14,7 @@
 
 *   Upcoming (Pending): [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)  
     It also touches floating point instructions.
-*   Pending (RFC): [Disassembler: Check shift amount against XLEN (disassembler)](./riscv_dis_shift_xlen)  
+*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)  
     This patch doesn't implement instruction matching functions newly declared in this patchset.
 
 # A. Issues Solved with this Patch Set

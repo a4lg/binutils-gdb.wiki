@@ -9,7 +9,7 @@
 
 *   Pending: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)  
     It also changes the core disassembler.
-*   Pending (RFC): [Disassembler: Check shift amount against XLEN (disassembler)](./riscv_dis_shift_xlen)  
+*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)  
     It also changes the core disassembler.
 
 # [Project: Disassembler Performance Improvements](./proj_dis_perf_improvements_1)
