@@ -110,7 +110,7 @@ On disassembling linked RISC-V ELF files using `objdump`, performance improvemen
 
 This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 
-## `objdump` (ELF)
+## `objdump -d` (ELF)
 
 | Program                          | Improvements | Notes              |
 |:-------------------------------- | ------------:| ------------------ |
@@ -120,14 +120,14 @@ This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 | Linux kernel 5.18 (`vmlinux.o`)  |  (-1.4)-1.0% | Not finally linked |
 | glibc (`libc.so.6`)              |     5.0-5.3% |                    |
 
-## `objdump` (ELF-based archive)
+## `objdump -d` (ELF-based archive)
 
 | Program                          | Improvements   |
 |:-------------------------------- | --------------:|
 | glibc (`libc.a`)                 | (-2.0)-(-1.7)% |
 | newlib (`libc.a`)                | (-2.0)-(-2.0)% |
 
-## `objdump` (binary)
+## `objdump -D` (binary)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
@@ -144,7 +144,7 @@ This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 | OpenSBI 1.1 (generic `fw_*.elf`)                 |   68.8-69.3% |
 | 1M (1048576) CSR instructions (ELF)              |       131.2% |
 
-## Batch: `objdump` on Linux distribution
+## Batch: `objdump -d` on Linux distribution
 
 ### Serial Run: All `/usr/bin` Programs
 

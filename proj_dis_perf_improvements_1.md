@@ -21,7 +21,7 @@ Note that a few percent may be compensated by future non-performance changes.
 
 This is relative to the latest master (commit `1bc99604e84`).
 
-## `objdump` (ELF)
+## `objdump -d` (ELF)
 
 | Program                          | Improvements | Notes              |
 |:-------------------------------- | ------------:| ------------------ |
@@ -33,7 +33,7 @@ This is relative to the latest master (commit `1bc99604e84`).
 
 Due to extra overhead handling many debugging information and symbols, disassembling `*.o` will be relatively slower.
 
-## `objdump` (ELF-based archive)
+## `objdump -d` (ELF-based archive)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
@@ -42,7 +42,7 @@ Due to extra overhead handling many debugging information and symbols, disassemb
 
 Due to extra archive file handling, disassembler performance improvements are not large enough.
 
-## `objdump` (binary)
+## `objdump -D` (binary)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
@@ -59,7 +59,7 @@ Due to extra archive file handling, disassembler performance improvements are no
 | OpenSBI 1.1 (generic `fw_*.elf`)                 |   73.0-73.4% |
 | 1M (1048576) CSR instructions (ELF)              |       209.5% |
 
-## Batch: `objdump` on Linux distribution
+## Batch: `objdump -d` on Linux distribution
 
 ### Serial Run: All `/usr/bin` Programs
 
