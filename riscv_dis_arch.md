@@ -13,6 +13,11 @@
 *   [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
     *   Requires: [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
 
+# Conflicts With
+
+*   [Disassembler: Make ELF `priv-spec` overridable](./riscv_dis_priv_spec)  
+    It also touches pretty much the same location. Easy to rebase.
+
 # Feature Description
 
 (TODO)

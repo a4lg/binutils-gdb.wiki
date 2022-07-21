@@ -11,6 +11,11 @@
 *   [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
     *   Requires: [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
 
+# Conflicts With
+
+*   [Disassembler: Add `arch` disassembler option](./riscv_dis_arch)  
+    It also touches pretty much the same location. Easy to rebase.
+
 # Feature Description
 
 This patchset makes disassembler option `priv-spec` overridable.

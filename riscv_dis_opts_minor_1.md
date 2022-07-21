@@ -29,6 +29,7 @@ It will be a prerequisite of upcoming core disassembler changes:
 *   [RV32E disassembler support](./riscv_dis_rv32e)
 *   [Further optimization (another 5-6% performance boost)](./riscv_dis_opts_cache_support)
 *   *Upcoming RFC PATCH v3:* [`arch` disassembler option](./riscv_dis_arch)
+*   [Make ELF `priv-spec` overridable](./riscv_dis_priv_spec)
 
 ## 1a. New state initialization functions with minimized calls (`PATCH 1/7`)
 
