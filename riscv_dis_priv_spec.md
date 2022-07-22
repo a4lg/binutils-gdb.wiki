@@ -37,7 +37,7 @@ This patchset now allows `-M priv-spec=1.12` to override privileged specificatio
 # Example
 
 *   Command: `riscv64-unknown-elf-objdump -d -M priv-spec=1.12 fw_jump.elf`
-*   Target: `fw_jump.elf` from OpenSBI 1.1
+*   Target: `fw_jump.elf` from OpenSBI 1.1 (RV64)
 *   Compiler/Toolchain: RISC-V GNU Toolchain 2022.06.10
 
 ## Before

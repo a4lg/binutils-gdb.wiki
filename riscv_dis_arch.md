@@ -46,7 +46,7 @@ __sbi_hfence_gvma_vmid_gpa:
     ret
 ```
 
-*   Target: `fw_jump.elf` from OpenSBI 1.1
+*   Target: `fw_jump.elf` from OpenSBI 1.1 (RV64)
 *   Compiler/Toolchain: RISC-V GNU Toolchain 2022.06.10
 
 ## Before
@@ -70,3 +70,7 @@ __sbi_hfence_gvma_vmid_gpa:
     800097cc:  8082                    ret
     800097ce:  0001                    nop
 ```
+
+## Note
+
+Even after this patchset, only 1 of 8 `hfence.*` instructions are correctly disassembled but the reason is separate: OpenSBI uses `.word`, not `.insn` (the disassembler handles some instructions emitted with `.word` as data).  In this case, `objdump -D` may be a workaround.
