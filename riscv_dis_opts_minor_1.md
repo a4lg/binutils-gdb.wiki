@@ -27,7 +27,7 @@ There are some big performance improvements on certain circumstances but they ar
 It will be a prerequisite of upcoming core disassembler changes:
 
 *   [RV32E disassembler support](./riscv_dis_rv32e)
-*   [Further optimization (another 5-6% performance boost)](./riscv_dis_opts_cache_support)
+*   [Further optimization (another 5-7% performance boost)](./riscv_dis_opts_cache_support)
 *   *Upcoming RFC PATCH v3:* [`arch` disassembler option](./riscv_dis_arch)
 *   [Make ELF `priv-spec` overridable](./riscv_dis_priv_spec)
 
@@ -106,7 +106,7 @@ So, I replaced `init_csr` with a file scope static variable `is_init_csr` and re
 
 # Performance Improvements
 
-On disassembling linked RISC-V ELF programs using `objdump`, performance improvements achieved by this patchset is usually about 5-6%.  Not bad for simple changes.
+On disassembling linked RISC-V ELF programs using `objdump`, performance improvements achieved by this patchset is usually about 4-5%.  Not bad for simple changes.
 
 This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 
@@ -114,35 +114,35 @@ This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 
 | Program                          | Improvements | Notes              |
 |:-------------------------------- | ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |     6.2-6.3% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |     9.4-9.4% |                    |
-| Linux kernel 5.18 (`vmlinux`)    |     4.7-4.8% |                    |
-| Linux kernel 5.18 (`vmlinux.o`)  |  (-1.4)-1.0% | Not finally linked |
+| Busybox 1.35.1 (`RV64GC`)        |     4.3-4.3% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |     8.1-8.4% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |     4.5-4.7% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |     1.7-4.3% | Not finally linked |
 | glibc (`libc.so.6`)              |     5.0-5.3% |                    |
 
 ## `objdump -d` (ELF-based archive)
 
-| Program                          | Improvements   |
-|:-------------------------------- | --------------:|
-| glibc (`libc.a`)                 | (-2.0)-(-1.7)% |
-| newlib (`libc.a`)                | (-2.0)-(-2.0)% |
+| Program                          | Improvements |
+|:-------------------------------- | ------------:|
+| glibc (`libc.a`)                 |     2.8-3.4% |
+| newlib (`libc.a`)                |     2.9-3.9% |
 
 ## `objdump -D` (binary)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| Linux kernel 5.18 (`vmlinux`)    |     6.8-6.9% |
-| Random files (`/dev/urandom`)    |     6.0-6.6% |
-| 1M (1048576) CSR instructions    |        73.7% |
+| Linux kernel 5.18 (`vmlinux`)    |     4.6-5.7% |
+| Random files (`/dev/urandom`)    |     4.4-4.8% |
+| 1M (1048576) CSR instructions    |        82.1% |
 
 ## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements |
 |:------------------------------------------------ | ------------:|
 | Linux kernel 5.18 (`vmlinux`) with debug info    |        27.3% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |        83.0% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |   68.8-69.3% |
-| 1M (1048576) CSR instructions (ELF)              |       131.2% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |        83.7% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |   70.8-71.0% |
+| 1M (1048576) CSR instructions (ELF)              |       132.0% |
 
 ## Batch: `objdump -d` on Linux distribution
 
@@ -150,19 +150,19 @@ This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |         5.0% |
-| Debian unstable (as of 2022-07-20)             |  269 |         5.0% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |         3.7% |
+| Debian unstable (as of 2022-07-20)             |  269 |         3.6% |
 
 ### Parallel Run: Top 100 in Size (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |         1.5% |
-| Debian unstable (as of 2022-07-20)             |  100 |         0.6% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |         3.0% |
+| Debian unstable (as of 2022-07-20)             |  100 |         0.4% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         1.4% |
-| Debian unstable (as of 2022-07-20)             |  946 |         0.4% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         2.8% |
+| Debian unstable (as of 2022-07-20)             |  946 |         1.9% |
