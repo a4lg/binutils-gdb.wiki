@@ -20,7 +20,7 @@ Aggregate performance benchmark should be available [here](./proj_dis_perf_impro
 
 # Feature Description
 
-This patchset intends to organize the core disassembler for minor optimizations (contained in this patchset), future optimizations with bigger performance improvements and clarity.
+This patchset intends to organize the core disassembler for minor optimizations (contained in this patchset) and improves code clarity for further optimizations.
 
 There are some big performance improvements on certain circumstances but they are rarely significant in the real world benchmark.
 
@@ -43,14 +43,14 @@ Current disassembler repeatedly checks current state per instruction:
 
 Calling `riscv_subset_supports` repeatedly harms the performance in a measurable way (3-13% in total) and this patchset reduces this `Zfinx` query call from per-instruction to per-{arch,option} change.
 
-Note that only a small part of per-instruction calls to `riscv_subset_supports` are taken care of and this change alone wouldn't measurably improve the performance (I will submit another [batch of *real* optimizations](./riscv_dis_opts_cache_support) later).
+Note that only a small part of per-instruction calls to `riscv_subset_supports` are taken care of and the effect of this change is small.  [My next optimization patchset](./riscv_dis_opts_cache_support) deals with this issue.
 
 `riscv_gpr_names` is initialized to a non-`NULL` value when
 
 *   The first disassembler option is given, or
 *   Not initialized with disassembler options (in the first `print_insn_riscv` function call).
 
-We can safely initialize default disassembler options prior to the `print_insn_riscv` function call and this per-instruction checking of `riscv_gpr_names` can be safely removed.
+We can safely initialize the default disassembler options prior to the `print_insn_riscv` function call and this per-instruction checking of `riscv_gpr_names` can be safely removed.
 
 Whether the opcode hash table (both [optimized one](./riscv_dis_opts_hashtable) and old one) is initialized is checked per-instruction but can be replaced, too.  For now, first time initialization is sufficient.
 
@@ -88,21 +88,29 @@ This doesn't actually improve the performance but...
 *   Register name initialization (involving `Zfinx`) is now clearer and
 *   We can prepare future implementation of [the `RV32E` disassembler](./riscv_dis_rv32e).
 
-## 3. Fix CSR hashtable initialization (`PATCH 4/7`)
+## 3. Fix CSR hash table initialization (`PATCH 4/7`)
 
-Current disassembler **intends to** initialize the CSR hashtable when CSR name parsing is required at the first time.  This is managed by a function-scope static variable `init_csr` but... there's a problem.
+Current disassembler **intends to** initialize the CSR hash table when CSR name parsing is required at the first time.  This is managed by a function-scope static variable `init_csr` but... there's a problem.
 
 It's never set to `true`.
 
-Because of this bug, current disassembler actually initializes the CSR hashtable **every time** when CSR name parsing is required.
+Because of this bug, current disassembler actually initializes the CSR hash table **every time** when CSR name parsing is required.
 
-After I fixed the bug, I got about 70% performance improvements when thousands of **only** CSR instructions are disassembled (CSR instructions are rare in general so real world performance improvement is not that high ― even hardly measurable).
+After I fixed the bug, I got about 70% performance improvements when thousands of **only** CSR instructions are disassembled (CSR instructions are rare in general so real world performance improvement is not that high ― minor but measurable, though).
 
 When I fixed the bug, I found another issue (covered by the bug above).
 
-When `default_priv_spec` is changed, CSR hashtable must be reinitialized so that it would reflect specified privileged specification.  On `objdump`, there's no way to change it dynamically but GDB has one.  Before I fix the bug above, CSR hashtable is generated every time so specified privileged specification is reflected immediately.  However, now CSR hashtable has to be reinitialized manually.
+When `default_priv_spec` is changed, CSR hash table must be reinitialized so that it would reflect specified privileged specification.  On `objdump`, there's no way to change it dynamically but GDB has one.  Before I fix the bug above, CSR hash table is generated every time so specified privileged specification is reflected immediately.  However, now CSR hash table has to be reinitialized manually.
 
-So, I replaced `init_csr` with a file scope static variable `is_init_csr` and reset this when `init_dis_state_for_arch_and_options` is called.
+So, I replaced `init_csr` with a file scope static variable `is_init_csr` and reset this when either the architecture or the privileged specification is changed.
+
+## 4. Various Tidying (`PATCH 5-7/7`)
+
+They are intended to clarify the core disassembler.
+
+5.  `PATCH 5/7`:  Make boolean variable `bool'
+6.  `PATCH 6/7`:  Make "private" symbols really private (making them static)
+7.  `PATCH 7/7`:  Add some comments
 
 # Performance Improvements
 

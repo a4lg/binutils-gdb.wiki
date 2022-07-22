@@ -22,7 +22,7 @@ This patchset makes disassembler option `priv-spec` overridable.
 
 Current version of `priv-spec` requires:
 
-*   Input ELF attributes is empty, or
+*   Input ELF attributes are empty, or
 *   the option matches ELF attributes.
 
 However, there's a situation where making `priv-spec` overridable is useful:
@@ -32,4 +32,4 @@ This is not hypothetical.  OpenSBI is the prime example.
 
 OpenSBI can be compiled with the RISC-V GNU Toolchain (with privileged specification version 1.11) but uses privileged specification 1.12 CSRs.  However, on disassembling OpenSBI `fw_*.elf`, it does not allow `-M priv-spec=1.12` to be specified and certain CSRs (such like `pmpaddr{16..63}` are not disassembled as names.
 
-This patchset now allows `-M priv-spec=1.12` to override privileged specification.
+This patchset now allows `-M priv-spec=1.12` to override privileged specification to disassemble.

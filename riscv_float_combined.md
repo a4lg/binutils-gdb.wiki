@@ -19,7 +19,20 @@
 
 # A. Issues Solved with this Patch Set
 
-## A.1. Relax Requirements to `fmv.[sdq]` instructions
+## A.1. Enhance `Zfinx`/`Zdinx`/`Zqinx` Testcases
+
+*   PATCH v1: `PATCH 6/9`
+*   PATCH v2: `PATCH 5/8`
+*   PATCH v3: `PATCH 1/4`
+
+I enhanced `Zfinx`/`Zdinx`/`Zqinx` testcases based on Jiawei's Zhinx support patch.
+I also...
+
+*   Made indentation / coding style consistent and clean
+*   Started to use valid register number (on `Zqinx`)
+*   Started to use different register per operand
+
+## A.2. Relax Requirements to `fmv.[sdq]` instructions
 
 *   PATCH v1: `PATCH 7/9`
 *   PATCH v2: `PATCH 6/8`
@@ -39,7 +52,7 @@ Since `fsgnj.[sdq]` (base instruction of `fmv.[sdq]`) are a part of `Z[fdq]inx` 
 
 This patch makes `fmv.[sdq]` available to `Zfinx`/`Zdinx`/`Zqinx` environments.
 
-## A.2. Validate Register pairs on `Zdinx`/`Zqinx`
+## A.3. Validate Register pairs on `Zdinx`/`Zqinx`
 
 *   PATCH v1: `PATCH 8/9` (main) and `9/9` (testcases)
 *   PATCH v2: `PATCH 7/8` (main) and `8/8` (testcases)
@@ -58,22 +71,9 @@ fadd.d  x11, x13, x15
 ```
 
 Current Binutils can generate invalid instructions with odd register numbers (or register number `x % 4 != 0`).
-This patch makes those invalid.
+First half of the changes makes those invalid.
 
-Testcases are separate only because it is quite large.
-
-## A.3. Enhance `Zfinx`/`Zdinx`/`Zqinx` Testcases
-
-*   PATCH v1: `PATCH 6/9`
-*   PATCH v2: `PATCH 5/8`
-*   PATCH v3: `PATCH 1/4`
-
-I enhanced `Zfinx`/`Zdinx`/`Zqinx` testcases based on Jiawei's Zhinx support patch.
-I also...
-
-*   Made indentation / coding style consistent and clean
-*   Started to use valid register number (on `Zqinx`)
-*   Started to use different register per operand
+Testcases (second half) are separate only because it is quite large.
 
 # B. Issues Solved (Merged)
 

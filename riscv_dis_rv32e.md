@@ -19,7 +19,7 @@ That's fairly simple but... how do we tell users whether an instruction is `RVE`
 
 Instead, I chose rather simple approach here: print `x16`-`x31` as an invalid operand.  This patch replaces register name set with the `RVE` one when the `E`-extension is enabled.  Even if we define a vendor-specific instruction in the `RVE`-reserved encoding space, that's fine if:
 
-*   we add `INSN_CLASS_E_AND_XVENDOR` (to detect `E && XVendor` extensions)
+*   we add `INSN_CLASS_E_AND_XVENDOR` (to detect `E && XVendor` extensions) and
 *   define that instruction before corresponding non-`RVE` instruction.
 
-I chose names `invalid16`-`invalid31` to represent original register names (`x16`-`x31`) but is it okay?  If we don't have to print "not recognized instruction" (such as `.4byte`) on such `RVE`-reserved instrucitons, this patch would be the simplest solution to `RV32E` diassembler support.
+I chose names `invalid16`-`invalid31` to represent original register names (`x16`-`x31`) but is it okay?  If we don't have to print "unrecognized instruction" (such as `.4byte`) on such `RVE`-reserved instrucitons, this patch would be the simplest solution for the `RV32E` diassembler support.

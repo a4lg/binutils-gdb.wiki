@@ -28,7 +28,7 @@ This is a technique actually used on SPARC architecture (`opcodes/sparc-dis.c`) 
 
 I benchmarked some of the programs and I usually get 14-20% performance improvements while disassembling code section of compiled RISC-V ELF files (`objdump -d $FILE`).  That is on the border of significance and pretty nice for such a small modification (with about 11KB heap memory allocation on 64-bit environment).
 
-This is not the end.  This structure significantly improves plain binary file handling (on objdump, `objdump -b binary -m riscv:rv[32|64] -D $FILE`).  I tested on a big vmlinux image with debug symbols and I got over 50% performance improvements.  This is partially due to the fact that, disassembling about one quarter of invalid "instruction" words required iterating over one thousand opcode entries (348 or more being vector instructions with OP-V, that can be easily skipped with this new data structure).  Another reason for this significance is it doesn't have various ELF overhead.
+This is not the end.  This structure significantly improves plain binary file handling (on objdump, `objdump -b binary -m riscv:rv[32|64] -D $FILE`).  I tested on various binary files including random one and big vmlinux images and I confirmed significant performance improvements (over 50% on many cases).  This is partially due to the fact that, disassembling about one quarter of invalid "instruction" words required iterating over one thousand opcode entries (348 or more being vector instructions with OP-V, that can be easily skipped with this new data structure).  Another reason for this significance is it doesn't have various ELF overhead.
 
 # Other Fixes
 
