@@ -81,3 +81,26 @@ Due to extra archive file handling, disassembler performance improvements are no
 |:---------------------------------------------- | ----:| ------------:|
 | Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        13.3% |
 | Debian unstable (as of 2022-07-20)             |  946 |         5.0% |
+
+## Batch: `objdump -D` (as binary) on Linux distribution
+
+### Serial Run: All `/usr/bin` Programs
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |        48.7% |
+| Debian unstable (as of 2022-07-20)             |  269 |        42.2% |
+
+### Parallel Run: Top 100 in Size (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |        71.9% |
+| Debian unstable (as of 2022-07-20)             |  100 |        50.5% |
+
+### Parallel Run: All (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        56.6% |
+| Debian unstable (as of 2022-07-20)             |  946 |        43.1% |

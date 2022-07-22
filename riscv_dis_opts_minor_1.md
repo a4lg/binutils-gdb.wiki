@@ -174,3 +174,26 @@ This is relative to [the previous optimization](./riscv_dis_opts_hashtable).
 |:---------------------------------------------- | ----:| ------------:|
 | Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         2.8% |
 | Debian unstable (as of 2022-07-20)             |  946 |         1.9% |
+
+## Batch: `objdump -D` (as binary) on Linux distribution
+
+### Serial Run: All `/usr/bin` Programs
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |         4.9% |
+| Debian unstable (as of 2022-07-20)             |  269 |         4.8% |
+
+### Parallel Run: Top 100 in Size (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |         4.9% |
+| Debian unstable (as of 2022-07-20)             |  100 |         4.9% |
+
+### Parallel Run: All (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         4.6% |
+| Debian unstable (as of 2022-07-20)             |  946 |         4.5% |

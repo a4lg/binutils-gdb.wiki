@@ -96,3 +96,26 @@ This is relative to the latest master (commit `e4e340a3ff2`).
 |:---------------------------------------------- | ----:| ------------:|
 | Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         7.1% |
 | Debian unstable (as of 2022-07-20)             |  946 |         2.2% |
+
+## Batch: `objdump -D` (as binary) on Linux distribution
+
+### Serial Run: All `/usr/bin` Programs
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |        31.3% |
+| Debian unstable (as of 2022-07-20)             |  269 |        25.0% |
+
+### Parallel Run: Top 100 in Size (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |        50.4% |
+| Debian unstable (as of 2022-07-20)             |  100 |        32.4% |
+
+### Parallel Run: All (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        38.3% |
+| Debian unstable (as of 2022-07-20)             |  946 |        27.8% |
