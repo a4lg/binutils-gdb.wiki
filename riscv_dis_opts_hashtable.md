@@ -81,7 +81,7 @@ This is relative to the latest master (commit `e4e340a3ff2`).
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
 | Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |        14.0% |
-| Debian unstable (as of 2022-07-20)             |  269 |        14.2% |
+| Debian unstable (as of 2022-07-20)             |  269 |        14.3% |
 
 ### Parallel Run: Top 100 in Size (including data-only ELFs)
 

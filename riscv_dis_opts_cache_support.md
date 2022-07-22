@@ -72,7 +72,7 @@ This is relative to [the previous optimization](./riscv_dis_opts_minor_1).
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
 | Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |         6.3% |
-| Debian unstable (as of 2022-07-20)             |  269 |         6.0% |
+| Debian unstable (as of 2022-07-20)             |  269 |         5.9% |
 
 ### Parallel Run: Top 100 in Size (including data-only ELFs)
 
