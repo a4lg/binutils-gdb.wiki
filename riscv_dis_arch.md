@@ -73,4 +73,4 @@ __sbi_hfence_gvma_vmid_gpa:
 
 ## Note
 
-Even after this patchset, only 1 of 8 `hfence.*` instructions are correctly disassembled but the reason is separate: OpenSBI uses `.word`, not `.insn` (the disassembler handles some instructions emitted with `.word` as data).  In this case, `objdump -D` may be a workaround.
+Even after this patchset, only 1 of 8 `hfence.*` instructions is correctly disassembled but the reason is separate: OpenSBI uses `.word`, not `.insn` (the disassembler handles some instructions emitted with `.word` as data).  In this case, `objdump -D` may be a workaround.
