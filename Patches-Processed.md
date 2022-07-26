@@ -25,9 +25,21 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 # For 2.40
 
-## Withdrawn
+## Withdrawn / Combined with Another
 
 *   [Disassembler: Fix `zip`/`unzip` on disassembler](./riscv_dis_rv32_zip)  
     (superseded by [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias))
 *   [Disassembler: Rounding mode on widening instructions](./riscv_dis_float_rounding_widening)  
     (superseded by [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings))
+*   [Disassembler: Use `xlen` on `ADDIW` address sequence](./riscv_dis_use_xlen_on_addr_addiw)  
+    (superseded by [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1))
+*   [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)  
+    (superseded by [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1))
+*   [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)  
+    (superseded by [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1))
+*   [Disassembler: Cache instruction class support](./riscv_dis_opts_cache_support)  
+    (superseded by [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1))
+*   [Disassembler: Add `arch` disassembler option](./riscv_dis_arch)  
+    (superseded by [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec))
+*   [Disassembler: Make ELF `priv-spec` overridable](./riscv_dis_priv_spec)  
+    (superseded by [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec))

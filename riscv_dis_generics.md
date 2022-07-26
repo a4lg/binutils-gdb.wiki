@@ -5,10 +5,11 @@
 *   Tracking PR: [#3 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/3)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-June/121161.html) (2022-06-03)
+    *   Not yet (since latest changes)
 
 # Requires
 
-*   [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)  
+*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)
 
 # Issue Solved
 

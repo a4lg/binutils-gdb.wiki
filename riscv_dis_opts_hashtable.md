@@ -1,5 +1,7 @@
 # Disassembler: Use faster hash table
 
+*   Status: WITHDRAWN  
+    [Combined with another fixes and superseded by `riscv-dis-opts-batch-1`](./riscv_dis_opts_batch_1)
 *   Branch: [`riscv-dis-opts-hashtable`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-hashtable)
 *   Tracking PR: [#4 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/4)
 *   Mailing List:

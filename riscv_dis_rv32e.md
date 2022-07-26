@@ -8,8 +8,7 @@
 
 # Requires
 
-*   [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
-    *   Requires: [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
+*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)
 
 # Feature Description
 

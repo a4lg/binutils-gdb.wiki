@@ -1,6 +1,7 @@
 # Disassembler: Make ELF `priv-spec` overridable
 
-*   Status: Waiting for [a prerequisite](./riscv_dis_opts_minor_1) to be Merged
+*   Status: WITHDRAWN  
+    [Combined with another fixes and superseded by `riscv-dis-arch-priv-spec`](./riscv_dis_arch_priv_spec)
 *   Branch: [`riscv-dis-priv-spec`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-priv-spec)
 *   Tracking PR: [#27 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/27)
 *   Mailing List:

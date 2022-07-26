@@ -1,7 +1,5 @@
 # Disassembler: Support special (non-standard) encodings
 
-*   Status: Waiting for [a prerequisite](./riscv_dis_opts_minor_1) to be Merged
-    *   `fence.tso` encoding is now confirmed
 *   Branch: [`riscv-dis-support-special-encodings`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-support-special-encodings)
 *   Tracking PR: [#17 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/17)
 *   Mailing List:

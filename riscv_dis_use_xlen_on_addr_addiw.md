@@ -1,5 +1,8 @@
 # Disassembler: Use `xlen` on `ADDIW` address sequence
 
+*   Status: COMBINED  
+    [Combined with another fixes and superseded by `riscv-dis-opts-batch-1`](./riscv_dis_opts_batch_1)
+    *   Merging this patch is still valid.
 *   Branch: [`riscv-dis-use-xlen-on-addr-addiw`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-use-xlen-on-addr-addiw)
 *   Tracking PR: [#23 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/23)
 *   Mailing List:
