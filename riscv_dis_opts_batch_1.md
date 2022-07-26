@@ -14,10 +14,10 @@
 
 # Based On
 
-*   [Disassembler: Use `xlen` on `ADDIW` address sequence](./riscv_dis_use_xlen_on_addr_addiw)
 *   [Disassembler: Use faster hash table](./riscv_dis_opts_hashtable)
 *   [Disassembler: Minor optimizations (batch 1)](./riscv_dis_opts_minor_1)
 *   [Disassembler: Cache instruction class support](./riscv_dis_opts_cache_support)
+*   [Disassembler: Use `xlen` on `ADDIW` address sequence](./riscv_dis_use_xlen_on_addr_addiw)
 
 # Feature Description
 
