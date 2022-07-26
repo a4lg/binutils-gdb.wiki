@@ -34,7 +34,7 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 
 # Aggregate Performance Improvements
 
-On disassembling linked RISC-V ELF programs using `objdump`, performance improvements achieved by this project is usually about 25-32%.  Isn't it nice to have?
+On disassembling linked RISC-V ELF programs using `objdump`, performance improvements achieved by this project is usually about 25-33%.  Isn't it nice to have?
 
 Note that a few percent may be compensated by future non-performance changes.  In fact, some performance changes for `objdump -d` hurts GDB performance a bit because of extra initialization (which is caused per instruction on the current GDB design).
 
