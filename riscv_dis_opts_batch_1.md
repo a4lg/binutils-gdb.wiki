@@ -28,7 +28,7 @@
 This benchmark is performed on:
 
 *   Ubuntu 22.04 LTS
-*   AMD Ryzen 5 PRO 5650G processor.
+*   AMD Ryzen 5 PRO 5650G processor
 
 In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; although the processor has 12 hardware threads, `-j12` just slowed the benchmark).
 
