@@ -21,20 +21,19 @@ Let me show the pseudocode of `maybe_print_address`:
 ```
 if (high part of the register [for address sequence] is set)
 {
-    pd->print_addr = (high part) + offset;
+    pd->print_addr = (high part) + offset;        // (1)
     unset high part (as used);
 }
 else if (base register == `gp' && __global_pointer$ is available)
-    pd->print_addr = __global_pointer$ + offset;  // (1)
+    pd->print_addr = __global_pointer$ + offset;  // (2)
 else if (base register == `tp' || base register == `zero')
-    pd->print_addr = offset;                      // (2)
+    pd->print_addr = offset;                      // (3)
 // Sign-extend a 32-bit value to 64-bit
 if (instruction is ADDIW or C.ADDIW)
     pd->print_addr = (bfd_vma)(int32_t)pd->print_addr;
 ```
 
-We have issues in two locations: (1) and (2).  (2) is the cause of PR29342.  (1) can also be a problem.
-This is caused by the fact that a variable `offset` has a type `int` and is incorrectly sign-extended on RV32.
+In here, it implicitly sign-extends an `int`-typed variable `offset` to generate an address.  (3) is the direct  cause of PR29342 but other locations have similar issue.
 
 On an example provided by Anvin, `IOREG_FOO` has an address value of `0xffffff00`.
 However, due to incorrect sign-extension, the disassembler considers that the `sw` instruction operates on an incorrect address `0xffffffff_ffffff00` **even on RV32**.
@@ -45,7 +44,7 @@ So, not only fixing PR29342, I decided to make the address `-1` (originally rese
 
 This patchset:
 
-1.  fits an address into a 32-bit value on RV32 to fix (1) and (2)  (resolves PR29342)
+1.  fits an address into a 32-bit value on RV32 (resolves PR29342)
 2.  makes the highest address printable (0xffffffff can be printed as a real symbol)
 3.  clarifies the meaning of the `wide` argument (`is_addiw` fits the context).
 
