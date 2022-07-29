@@ -10,6 +10,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
     *   Waiting for Parent Merge: [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
     *   Waiting for Parent Merge: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)
+*   [Disassembler: Fix address printer](./riscv_dis_fix_addr)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
