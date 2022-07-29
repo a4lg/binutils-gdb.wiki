@@ -11,7 +11,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
     *   Waiting for Parent Merge: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
-*   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)

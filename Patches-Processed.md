@@ -25,6 +25,10 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 # For 2.40
 
+## Merged
+
+*   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
+
 ## Withdrawn / Combined with Another
 
 *   [Disassembler: Fix `zip`/`unzip` on disassembler](./riscv_dis_rv32_zip)  
