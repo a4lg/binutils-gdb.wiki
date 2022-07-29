@@ -1,5 +1,6 @@
 # GAS: Add `OP_V` to `.insn` directive
 
+*   Status: Merged for 2.40
 *   Branch: [`riscv-gas-insn-opv`](https://github.com/a4lg/binutils-gdb/tree/riscv-gas-insn-opv)
 *   Tracking PR: [#18 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/18)
 *   Mailing List:
