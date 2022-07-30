@@ -2,13 +2,11 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 # Intended for 2.40
 
+## Submitted
+
 *   [Combined floating point enhancements](./riscv_float_combined)
 *   [Extension: `Zmmul`](./riscv_zmmul)
 *   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)
-*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)
-    *   Waiting for Parent Merge: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
-    *   Waiting for Parent Merge: [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
-    *   Waiting for Parent Merge: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
@@ -17,9 +15,15 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 
-# Preparing for 2.40
+## Queued
 
-*   Waiting for Some Merge: [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)
+*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)
+    *   Waiting for Parent Merge: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
+    *   Waiting for Parent Merge: [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
+    *   Waiting for Parent Merge: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
+*   Waiting for Some Prerequisites: [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)
+
+# Preparing for 2.40
 
 # Proposed
 
