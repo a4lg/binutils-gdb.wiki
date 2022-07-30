@@ -11,6 +11,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
     *   Waiting for Parent Merge: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)
+*   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
@@ -19,8 +20,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 # Preparing for 2.40
 
 *   Waiting for Some Merge: [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)
-*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)
-*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 
 # Proposed
 

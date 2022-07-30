@@ -1,15 +1,12 @@
 # Disassembler: Check shift amount against XLEN (Idea 2)
 
-*   Status: Pending (RFC)
 *   Branch: [`riscv-dis-shift-xlen-2`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-shift-xlen-2)
 *   Tracking PR: [#25 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/25)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/122101.html) (2022-07-30)
 
 # Conflicts With
 
-*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)  
-    This is mutually exclusive idea of fixing shift amount issue.
 *   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)  
     It also touches the same location. Merging is easy (this patch takes precedence).
 

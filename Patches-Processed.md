@@ -47,3 +47,5 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (superseded by [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec))
 *   [Disassembler: Make ELF `priv-spec` overridable](./riscv_dis_priv_spec)  
     (superseded by [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec))
+*   [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)  
+    (withdrawn and superseded by [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2))

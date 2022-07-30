@@ -1,6 +1,7 @@
 # Disassembler: Check shift amount against XLEN (Idea 1)
 
-*   Status: Pending (RFC)
+*   Status: WITHDRAWN  
+    [superseded by new idea `riscv-dis-shift-xlen-2`](./riscv_dis_shift_xlen_2)
 *   Branch: [`riscv-dis-shift-xlen`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-shift-xlen)
 *   Tracking PR: [#6 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/6)
 *   Mailing List:
