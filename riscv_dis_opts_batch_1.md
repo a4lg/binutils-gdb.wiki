@@ -23,7 +23,25 @@
 
 # Feature Description
 
-(TODO)
+To improve the core disassembler (both for performance and feature), this patchset now implements several optimizations for further performance on objdump and GDB.
+
+It will be a prerequisite of upcoming core disassembler changes:
+
+*   [Disassembler: `RV32E` support](./riscv_dis_rv32e)
+*   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
+*   [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
+
+Changes in this Patchset:
+
+*   Various minor fixes
+    (originally in...
+        [(1)](./riscv_dis_use_xlen_on_addr_addiw)
+        [(2)](./riscv_dis_opts_minor_1))
+*   Split match/print steps on the disassembler ([originally in "generic subsets"](./riscv_dis_generics))
+*   One time CSR hash table initialization ([previously in minor optimizations batch 1](./riscv_dis_opts_minor_1))
+*   Minimize disassembler state initialization (general/arch-related) ([previously in minor optimizations batch 1](./riscv_dis_opts_minor_1))
+*   [Use faster hash table on disassembling](./riscv_dis_opts_hashtable)
+*   [Cache instruction support](./riscv_dis_opts_cache_support)
 
 # Benchmarking System
 
