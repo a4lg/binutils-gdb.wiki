@@ -22,3 +22,10 @@ In the disassembler, there's no validation whether shift amount is valid on spec
 [Idea 1 patchset](./riscv_dis_shift_xlen) fixes that by adding `xlen` argument to `match_func` (in opcode entries).
 
 Idea 2 patchset (this patchset) fixes that by printing `invalid0x[SHAMT]` instead of actual shift width (`SHAMT` in hexadecimal).
+
+# Styling Support
+
+This patchset supports styling.
+Invalid shift amounts are printed as `text`, not `immediate`.
+
+![`invalid0x20` (an invalid shift amount) has different color than `0x15` (a valid shift amount)](img/riscv-dis-shift-xlen-2-styling.png)

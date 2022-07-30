@@ -22,3 +22,10 @@ Instead, I chose rather simple approach here: print `x16`-`x31` as an invalid op
 *   define that instruction before corresponding non-`RVE` instruction.
 
 I chose names `invalid16`-`invalid31` to represent original register names (`x16`-`x31`) but is it okay?  If we don't have to print "unrecognized instruction" (such as `.4byte`) on such `RVE`-reserved instrucitons, this patch would be the simplest solution for the `RV32E` diassembler support.
+
+# Styling Support
+
+This patchset supports styling.
+RVE-reserved registers are printed as `text`, not `register`.
+
+![`invalid31` (an RVE-reserved register) has different color than `a5` (a valid GPR)](img/riscv-dis-rv32e-styling.png)
