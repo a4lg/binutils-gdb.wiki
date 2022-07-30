@@ -21,7 +21,7 @@
 *   [Disassembler: Cache instruction class support](./riscv_dis_opts_cache_support)
 *   [Disassembler: Use `xlen` on `ADDIW` address sequence](./riscv_dis_use_xlen_on_addr_addiw)
 
-# Feature Description
+# Feature Summary
 
 To improve the core disassembler (both for performance and feature), this patchset now implements several optimizations for further performance on objdump and GDB.
 
