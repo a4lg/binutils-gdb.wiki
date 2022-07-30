@@ -58,7 +58,7 @@ On disassembling linked RISC-V ELF programs using `objdump`, performance improve
 
 Note that a few percent may be compensated by future non-performance changes.  In fact, some performance changes for `objdump -d` hurts GDB performance a bit because of extra initialization (which is caused per instruction on the current GDB design).
 
-This is relative to the latest master (commit `8e883b5e112`).
+This is relative to the latest master at the time of the benchmack (commit `8e883b5e112`).
 
 ## `objdump -d` (ELF)
 
