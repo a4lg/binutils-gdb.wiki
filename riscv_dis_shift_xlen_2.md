@@ -18,7 +18,7 @@ In the disassembler, there's no validation whether shift amount is valid on spec
 
 [Idea 1 patchset](./riscv_dis_shift_xlen) fixes that by adding `xlen` argument to `match_func` (in opcode entries).
 
-Idea 2 patchset (this patchset) fixes that by printing `invalid0x[SHAMT]` instead of actual shift width (`SHAMT` in hexadecimal).
+Idea 2 patchset (this patchset) fixes that by printing `invalid0x[SHAMT]` instead of actual shift width (`SHAMT` in hexadecimal).  If we don't have to print "unrecognized instruction" (such as `.4byte`) on instrucitons with invalid shift amounts, this patch would be the simplest solution for the invalid shift amount checking support on the disassembler.
 
 # Styling Support
 
