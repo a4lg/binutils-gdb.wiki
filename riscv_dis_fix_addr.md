@@ -35,11 +35,11 @@ if (instruction is ADDIW or C.ADDIW)
 
 In here, it implicitly sign-extends an `int`-typed variable `offset` to generate an address.  (3) is the direct  cause of PR29342 but other locations have similar issue.
 
-On an example provided by Anvin, `IOREG_FOO` has an address value of `0xffffff00`.
+On an example provided by Peter, `IOREG_FOO` has an address value of `0xffffff00`.
 However, due to incorrect sign-extension, the disassembler considers that the `sw` instruction operates on an incorrect address `0xffffffff_ffffff00` **even on RV32**.
 This affects symbol lookup.  So, we have to mask (and zero-extend) the address on RV32 to get correct address `0xffffff00`.
 
-Also, the background provided by Anvin gives us a context: highest address space may be important for some systems/programs.
+Also, the background provided by Peter gives us a context: highest address space may be important for some systems/programs.
 So, not only fixing PR29342, I decided to make the address `-1` (originally reserved as a non-printing address) printable by separating (a) the address to print and (b) whether the address should be printed.  This isn't zero-overhead but close to.
 
 This patchset:
