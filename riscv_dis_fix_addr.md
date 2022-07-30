@@ -45,7 +45,7 @@ So, not only fixing PR29342, I decided to make the address `-1` (originally rese
 This patchset:
 
 1.  fits an address into a 32-bit value on RV32 (resolves PR29342)
-2.  makes the highest address printable (0xffffffff can be printed as a real symbol)
+2.  makes the highest address printable (`0xffffffff` (RV32) and `0xffffffff_ffffffff` (RV64) can be printed as a real symbol)
 3.  clarifies the meaning of the `wide` argument (`is_addiw` fits the context).
 
 It also has new testcases and a testcase modification (it seems `lla32.d` is affected by this patchset but not harmful so that modifying the testcase `lla32.d` seemed better).
