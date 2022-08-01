@@ -72,6 +72,8 @@ This is relative to the latest master at the time of the benchmack (commit `f493
 
 Due to extra overhead handling many debugging information and symbols, disassembling `*.o` will be relatively slower.
 
+Some overhead will be handled in the next batch of the disassembler optimization.
+
 ## `objdump -d` (ELF-based archive)
 
 | Program                          | Improvements |
@@ -80,6 +82,8 @@ Due to extra overhead handling many debugging information and symbols, disassemb
 | newlib (`libc.a`)                |    6.0-11.8% |
 
 Due to extra archive file handling, disassembler performance improvements are not large enough.
+
+Some overhead will be handled in the next batch of the disassembler optimization.
 
 ## `objdump -D` (binary)
 
