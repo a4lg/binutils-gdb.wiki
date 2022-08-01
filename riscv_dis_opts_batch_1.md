@@ -58,17 +58,17 @@ On disassembling linked RISC-V ELF programs using `objdump`, performance improve
 
 Note that a few percent may be compensated by future non-performance changes.  In fact, some performance changes for `objdump -d` hurts GDB performance a bit because of extra initialization (which is caused per instruction on the current GDB design).
 
-This is relative to the latest master at the time of the benchmack (commit `8e883b5e112`).
+This is relative to the latest master at the time of the benchmack (commit `f493c2174ef`).
 
 ## `objdump -d` (ELF)
 
 | Program                          | Improvements | Notes              |
 |:-------------------------------- | ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |   29.0-32.8% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |   42.3-42.5% |                    |
-| Linux kernel 5.18 (`vmlinux`)    |   27.3-29.2% |                    |
-| Linux kernel 5.18 (`vmlinux.o`)  |    2.5-14.8% | Not finally linked |
-| glibc (`libc.so.6`)              |   26.7-30.5% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |   26.2-33.3% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |   30.2-32.5% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |   26.2-28.1% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |    3.1-14.5% | Not finally linked |
+| glibc (`libc.so.6`)              |   22.3-25.4% |                    |
 
 Due to extra overhead handling many debugging information and symbols, disassembling `*.o` will be relatively slower.
 
@@ -76,8 +76,8 @@ Due to extra overhead handling many debugging information and symbols, disassemb
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| glibc (`libc.a`)                 |     6.5-7.2% |
-| newlib (`libc.a`)                |    7.0-10.6% |
+| glibc (`libc.a`)                 |     6.7-7.5% |
+| newlib (`libc.a`)                |    6.0-11.8% |
 
 Due to extra archive file handling, disassembler performance improvements are not large enough.
 
@@ -85,61 +85,49 @@ Due to extra archive file handling, disassembler performance improvements are no
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| Linux kernel 5.18 (`vmlinux`)    |  73.3-101.1% |
-| Random files (`/dev/urandom`)    |  91.9-113.9% |
-| 1M (1048576) CSR instructions    |       374.1% |
+| Linux kernel 5.18 (`vmlinux`)    |  69.2-102.1% |
+| Random files (`/dev/urandom`)    |  92.5-115.3% |
+| 1M (1048576) CSR instructions    |       374.8% |
 
 ## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements |
 |:------------------------------------------------ | ------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |        30.8% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |        91.6% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |   80.0-80.5% |
-| 1M (1048576) CSR instructions (ELF)              |       220.1% |
+| Linux kernel 5.18 (`vmlinux`) with debug info    |        30.3% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |        90.3% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |   63.5-64.2% |
+| 1M (1048576) CSR instructions (ELF)              |       207.9% |
 
 ## Batch: `objdump -d` on Linux distribution
 
-### Serial Run: All `/usr/bin` Programs
+### Serial Run: All ELF Files Under the Directory
 
-| System                                         |    N | Improvements |
-|:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |        25.2% |
-| Debian unstable (as of 2022-07-20)             |  269 |        25.4% |
-
-### Parallel Run: Top 100 in Size (including data-only ELFs)
-
-| System                                         |    N | Improvements |
-|:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |        13.0% |
-| Debian unstable (as of 2022-07-20)             |  100 |         5.0% |
+| System                                         | Path       |    N | Improvements |
+|:---------------------------------------------- | ---------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |        23.8% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |        21.2% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |        14.2% |
+| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |        10.7% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        13.4% |
-| Debian unstable (as of 2022-07-20)             |  946 |         6.8% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        12.5% |
+| Debian unstable (as of 2022-07-20)             |  946 |         3.3% |
 
 ## Batch: `objdump -D` (as binary) on Linux distribution
 
-### Serial Run: All `/usr/bin` Programs
+### Serial Run: All ELF Files Under the Directory
 
-| System                                         |    N | Improvements |
-|:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  563 |        50.0% |
-| Debian unstable (as of 2022-07-20)             |  269 |        42.1% |
-
-### Parallel Run: Top 100 in Size (including data-only ELFs)
-
-| System                                         |    N | Improvements |
-|:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  |  100 |        70.5% |
-| Debian unstable (as of 2022-07-20)             |  100 |        50.0% |
+| System                                         | Path       |    N | Improvements |
+|:---------------------------------------------- | ---------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |        48.0% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |        38.9% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        56.2% |
-| Debian unstable (as of 2022-07-20)             |  946 |        43.6% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        54.9% |
+| Debian unstable (as of 2022-07-20)             |  946 |        43.3% |
