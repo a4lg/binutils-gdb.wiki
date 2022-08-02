@@ -10,7 +10,7 @@
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)
 *   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)
 
-# Feature Summary
+# Feature Description
 
 This is the second batch of the disassembler optimization.
 
