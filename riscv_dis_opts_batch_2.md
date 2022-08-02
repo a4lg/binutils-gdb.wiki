@@ -28,7 +28,7 @@ Following dumps are excerpts from the gprof profiler output of: `objdump -d vmli
 | Mapping Symbols        |       2 225 |
 | Disassembler Lines (*) |   2 448 651 |
 
-(*): A disassembler line is counted as all `address: representation (instruction|data)` lines.
+(*): A disassembler line is a line with `address: representation (instruction|data)`.
 
 ### Before Batch 1
 ```
