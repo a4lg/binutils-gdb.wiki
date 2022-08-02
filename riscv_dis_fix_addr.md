@@ -51,3 +51,79 @@ This patchset:
 3.  clarifies the meaning of the `wide` argument (`is_addiw` fits the context).
 
 It also has new testcases and a testcase modification (it seems `lla32.d` is affected by this patchset but not harmful so that modifying the testcase `lla32.d` seemed better).
+
+# Benchmarks
+
+On disassembling linked RISC-V ELF programs using `objdump`, this patchset imposes a small performance penalty. This is usually 1% but around 4% on binary files.
+
+Interestingly, [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1) shadows this degration.
+
+This is relative to the latest master at the time of the benchmack (commit `f493c2174ef`).
+
+## `objdump -d` (ELF)
+
+| Program                          | Improvements   | Notes              |
+|:-------------------------------- | --------------:| ------------------ |
+| Busybox 1.35.1 (`RV64GC`)        | (-1.1)-(-0.5)% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |    (-0.1)-0.9% |                    |
+| Linux kernel 5.18 (`vmlinux`)    | (-1.5)-(-1.5)% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |    (-0.5)-0.5% | Not finally linked |
+| glibc (`libc.so.6`)              | (-2.6)-(-1.0)% |                    |
+
+## `objdump -d` (ELF-based archive)
+
+| Program                          | Improvements |
+|:-------------------------------- | ------------:|
+| glibc (`libc.a`)                 |     0.8-1.2% |
+| newlib (`libc.a`)                |     1.1-2.3% |
+
+## `objdump -D` (binary)
+
+| Program                          | Improvements   |
+|:-------------------------------- | --------------:|
+| Linux kernel 5.18 (`vmlinux`)    | (-5.4)-(-3.6)% |
+| Random files (`/dev/urandom`)    | (-4.2)-(-3.3)% |
+| 1M (1048576) CSR instructions    |        (-4.0)% |
+
+## `gdb`: `disas` of near all code region
+
+| Program                                          | Improvements |
+|:------------------------------------------------ | ------------:|
+| Linux kernel 5.18 (`vmlinux`) with debug info    |         0.9% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |         2.0% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |     1.1-3.0% |
+| 1M (1048576) CSR instructions (ELF)              |         3.1% |
+
+## Batch: `objdump -d` on Linux distribution
+
+### Serial Run: All ELF Files Under the Directory
+
+| System                                         | Path       |    N | Improvements |
+|:---------------------------------------------- | ---------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |      (-0.7)% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |      (-1.0)% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |         0.1% |
+| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |      (-0.1)% |
+
+### Parallel Run: All (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |      (-0.0)% |
+| Debian unstable (as of 2022-07-20)             |  946 |      (-0.4)% |
+
+## Batch: `objdump -D` (as binary) on Linux distribution
+
+### Serial Run: All ELF Files Under the Directory
+
+| System                                         | Path       |    N | Improvements |
+|:---------------------------------------------- | ---------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |      (-4.0)% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |      (-4.2)% |
+
+### Parallel Run: All (including data-only ELFs)
+
+| System                                         |    N | Improvements |
+|:---------------------------------------------- | ----:| ------------:|
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |      (-3.7)% |
+| Debian unstable (as of 2022-07-20)             |  946 |      (-2.3)% |
