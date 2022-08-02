@@ -9,6 +9,7 @@
 
 *   Upcoming (Pending): [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)  
     It also touches the core disassembler.
+    *   [Rebased `riscv-dis-opts-batch-1` branch](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1.new) is available
 
 # Issue Solved
 
