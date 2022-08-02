@@ -88,13 +88,13 @@ We parse `$x` symbol as a start of the code region and `$d` as a start of the da
 To do a mapping-aware disassembling, we have to check the symbol table and update the state (code or data) if necessary.
 This is the role of the `riscv_get_map_state` function.
 
-... Yes, the cause is clear.  `riscv_search_mapping_symbol` and `riscv_data_length` functions use the linear search algorithm to find mapping symbols but this is very inefficient.
+... Yes, the cause is clear.  `riscv_search_mapping_symbol` and `riscv_data_length` functions use the linear search algorithm to find mapping symbols but this is very inefficient.  There are other factors:
 
 *   The symbol table contains many non-mapping symbols.
 *   The symbol table is sorted by address, then section (not section, then address).  
     We normally have to check whether the section of the mapping symbol matches to the address we are disassembling.  This sort order is not good for finding mapping symbols.
 
-In fact, not inlined `riscv_get_map_state` function is called... about 4.3 billion times... for just about 2.45 million instructions/words.
+In fact, not inlined `riscv_get_map_state` function is called... about 4.30 billion times... for just about 2.45 million instructions/words.
 
 ## What this Patchset Does
 
@@ -113,8 +113,8 @@ If we can remember and reuse the last mapping symbol (used), we could instead us
 Reusing the last mapping symbol is what the current disassembler does.  However, it's not efficient much because the symbol table is dirty and must go backward to find suitable mapping symbol.
 After making the smaller table, we no longer need to scan unrelated symbols.
 
-As a result, 4.3 billion times of the symbol traversal turns into about 2.46 million mapping symbol traversal.
-Yes, overhead is reduced to nearly 1/2,000.  That would eliminate most of the non-disassembling target-specific overhead.
+As a result, 4.30 billion times of the symbol traversal turns into about 2.46 million mapping symbol traversal.
+Yes. In this case, the overhead is less than 1/1,000.  That would eliminate most of the non-disassembling target-specific overhead.
 
 ## Benchmarking Optimization Effects
 
