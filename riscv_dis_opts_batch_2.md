@@ -113,7 +113,7 @@ If we can remember and reuse the last mapping symbol (used), we could instead us
 Reusing the last mapping symbol is what the current disassembler does.  However, it's not efficient much because the symbol table is dirty and must go backward to find suitable mapping symbol.
 After making the smaller table, we no longer need to scan unrelated symbols.
 
-As a result, 4.3 billion times of the symbol traversal turns into about 2.45 million mapping symbol traversal.
+As a result, 4.3 billion times of the symbol traversal turns into about 2.46 million mapping symbol traversal.
 Yes, overhead is reduced to nearly 1/2,000.  That would eliminate most of the non-disassembling target-specific overhead.
 
 ## Benchmarking Optimization Effects
