@@ -1,6 +1,7 @@
 # Disassembler: Core improvements and optimizations (batch 1)
 
 *   Branch: [`riscv-dis-opts-batch-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1)
+    *   Rebased against [`riscv-dis-fix-addr`](./riscv_dis_fix_addr): [`riscv-dis-opts-batch-1.new`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1.new)
 *   Tracking PR: [#28 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/28)
 *   Mailing List:
     *   Not yet
@@ -9,6 +10,7 @@
 
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)  
     It also touches the core disassembler.
+    *   [Rebased branch](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1.new) is available
 *   Pending: [Disassembler: Implement "generic subsets"](./riscv_dis_generics) (PATCH v1 only)  
     It also changes the core disassembler.  Note that the latest version depends on this patchset.
 *   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)  
@@ -72,7 +74,7 @@ This is relative to the latest master at the time of the benchmack (commit `f493
 
 Due to extra overhead handling many debugging information and symbols, disassembling `*.o` will be relatively slower.
 
-Some overhead will be handled in the next batch of the disassembler optimization.
+Some overhead will be handled in [the next batch of the disassembler optimization](./riscv_dis_opts_batch_2).
 
 ## `objdump -d` (ELF-based archive)
 
@@ -83,7 +85,7 @@ Some overhead will be handled in the next batch of the disassembler optimization
 
 Due to extra archive file handling, disassembler performance improvements are not large enough.
 
-Some overhead will be handled in the next batch of the disassembler optimization.
+Some overhead will be handled in [the next batch of the disassembler optimization](./riscv_dis_opts_batch_2).
 
 ## `objdump -D` (binary)
 
