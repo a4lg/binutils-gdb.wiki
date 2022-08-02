@@ -83,7 +83,7 @@ So, let's focus on the first two.
 `print_insn_riscv` is a dispatcher function.
 Actually, most of the time we run this function, we are running inlined `riscv_search_mapping_symbol` function.  It searches for suitable *mapping symbol*.
 
-Mapping symbols are special-purpose symbols that determines whether the specified location is code or data.
+Mapping symbols are special-purpose symbols that determine whether the specified location is code or data.
 We parse `$x` symbol as a start of the code region and `$d` as a start of the data.
 To do a mapping-aware disassembling, we have to check the symbol table and update the state (code or data) if necessary.
 This is the role of the `riscv_get_map_state` function.
