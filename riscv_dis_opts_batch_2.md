@@ -18,7 +18,17 @@ This is the second batch of the disassembler optimization.
 
 ## Benchmarking Overhead
 
-Following dumps are excerpts from the gprof profiler output of: `objdump -d vmlinux-5.18-debug1.o` (Linux kernel 5.18, `vmlinux.o` with debug symbols enabled).
+Following dumps are excerpts from the gprof profiler output of: `objdump -d vmlinux-5.18-debug1.o` (Linux kernel 5.18, `vmlinux.o` with debug symbols enabled).  This is the one of the worst cases I have observed.
+
+| Name                   | Value       |
+| ---------------------- | -----------:|
+| File Size              | 683 065 480 |
+| Text Sections          |          12 |
+| Symbols                |   9 554 485 |
+| Mapping Symbols        |       2 225 |
+| Disassembler Lines (*) |   2 448 651 |
+
+(*): A disassembler line is counted as all `address: representation (instruction|data)` lines.
 
 ### Before Batch 1
 ```
