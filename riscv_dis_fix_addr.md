@@ -54,7 +54,7 @@ It also has new testcases and a testcase modification (it seems `lla32.d` is aff
 
 # Benchmarks
 
-On disassembling linked RISC-V ELF programs using `objdump`, this patchset imposes a small performance penalty. This is usually 1% but around 4% on binary files.
+On disassembling programs using `objdump`, this patchset imposes a small performance penalty. This is usually around 1% but around 4% on binary files.
 
 Interestingly, [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1) shadows this degration.
 
