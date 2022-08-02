@@ -67,7 +67,7 @@ Each sample counts as 0.01 seconds.
   0.06    108.06     0.07   17831262     0.00     0.00  objdump_styled_sprintf
   0.06    108.13     0.07    9564476     0.00     0.00  bfd_elf64_swap_symbol_in
 ```
-They look pretty similar. The main overhead of this case stays the same after Batch 1.
+They look pretty similar. The main overhead of this case stays the same after [the Batch 1](./riscv_dis_opts_batch_1).
 
 ## Analysis
 
