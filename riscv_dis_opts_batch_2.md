@@ -113,6 +113,10 @@ If we can remember and reuse the last mapping symbol (used), we could instead us
 Reusing the last mapping symbol is what the current disassembler does.  However, it's not efficient much because the symbol table is dirty and must go backward to find suitable mapping symbol.
 After making the smaller table, we no longer need to scan unrelated symbols.
 
+We can reduce the number of binary search further.
+Before this patch, it did not try to reuse the last mapping symbol if a "stop offset" is changed (usually when the target function changes).
+However, on usual `objdump` usecases, we continue disassembling (we usually don't skip much) so that most of the last mapping symbols can be actually reused.  So, the author changed so that we reuse last mapping symbol when the last printed address matches the current address without changing the section.
+
 As a result, 4.30 billion times of the symbol traversal turns into about 2.46 million mapping symbol traversal.
 Yes. In this case, the overhead is less than 1/1,000.  That would eliminate most of the non-disassembling target-specific overhead.
 
