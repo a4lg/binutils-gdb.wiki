@@ -7,7 +7,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Combined floating point enhancements](./riscv_float_combined)
 *   [Extension: `Zmmul`](./riscv_zmmul)
 *   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)
-*   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)
+*   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)

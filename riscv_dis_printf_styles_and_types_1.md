@@ -1,0 +1,28 @@
+# Disassembler: Fix types and styles
+
+*   Branch: [`riscv-dis-printf-styles-and-types-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-printf-styles-and-types-1)
+*   Tracking PR: [#32 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/32)
+*   Mailing List:
+    *   Not yet
+
+# Conflicts With
+
+*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)  
+    It also touches the same location.
+
+# Issues Solved / Feature Summary
+
+This patchset fixes typing and styling error on the RISC-V disassembler.
+
+## Styling
+
+*   Print real immediates with the `immediate` style (`PATCH 1/4`)
+*   Print comma and tabs with the `text` style (`PATCH 4/4`)
+
+## Typing on `printf`
+
+*   Fix wrong type for `%x` format specifier (`PATCH 2/4`)
+
+## Small Optimization
+
+*   Use smallest portable types possible to print (`PATCH 3/4`)

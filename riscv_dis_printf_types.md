@@ -1,5 +1,7 @@
 # Disassembler: Fix `printf` types on `riscv-dis.c`
 
+*   Status: WITHDRAWN  
+    [Combined with another fixes and superseded by `riscv-dis-printf-styles-and-types-1`](./riscv_dis_printf_styles_and_types_1)
 *   Branch: [`riscv-dis-printf-types`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-printf-types)
 *   Tracking PR: [#24 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/24)
 *   Mailing List:
