@@ -3,7 +3,7 @@
 *   Branch: [`riscv-dis-printf-styles-and-types-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-printf-styles-and-types-1)
 *   Tracking PR: [#32 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/32)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-August/122172.html) (2022-08-03)
 
 # Conflicts With
 
