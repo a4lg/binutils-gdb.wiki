@@ -58,41 +58,41 @@ On disassembling programs using `objdump`, this patchset imposes a small perform
 
 Interestingly, [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1) shadows this degration.
 
-This is relative to the latest master at the time of the benchmack (commit `f493c2174ef`).
+This is relative to the latest master at the time of the benchmack (commit `8aaafe957ce`).
 
 ## `objdump -d` (ELF)
 
 | Program                          | Improvements   | Notes              |
 |:-------------------------------- | --------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        | (-1.1)-(-0.5)% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |    (-0.1)-0.9% |                    |
-| Linux kernel 5.18 (`vmlinux`)    | (-1.5)-(-1.5)% |                    |
-| Linux kernel 5.18 (`vmlinux.o`)  |    (-0.5)-0.5% | Not finally linked |
-| glibc (`libc.so.6`)              | (-2.6)-(-1.0)% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |    (-0.1)-0.3% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |       0.1-0.5% |                    |
+| Linux kernel 5.18 (`vmlinux`)    | (-0.3)-(-0.0)% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |       0.3-0.4% | Not finally linked |
+| glibc (`libc.so.6`)              | (-0.8)-(-0.0)% |                    |
 
 ## `objdump -d` (ELF-based archive)
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| glibc (`libc.a`)                 |     0.8-1.2% |
-| newlib (`libc.a`)                |     1.1-2.3% |
+| glibc (`libc.a`)                 |     1.0-1.4% |
+| newlib (`libc.a`)                |     1.6-2.1% |
 
 ## `objdump -D` (binary)
 
 | Program                          | Improvements   |
 |:-------------------------------- | --------------:|
-| Linux kernel 5.18 (`vmlinux`)    | (-5.4)-(-3.6)% |
-| Random files (`/dev/urandom`)    | (-4.2)-(-3.3)% |
-| 1M (1048576) CSR instructions    |        (-4.0)% |
+| Linux kernel 5.18 (`vmlinux`)    |    (-1.1)-0.5% |
+| Random files (`/dev/urandom`)    |    (-0.7)-3.0% |
+| 1M (1048576) CSR instructions    |        (-0.5)% |
 
 ## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements |
 |:------------------------------------------------ | ------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |         0.9% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |         2.0% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |     1.1-3.0% |
-| 1M (1048576) CSR instructions (ELF)              |         3.1% |
+| Linux kernel 5.18 (`vmlinux`) with debug info    |         0.7% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |         0.9% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |     1.0-1.3% |
+| 1M (1048576) CSR instructions (ELF)              |         1.0% |
 
 ## Batch: `objdump -d` on Linux distribution
 
@@ -100,17 +100,17 @@ This is relative to the latest master at the time of the benchmack (commit `f493
 
 | System                                         | Path       |    N | Improvements |
 |:---------------------------------------------- | ---------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |      (-0.7)% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |      (-1.0)% |
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |         0.1% |
-| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |      (-0.1)% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |      (-0.1)% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |         0.3% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |         1.0% |
+| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |         1.3% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |      (-0.0)% |
-| Debian unstable (as of 2022-07-20)             |  946 |      (-0.4)% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         0.0% |
+| Debian unstable (as of 2022-07-20)             |  946 |         0.8% |
 
 ## Batch: `objdump -D` (as binary) on Linux distribution
 
@@ -118,12 +118,12 @@ This is relative to the latest master at the time of the benchmack (commit `f493
 
 | System                                         | Path       |    N | Improvements |
 |:---------------------------------------------- | ---------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |      (-4.0)% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |      (-4.2)% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |      (-1.3)% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |      (-0.1)% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |      (-3.7)% |
-| Debian unstable (as of 2022-07-20)             |  946 |      (-2.3)% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |      (-0.5)% |
+| Debian unstable (as of 2022-07-20)             |  946 |      (-0.5)% |

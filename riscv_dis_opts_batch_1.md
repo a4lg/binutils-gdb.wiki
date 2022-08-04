@@ -60,17 +60,17 @@ On disassembling linked RISC-V ELF programs using `objdump`, performance improve
 
 Note that a few percent may be compensated by future non-performance changes.  In fact, some performance changes for `objdump -d` hurts GDB performance a bit because of extra initialization (which is caused per instruction on the current GDB design).
 
-This is relative to the latest master at the time of the benchmack (commit `f493c2174ef`).
+This is relative to the latest master at the time of the benchmack (commit `8aaafe957ce`).
 
 ## `objdump -d` (ELF)
 
 | Program                          | Improvements | Notes              |
 |:-------------------------------- | ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |   26.2-33.3% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |   30.2-32.5% |                    |
-| Linux kernel 5.18 (`vmlinux`)    |   26.2-28.1% |                    |
-| Linux kernel 5.18 (`vmlinux.o`)  |    3.1-14.5% | Not finally linked |
-| glibc (`libc.so.6`)              |   22.3-25.4% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |   30.7-34.7% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |   43.4-44.1% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |   28.0-30.2% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |    2.6-15.5% | Not finally linked |
+| glibc (`libc.so.6`)              |   27.4-31.9% |                    |
 
 Due to extra overhead handling many debugging information and symbols, disassembling `*.o` will be relatively slower.
 
@@ -80,8 +80,8 @@ Some overhead will be handled in [the next batch of the disassembler optimizatio
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| glibc (`libc.a`)                 |     6.7-7.5% |
-| newlib (`libc.a`)                |    6.0-11.8% |
+| glibc (`libc.a`)                 |     7.7-8.3% |
+| newlib (`libc.a`)                |    9.3-12.7% |
 
 Due to extra archive file handling, disassembler performance improvements are not large enough.
 
@@ -91,18 +91,18 @@ Some overhead will be handled in [the next batch of the disassembler optimizatio
 
 | Program                          | Improvements |
 |:-------------------------------- | ------------:|
-| Linux kernel 5.18 (`vmlinux`)    |  69.2-102.1% |
-| Random files (`/dev/urandom`)    |  92.5-115.3% |
-| 1M (1048576) CSR instructions    |       374.8% |
+| Linux kernel 5.18 (`vmlinux`)    |   70.4-91.5% |
+| Random files (`/dev/urandom`)    |  97.3-114.0% |
+| 1M (1048576) CSR instructions    |       377.7% |
 
 ## `gdb`: `disas` of near all code region
 
 | Program                                          | Improvements |
 |:------------------------------------------------ | ------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |        30.3% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |        90.3% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |   63.5-64.2% |
-| 1M (1048576) CSR instructions (ELF)              |       207.9% |
+| Linux kernel 5.18 (`vmlinux`) with debug info    |        31.5% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |        87.5% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |   66.7-67.1% |
+| 1M (1048576) CSR instructions (ELF)              |       204.6% |
 
 ## Batch: `objdump -d` on Linux distribution
 
@@ -110,17 +110,17 @@ Some overhead will be handled in [the next batch of the disassembler optimizatio
 
 | System                                         | Path       |    N | Improvements |
 |:---------------------------------------------- | ---------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |        23.8% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |        21.2% |
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |        14.2% |
-| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |        10.7% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |        26.3% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |        26.6% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |        15.8% |
+| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |        12.0% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        12.5% |
-| Debian unstable (as of 2022-07-20)             |  946 |         3.3% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        13.2% |
+| Debian unstable (as of 2022-07-20)             |  946 |         2.3% |
 
 ## Batch: `objdump -D` (as binary) on Linux distribution
 
@@ -128,12 +128,12 @@ Some overhead will be handled in [the next batch of the disassembler optimizatio
 
 | System                                         | Path       |    N | Improvements |
 |:---------------------------------------------- | ---------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |        48.0% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |        38.9% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |        50.0% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |        43.2% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements |
 |:---------------------------------------------- | ----:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        54.9% |
-| Debian unstable (as of 2022-07-20)             |  946 |        43.3% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        57.7% |
+| Debian unstable (as of 2022-07-20)             |  946 |        44.9% |
