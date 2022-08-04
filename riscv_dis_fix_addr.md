@@ -5,6 +5,7 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/122084.html) (2022-07-29)
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-August/122136.html) (2022-08-02)
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-August/122196.html) (2022-08-03)
 
 # Conflicts With
 
@@ -54,7 +55,7 @@ It also has new testcases and a testcase modification (it seems `lla32.d` is aff
 
 # Benchmarks
 
-On disassembling programs using `objdump`, this patchset imposes a small performance penalty. This is usually around 1% but around 4% on binary files.
+On disassembling programs using `objdump`, this patchset imposes a small performance penalty. This is usually around 1%.
 
 Interestingly, [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1) shadows this degration.
 
