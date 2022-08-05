@@ -90,6 +90,7 @@ This is the role of the `riscv_get_map_state` function.
 
 ... Yes, the cause is clear.  `riscv_search_mapping_symbol` and `riscv_data_length` functions use the linear search algorithm to find mapping symbols but this is very inefficient.  There are other factors:
 
+*   `riscv_search_mapping_symbol` used `symtab_pos` for search hints (usually a beginning of a function) but this is not a good hint to search.  This is because mapping symbols are not (or rarely) related to the functions.  Most of the time, it ends up with scanning many symbols per instruction.
 *   The symbol table contains many non-mapping symbols.
 *   The symbol table is sorted by address, then section (not section, then address).  
     We normally have to check whether the section of the mapping symbol matches to the address we are disassembling.  This sort order is not good for finding mapping symbols.
