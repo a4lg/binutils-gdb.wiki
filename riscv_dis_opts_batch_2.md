@@ -154,17 +154,17 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 
 # Aggregate Performance Improvements
 
-This is relative to commit `8aaafe957ce` plus two prerequisites above.  [Batch 1](./riscv_dis_opts_batch_1) required some modification to rebase against [Disassembler: Fix address printer](./riscv_dis_fix_addr).
+This is relative to commit `b82817674f4` plus two prerequisites above.  [Batch 1](./riscv_dis_opts_batch_1) required some modification to rebase against [Disassembler: Fix address printer](./riscv_dis_fix_addr).
 
 ## `objdump -d` (ELF)
 
 | Program                          | Improvements | Aggr. 1+2    | Notes              |
 |:-------------------------------- | ------------:| ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |     0.7-1.9% |   33.2-35.6% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |     2.9-3.3% |   47.8-48.2% |                    |
-| Linux kernel 5.18 (`vmlinux`)    |   10.6-16.6% |   44.0-49.2% |                    |
-| Linux kernel 5.18 (`vmlinux.o`)  |  85.7-264.4% | 114.5-273.9% | Not finally linked |
-| glibc (`libc.so.6`)              |     1.7-2.9% |   30.8-35.5% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |     0.1-2.5% |   33.0-33.9% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |     2.8-3.0% |   47.8-48.2% |                    |
+| Linux kernel 5.18 (`vmlinux`)    |   10.7-17.7% |   44.2-51.1% |                    |
+| Linux kernel 5.18 (`vmlinux.o`)  |  86.2-257.3% | 115.5-269.1% | Not finally linked |
+| glibc (`libc.so.6`)              |     3.0-3.2% |   31.8-36.8% |                    |
 
 Regular programs won't benefit much.  The Linux kernel (`vmlinux`) is an exception.
 
@@ -174,8 +174,8 @@ Because this patchset removes most of the archive/symbol overhead, performance o
 
 | Program                          | Improvements | Aggr. 1+2    |
 |:-------------------------------- | ------------:| ------------:|
-| glibc (`libc.a`)                 | 472.5-498.3% | 519.6-546.9% |
-| newlib (`libc.a`)                | 114.4-118.5% | 137.1-145.7% |
+| glibc (`libc.a`)                 | 471.4-496.0% | 520.1-547.3% |
+| newlib (`libc.a`)                | 114.5-118.9% | 137.4-145.8% |
 
 Just like `vmlinux.o`, static libraries (`*.a`) benefit well from this optimization.
 
@@ -183,22 +183,22 @@ Just like `vmlinux.o`, static libraries (`*.a`) benefit well from this optimizat
 
 | Program                          | Improvements | Aggr. 1+2    |
 |:-------------------------------- | ------------:| ------------:|
-| Linux kernel 5.18 (`vmlinux`)    |     1.0-1.5% |   73.0-93.5% |
-| Random files (`/dev/urandom`)    |     0.0-1.1% |  99.4-116.1% |
-| 1M (1048576) CSR instructions    |         1.4% |       384.2% |
+| Linux kernel 5.18 (`vmlinux`)    |     1.5-1.6% |   72.6-98.4% |
+| Random files (`/dev/urandom`)    |     0.8-1.4% |  94.1-116.6% |
+| 1M (1048576) CSR instructions    |         1.6% |       386.5% |
 
 Binary file handling is not improved and most of "changes" should be regarded as noise.
 
 ## `gdb`: `disas` of near all code region
 
-| Program                                          | Improvements | Aggr. 1+2    |
-|:------------------------------------------------ | ------------:| ------------:|
-| Linux kernel 5.18 (`vmlinux`) with debug info    |      (-0.4)% |        31.0% |
-| Linux kernel 5.18 (`vmlinux`) without debug info |         1.3% |        89.9% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |     0.6-0.9% |   68.0-68.4% |
-| 1M (1048576) CSR instructions (ELF)              |         1.4% |       208.7% |
+| Program                                          | Improvements   | Aggr. 1+2    |
+|:------------------------------------------------ | --------------:| ------------:|
+| Linux kernel 5.18 (`vmlinux`) with debug info    |        (-0.3)% |        30.4% |
+| Linux kernel 5.18 (`vmlinux`) without debug info |        (-0.6)% |        89.0% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 | (-0.5)-(-0.3)% |   65.2-65.6% |
+| 1M (1048576) CSR instructions (ELF)              |        (-0.8)% |       201.8% |
 
-GDB performance is roughly the same.
+GDB performance is slightly reduced.
 
 ## Batch: `objdump -d` on Linux distribution
 
@@ -206,10 +206,10 @@ GDB performance is roughly the same.
 
 | System                                         | Path       |    N | Improvements | Aggr. 1+2    |
 |:---------------------------------------------- | ---------- | ----:| ------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |         0.8% |        27.3% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |         0.3% |        26.9% |
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |        67.8% |        94.3% |
-| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |       162.4% |       193.8% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |         0.8% |        28.2% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |         0.2% |        27.8% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |        67.4% |        94.5% |
+| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |       161.9% |       193.7% |
 
 `/usr/lib` improvements are remarkable.  This affects all-system disassembling performance below.
 
@@ -217,8 +217,8 @@ GDB performance is roughly the same.
 
 | System                                         |    N | Improvements | Aggr. 1+2    |
 |:---------------------------------------------- | ----:| ------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        47.4% |        67.0% |
-| Debian unstable (as of 2022-07-20)             |  946 |       123.1% |       128.2% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |        47.4% |        67.8% |
+| Debian unstable (as of 2022-07-20)             |  946 |       115.3% |       129.6% |
 
 ## Batch: `objdump -D` (as binary) on Linux distribution
 
@@ -226,12 +226,12 @@ GDB performance is roughly the same.
 
 | System                                         | Path       |    N | Improvements | Aggr. 1+2    |
 |:---------------------------------------------- | ---------- | ----:| ------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |         0.7% |        51.0% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |         0.4% |        43.7% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |         0.4% |        51.2% |
+| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |         0.8% |        44.5% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                         |    N | Improvements | Aggr. 1+2    |
 |:---------------------------------------------- | ----:| ------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         0.5% |        58.5% |
-| Debian unstable (as of 2022-07-20)             |  946 |         0.3% |        45.4% |
+| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |         0.8% |        59.3% |
+| Debian unstable (as of 2022-07-20)             |  946 |         0.6% |        46.1% |
