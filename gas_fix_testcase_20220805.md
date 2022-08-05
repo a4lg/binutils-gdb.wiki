@@ -1,5 +1,6 @@
 # GAS: Fix a broken testcase (2022-08-05)
 
+*   Status: Merged for 2.40
 *   Branch: [`gas-fix-testcase-20220805`](https://github.com/a4lg/binutils-gdb/tree/gas-fix-testcase-20220805)
 *   Tracking PR: [#33 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/33)
 *   Mailing List:

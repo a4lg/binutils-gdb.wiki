@@ -11,7 +11,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
-*   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
