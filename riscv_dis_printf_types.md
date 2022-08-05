@@ -2,7 +2,7 @@
 
 *   Status: WITHDRAWN  
     [Combined with another fixes and superseded by `riscv-dis-printf-styles-and-types-1`](./riscv_dis_printf_styles_and_types_1)
-*   Branch: [`riscv-dis-printf-types`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-printf-types)
+*   Branch: [`riscv-dis-printf-types`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-printf-types)
 *   Tracking PR: [#24 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/24)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121790.html) (2022-07-13)
