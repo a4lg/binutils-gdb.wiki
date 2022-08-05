@@ -24,8 +24,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   Waiting for Some Prerequisites: [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)
 *   Waiting for Some Prerequisites: [Disassembler: Core improvements and optimizations (batch 2)](./riscv_dis_opts_batch_2)
 
-# Preparing for 2.40
-
 # Proposed
 
 
