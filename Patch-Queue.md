@@ -12,6 +12,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
+*   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 
