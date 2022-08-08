@@ -29,6 +29,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 *   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
+*   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
 
 ## Withdrawn / Combined with Another
 
