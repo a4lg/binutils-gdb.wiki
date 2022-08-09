@@ -1,5 +1,6 @@
 # Extension: `Zmmul`
 
+*   Status: Waiting for my copyright assignment (GDB) completes.
 *   Branch: [`riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/riscv-zmmul)
 *   Tracking PR: [#19 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/19)
 *   Mailing List:

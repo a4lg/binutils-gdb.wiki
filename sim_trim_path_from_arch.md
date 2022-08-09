@@ -1,5 +1,6 @@
 # `sim/testsuite`: Trim extra path from arch
 
+*   Status: Waiting for my copyright assignment (GDB) completes.
 *   Branch: [`sim-trim-path-from-arch`](https://github.com/a4lg/binutils-gdb/tree/sim-trim-path-from-arch)
 *   Tracking PR: [#26 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/26)
 *   Mailing List:
