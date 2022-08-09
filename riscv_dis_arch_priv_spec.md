@@ -1,6 +1,8 @@
 # Disassembler: Add overridable `priv-spec` and `arch` options
 
-*   Status: Waiting for [a prerequisite](./riscv_dis_opts_batch_1) to be Merged
+*   Status
+    *   Waiting for [a prerequisite](./riscv_dis_opts_batch_1) to be Merged
+    *   Waiting for my copyright assignment (GDB) completes.
 *   Branch: [`riscv-dis-arch-priv-spec`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-arch-priv-spec)
 *   Tracking PR: [#29 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/29)
 *   Mailing List:
