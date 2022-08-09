@@ -11,6 +11,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
+*   [GAS: Use `bool` on `riscv_set_options` members](./riscv_gas_use_bool_set_options)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
