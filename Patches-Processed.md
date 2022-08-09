@@ -16,7 +16,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Fix: Make ISA parser stricter (with code clarity improvement)](./riscv_isa_parser_stricter) (strict parser was based on my misunderstandings but small optimization is merged)
 *   [Fix: Remove RV128-only `fmv` instructions](./riscv_fmv_rv128)
 *   [Fix: `RV32Q` conflict no longer exists](./riscv_ext_rv32q_fix)
-*   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (RISC-V portion is merged)
+*   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (RISC-V portion)
 *   [I18N: Enablement on error messages (required extension names)](./riscv_ext_i18n_prepare)
 
 ## Rejected
