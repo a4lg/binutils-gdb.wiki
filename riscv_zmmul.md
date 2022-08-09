@@ -6,6 +6,7 @@
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121685.html) (2022-07-09)
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-July/121791.html) (2022-07-13)
     *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-July/121810.html) (2022-07-14)
+    *   [PATCH v4](https://sourceware.org/pipermail/binutils/2022-August/122300.html) (2022-08-09)
 
 # Feature Description
 
