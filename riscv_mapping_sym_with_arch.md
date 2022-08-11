@@ -1,0 +1,14 @@
+# RISC-V: Support mapping symbols with ISA string
+
+*   Branch: [`riscv-mapping-sym-with-arch`](https://github.com/a4lg/binutils-gdb/tree/riscv-mapping-sym-with-arch)
+*   Tracking PR: [#36 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/36)
+*   Mailing List:
+    *   Not yet
+
+# Based On
+
+*   [GAS: Use `bool` on `riscv_set_options` members](./riscv_gas_use_bool_set_options)
+
+# Feature Description
+
+It implements the [mapping symbols with ISA string as proposed by Kito Cheng](https://github.com/riscv-non-isa/riscv-elf-psabi-doc/pull/196).
