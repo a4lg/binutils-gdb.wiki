@@ -10,4 +10,4 @@
 According to the [RISC-V ABIs Specification, version 1.0-rc3](https://github.com/riscv-non-isa/riscv-elf-psabi-doc/releases/tag/v1.0-rc3), all vector registers are assigned DWARF register numbers.
 RISC-V ABIs Specification (riscv-elf-psabi-doc) is not ratified yet but at least frozen.  So, I consider it's stable to upstream it.  According to the documentation, it has register numbers 96 (`v0`) – 127 (`v31`).
 
-I also added DWARF register number tests not just for CSRs (existing) and vector registers (I just added), but also for GPRs (0-31) and FPRs (32-63).
+I also added DWARF register number tests not just for CSRs (existing) and vector registers (I just added), but also for GPRs (0–31) and FPRs (32–63).
