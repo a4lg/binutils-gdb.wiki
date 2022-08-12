@@ -3,7 +3,7 @@
 *   Branch: [`riscv-psabi-dwarf-vector-regs`](https://github.com/a4lg/binutils-gdb/tree/riscv-psabi-dwarf-vector-regs)
 *   Tracking PR: [#37 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/37)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-August/122390.html) (2022-08-12)
 
 # Feature Description
 
