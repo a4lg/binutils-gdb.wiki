@@ -31,7 +31,7 @@ if (high part of the register [for address sequence] is set)
     pd->print_addr = (high part) + offset;        // (1)
     unset high part (as used);
 }
-else if (base register == `gp' && __global_pointer$ is available)
+else if (base register == `gp' && __global_pointer$ is available (temporary variable is not -1))
     pd->print_addr = __global_pointer$ + offset;  // (2)
 else if (base register == `tp' || base register == `zero')
     pd->print_addr = offset;                      // (3)
