@@ -11,6 +11,8 @@
     *   [PATCH v5](https://sourceware.org/pipermail/binutils/2022-August/122314.html) (2022-08-09)
     *   [PATCH v6](https://sourceware.org/pipermail/binutils/2022-August/122415.html) (2022-08-13)
     *   [PATCH v7](https://sourceware.org/pipermail/binutils/2022-August/122552.html) (2022-08-24)
+    *   [PATCH v8](https://sourceware.org/pipermail/binutils/2022-August/122630.html) (2022-08-27)
+    *   [PATCH v9 (with incorrect subject line)](https://sourceware.org/pipermail/binutils/2022-August/122638.html) (2022-08-27)
 
 # Conflicts With
 
