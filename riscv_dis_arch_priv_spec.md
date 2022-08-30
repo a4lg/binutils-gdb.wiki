@@ -2,7 +2,6 @@
 
 *   Status
     *   Waiting for prerequisites (to complete)
-    *   Waiting for my copyright assignment (GDB) completes.
 *   Branch: [`riscv-dis-arch-priv-spec`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-arch-priv-spec)
 *   Tracking PR: [#29 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/29)
 *   Mailing List:
