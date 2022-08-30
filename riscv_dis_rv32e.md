@@ -1,6 +1,7 @@
 # Disassembler: `RV32E` support
 
-*   Status: Waiting for [a prerequisite](./riscv_dis_opts_minor_1) to be Merged
+*   Status
+    *   Waiting for prerequisites (to complete)
 *   Branch: [`riscv-dis-rv32e`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-rv32e)
 *   Tracking PR: [#21 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/21)
 *   Mailing List:

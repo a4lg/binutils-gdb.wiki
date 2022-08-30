@@ -1,6 +1,7 @@
 # Disassembler: Implement "generic subsets"
 
-*   Status: Waiting for [a prerequisite](./riscv_dis_opts_hashtable) to be Merged
+*   Status
+    *   Waiting for prerequisites (to complete)
 *   Branch: [`riscv-dis-generics`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-generics)
 *   Tracking PR: [#3 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/3)
 *   Mailing List:
