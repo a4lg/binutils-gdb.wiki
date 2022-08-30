@@ -53,3 +53,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (withdrawn and superseded by [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2))
 *   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)  
     (superseded by [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1))
+*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)  
+    (reorganizing)
+*   [Disassembler: Core improvements and optimizations (batch 2)](./riscv_dis_opts_batch_2)  
+    (reorganizing)

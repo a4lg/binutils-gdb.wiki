@@ -1,5 +1,7 @@
 # Disassembler: Core improvements and optimizations (batch 1)
 
+*   Status: WITHDRAWN  
+    Reorganizing to new batches
 *   Branch: [`riscv-dis-opts-batch-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1)
     *   Rebased against [`riscv-dis-fix-addr`](./riscv_dis_fix_addr): [`riscv-dis-opts-batch-1.new`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1.new)
 *   Tracking PR: [#28 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/28)

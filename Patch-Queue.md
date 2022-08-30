@@ -21,12 +21,10 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Queued
 
-*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)
-    *   Waiting for Parent Merge: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
-    *   Waiting for Parent Merge: [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
-    *   Waiting for Parent Merge: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
-*   Waiting for Some Prerequisites: [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)
-*   Waiting for Some Prerequisites: [Disassembler: Core improvements and optimizations (batch 2)](./riscv_dis_opts_batch_2)
+*   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
+*   Waiting for Some Prerequisites: [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
+*   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
+*   Waiting for Resolution of Some Conflicts: [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)
 
 # Proposed
 
