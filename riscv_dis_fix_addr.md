@@ -14,12 +14,6 @@
     *   [PATCH v8](https://sourceware.org/pipermail/binutils/2022-August/122630.html) (2022-08-27)
     *   [PATCH v9 (with incorrect subject line)](https://sourceware.org/pipermail/binutils/2022-August/122638.html) (2022-08-27)
 
-# Conflicts With
-
-*   Upcoming (Pending): [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)  
-    It also touches the core disassembler.
-    *   [Rebased `riscv-dis-opts-batch-1` branch](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1.new) is available
-
 # Issue Solved
 
 *   [PR 29342](https://sourceware.org/bugzilla/show_bug.cgi?id=29342)
