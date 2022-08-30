@@ -17,6 +17,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [`sim`: Update mailing list address](./sim_fix_ml)
+*   [`sim`: Remove redundant self assignment statements](./sim_clang_nowarn_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 
 ## Queued
