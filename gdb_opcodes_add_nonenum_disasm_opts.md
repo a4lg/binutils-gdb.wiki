@@ -3,7 +3,9 @@
 *   Branch: [`gdb-opcodes-add-nonenum-disasm-opts`](https://github.com/a4lg/binutils-gdb/tree/gdb-opcodes-add-nonenum-disasm-opts)
 *   Tracking PR: [#42 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/42)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-August/122677.html) (2022-08-31) -
+        [binutils](https://sourceware.org/pipermail/binutils/2022-August/122677.html) |
+        [gdb-patches](https://sourceware.org/pipermail/gdb-patches/2022-August/191611.html)
 
 # Based On
 

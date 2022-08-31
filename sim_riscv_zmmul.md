@@ -3,7 +3,7 @@
 *   Branch: [`sim-riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/sim-riscv-zmmul)
 *   Tracking PR: [#41 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/41)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-August/191609.html) (2022-08-31)
 
 # Based On
 
