@@ -4,8 +4,6 @@
     [Combined with another fixes and superseded by `riscv-dis-opts-batch-1`](./riscv_dis_opts_batch_1)
 *   Branch: [`riscv-dis-opts-cache-support`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opts-cache-support)
 *   Tracking PR: [#22 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/22)
-*   Mailing List:
-    *   Not yet
 
 # Requires
 

@@ -4,8 +4,6 @@
     [Combined with another fixes and superseded by `riscv-dis-opts-batch-1`](./riscv_dis_opts_batch_1)
 *   Branch: [`riscv-dis-opts-minor-1`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opts-minor-1)
 *   Tracking PR: [#20 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/20)
-*   Mailing List:
-    *   Not yet
 
 # Requires
 

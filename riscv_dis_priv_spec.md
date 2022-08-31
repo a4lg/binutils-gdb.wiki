@@ -4,8 +4,6 @@
     [Combined with another fixes and superseded by `riscv-dis-arch-priv-spec`](./riscv_dis_arch_priv_spec)
 *   Branch: [`riscv-dis-priv-spec`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-priv-spec)
 *   Tracking PR: [#27 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/27)
-*   Mailing List:
-    *   Not yet
 
 # Requires
 
