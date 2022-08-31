@@ -1,7 +1,7 @@
 # Extension: `Zmmul`
 
 *   Status: Waiting for my copyright assignment (GDB) completes.
-*   Branch: [`riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/riscv-zmmul)
+*   Branch: [`riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zmmul)
 *   Tracking PR: [#19 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/19)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121685.html) (2022-07-09)
