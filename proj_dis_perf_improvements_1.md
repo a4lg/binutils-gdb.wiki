@@ -17,11 +17,11 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 
 # Aggregate Performance Improvements
 
-| Type                 | General Improvements |
-| -------------------- | --------------------:|
-| Binary Files         |              40-100% |
-| RISC-V ELF Programs  |               20-40% |
-| RISC-V ELF Libraries |              70-200% |
+| Type                 | Expected Improvements (in general) |
+| -------------------- | ----------------------------------:|
+| Binary Files         |                            40-100% |
+| RISC-V ELF Programs  |                             20-40% |
+| RISC-V ELF Libraries |                            70-200% |
 
 This is relative to the latest master (commit `27d582267a1d`) and taken on 2022-08-29.
 
