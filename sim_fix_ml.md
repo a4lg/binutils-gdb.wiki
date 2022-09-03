@@ -1,6 +1,7 @@
 # `sim`: Update mailing list address
 
-*   Branch: [`sim-fix-ml`](https://github.com/a4lg/binutils-gdb/tree/sim-fix-ml)
+*   Status: Merged for GDB next
+*   Branch: [`sim-fix-ml`](https://github.com/a4lg/binutils-gdb/tree/old/sim-fix-ml)
 *   Tracking PR: [#38 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/38)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-August/191566.html) (2022-08-27)

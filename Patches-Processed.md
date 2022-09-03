@@ -27,6 +27,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 ## Merged
 
+*   [Disassembler: Fix address printer](./riscv_dis_fix_addr) (non-tidying part merged)
 *   [Extension: `Zmmul`](./riscv_zmmul) (opcodes part merged)
 *   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
@@ -60,3 +61,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (reorganizing)
 
 # For GDB next
+
+## Merged
+
+*   [`sim`: Update mailing list address](./sim_fix_ml)

@@ -1,6 +1,7 @@
 # Disassembler: Fix address printer
 
-*   Branch: [`riscv-dis-fix-addr`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-fix-addr)
+*   Status: Merged for Binutils 2.40 (non-tidying part)
+*   Branch: [`riscv-dis-fix-addr`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-fix-addr)
 *   Tracking PR: [#30 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/30)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/122084.html) (2022-07-29)
