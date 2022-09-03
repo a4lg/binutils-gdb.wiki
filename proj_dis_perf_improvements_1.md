@@ -25,6 +25,15 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 
 This is relative to the latest master (commit `27d582267a1d`) and taken on 2022-08-29.
 
+## Columns
+
+*   Prerequisites  
+    `riscv-dis-opt1-req-tidying` and `riscv-dis-opt1-req-reorganize`
+*   HTable/Caching  
+    All previous changes + `riscv-dis-opt1-1-hashtable-and-caching`
+*   Mapping Syms  
+    All previous changes + `riscv-dis-opt1-2-mapping`
+
 ## `objdump -d` (ELF)
 
 | Program                          | Prerequisites  | HTable/Caching | Mapping Syms | Notes              |
