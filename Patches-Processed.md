@@ -1,6 +1,6 @@
 For ongoing work, see [Patch Queue](./Patch-Queue).
 
-# For 2.39
+# For Binutils 2.39
 
 ## Merged
 
@@ -23,7 +23,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 *   [Fix: Make ISA parser stricter (with code clarity improvement)](./riscv_isa_parser_stricter) (main portion is rejected because it was based on my misunderstandings)
 
-# For 2.40
+# For Binutils 2.40
 
 ## Merged
 
@@ -58,3 +58,5 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (reorganizing)
 *   [Disassembler: Core improvements and optimizations (batch 2)](./riscv_dis_opts_batch_2)  
     (reorganizing)
+
+# For GDB next
