@@ -2,7 +2,7 @@
 
 *   Working Branches:
     *   `riscv-dis-opt1-req-tidying`
-    *   `riscv-dis-opt1-req-reorganization`
+    *   `riscv-dis-opt1-req-reorganize`
 *   Working Branch: `riscv-dis-opt1-1-hashtable-and-caching`
 *   Working Branch: `riscv-dis-opt1-2-mapping`
 
