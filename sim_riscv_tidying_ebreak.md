@@ -8,7 +8,7 @@
 # Based On
 
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)  
-    This is the simulator part of this patchset.
+    This patchset is originally the simulator part of this patchset (split completed).
 
 # Issue Solved
 
