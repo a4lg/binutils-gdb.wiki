@@ -7,6 +7,9 @@
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-August/122677.html) (2022-08-31) -
         [binutils](https://sourceware.org/pipermail/binutils/2022-August/122677.html) |
         [gdb-patches](https://sourceware.org/pipermail/gdb-patches/2022-August/191611.html)
+    *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-September/122719.html) (2022-09-04) -
+        [binutils](https://sourceware.org/pipermail/binutils/2022-September/122719.html) |
+        [gdb-patches](https://sourceware.org/pipermail/gdb-patches/2022-September/191677.html)
 
 # Based On
 
