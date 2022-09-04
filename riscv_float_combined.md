@@ -10,6 +10,7 @@
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-June/121441.html) (2022-06-27)
     *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-July/121720.html) (2022-07-10)
     *   [PATCH v4](https://sourceware.org/pipermail/binutils/2022-July/121981.html) (2022-07-24)
+    *   [PATCH v5](https://sourceware.org/pipermail/binutils/2022-September/122715.html) (2022-09-04)
 
 # Conflicts With
 
@@ -20,11 +21,7 @@
 
 # A. Issues Solved with this Patch Set
 
-## A.1. Enhance `Zfinx`/`Zdinx`/`Zqinx` Testcases
-
-*   PATCH v1: `PATCH 6/9`
-*   PATCH v2: `PATCH 5/8`
-*   PATCH v3-v4: `PATCH 1/4`
+## A.1. Enhance `Zfinx`/`Zdinx`/`Zqinx` Testcases (v5: `PATCH 1/3`)
 
 I enhanced `Zfinx`/`Zdinx`/`Zqinx` testcases based on Jiawei's Zhinx support patch.
 I also...
@@ -33,11 +30,7 @@ I also...
 *   Started to use valid register number (on `Zqinx`)
 *   Started to use different register per operand
 
-## A.2. Relax Requirements to `fmv.[sdq]` instructions
-
-*   PATCH v1: `PATCH 7/9`
-*   PATCH v2: `PATCH 6/8`
-*   PATCH v3-v4: `PATCH 2/4`
+## A.2. Relax Requirements to `fmv.[sdq]` instructions (v5: `PATCH 2/3`)
 
 On `Zfinx`/`Zdinx`/`Zqinx`, `fmv` instructions seem redundant but actually not.
 On `RV32_Z[dq]inx` and `RV64_Zqinx`, it requires register pair.  That means, single...
@@ -53,11 +46,7 @@ Since `fsgnj.[sdq]` (base instruction of `fmv.[sdq]`) are a part of `Z[fdq]inx` 
 
 This patch makes `fmv.[sdq]` available to `Zfinx`/`Zdinx`/`Zqinx` environments.
 
-## A.3. Validate Register pairs on `Zdinx`/`Zqinx`
-
-*   PATCH v1: `PATCH 8/9` (main) and `9/9` (testcases)
-*   PATCH v2: `PATCH 7/8` (main) and `8/8` (testcases)
-*   PATCH v3-v4: `PATCH 3/4` (main) and `4/4` (testcases)
+## A.3. Validate Register pairs on `Zdinx`/`Zqinx` (v5: `PATCH 3/3`)
 
 On `RV32_Zdinx` and `RV64_Zqinx`, all registers holding a FP64 value must be even (`x0`, `x2`, `x4`... are valid, `x1`, `x3`, `x5`... are invalid).
 On `RV32_Zqinx`, it would be that all registers holding a FP128 value will be required to have a multiple of 4 (`x0`, `x4`, `x8`... are valid, `x1`, `x2`, `x3`, `x5`... are not).
