@@ -1,6 +1,6 @@
 # `gdb`, `opcodes`: Add non-enum disassembler options
 
-*   Status: Approved (waiting for merge to Binutils 2.40 and GDB next)
+*   Status: Binutils part merged / GDB part approved (waiting for merge to GDB next)
 *   Branch: [`gdb-opcodes-add-nonenum-disasm-opts`](https://github.com/a4lg/binutils-gdb/tree/gdb-opcodes-add-nonenum-disasm-opts)
 *   Tracking PR: [#42 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/42)
 *   Mailing List:
@@ -22,7 +22,7 @@ This is a part of my work: implement `arch` disassembler option in RISC-V.
 However, it requires technical changes also affecting opcodes (ARC and MIPS) and GDB.  It will take some time because we have to wait many Binutils prerequisites but this technical change can be discussed now (due to it affects both Binutils and GDB).
 
 *   `PATCH 1/2`: Binutils changes
-*   `PATCH 2/2`: GDB changes
+*   `PATCH 2/2`: GDB changes (current branch has only this commit)
 
 Independently applying Binutils/GDB changes is completely safe because we haven't implemented any actual non-enum options.
 
