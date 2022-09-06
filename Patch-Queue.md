@@ -17,7 +17,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [`sim`: Remove redundant self assignment statements](./sim_clang_nowarn_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
-*   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts)
 
 ## Queued
 

@@ -1,6 +1,6 @@
 # `gdb`, `opcodes`: Add non-enum disassembler options
 
-*   Status: Binutils part merged / GDB part approved (waiting for merge to GDB next)
+*   Status: Merged for Binutils 2.40 and GDB next
 *   Branch: [`gdb-opcodes-add-nonenum-disasm-opts`](https://github.com/a4lg/binutils-gdb/tree/gdb-opcodes-add-nonenum-disasm-opts)
 *   Tracking PR: [#42 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/42)
 *   Mailing List:
