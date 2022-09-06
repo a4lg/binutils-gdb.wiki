@@ -66,3 +66,4 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 ## Merged
 
 *   [`sim`: Update mailing list address](./sim_fix_ml)
+*   [`sim/riscv`: Complete tidying up with SBREAK](./sim_riscv_tidying_ebreak)
