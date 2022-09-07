@@ -49,9 +49,9 @@ V ---> Zve64d ---> Zve64f ---> Zve64x
                       |           |
                       V           V
                    Zve32f ---> Zve32x
-                                  |
-                                  |
-                                  +---> (Zicsr [added in PATCH 1/3])
+                      |           |
+                      V           |
+           Zicsr <--- F           +---> (Zicsr [added in PATCH 1/3])
 ```
 
 ### Actual Vector CSR Requirements
