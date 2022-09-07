@@ -13,13 +13,13 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
-*   [GAS: Use `bool` on `riscv_set_options` members](./riscv_gas_use_bool_set_options)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 
 ## Queued
 
+*   [GAS: Use `bool` on `riscv_set_options` members](./riscv_gas_use_bool_set_options)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
 *   Waiting for Some Prerequisites: [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
 *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
