@@ -3,7 +3,7 @@
 *   Branch: [`riscv-fix-csr-access-and-imply`](https://github.com/a4lg/binutils-gdb/tree/riscv-fix-csr-access-and-imply)
 *   Tracking PR: [#44 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/44)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/122757.html) (2022-09-07)
 
 # Issue Solved
 
