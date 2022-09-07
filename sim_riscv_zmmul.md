@@ -1,4 +1,4 @@
-# `sim`: Fix RISC-V multiply instructions on simulator
+# `sim/riscv`: Fix RISC-V multiply instructions on simulator
 
 *   Branch: [`sim-riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/sim-riscv-zmmul)
 *   Tracking PR: [#41 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/41)
