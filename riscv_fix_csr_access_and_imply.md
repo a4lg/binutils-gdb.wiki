@@ -14,7 +14,7 @@ While I'm reorganizing `b-ext*` and `k-ext*` tests (to make sure that they are a
 If we assemble a file with `csrr a0, seed` (uses `seed` CSR from the `Zkr` extension) with `-march=rv32i_zkr`, it causes an error to require `Zicsr`.
 Yes, current GNU Binutils does not imply `Zicsr` from `Zkr` so that adding `Zkr` extension alone is not enough to access corresponding CSRs (current version requires an option like `-march=rv32i_zicsr_zkr`).
 
-`k-ext.d` does not give `Zicsr` either (and does not test the `seed` CSR) and adding the line `csrr a0, seed` to this test file resulted the same.
+`k-ext.d` does not give `Zicsr` either (and does not test the `seed` CSR) and adding the line `csrr a0, seed` to the corresponding test file (`k-ext.s`) resulted the same.
 
 ## In General
 
