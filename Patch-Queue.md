@@ -7,6 +7,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Combined floating point enhancements](./riscv_float_combined)
 *   [`sim`: Fix RISC-V multiply instructions on simulator](./sim_riscv_zmmul)
 *   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)
+*   [RISC-V: Fix CSR accessibility and implications](./riscv_fix_csr_access_and_imply)
 *   [psABI: Assign DWARF register numbers to vector registers](./riscv_psabi_dwarf_vector_regs)
 *   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)
 *   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
