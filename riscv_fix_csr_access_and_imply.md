@@ -42,16 +42,16 @@ On the current version of GNU Binutils, CSRs with `CSR_CLASS_V` means they requi
 
 ### Graph: Dependency graph of some vector/FP extensions
 ```
-+-------> D --------> F -----> Zicsr
-|         ^           ^
-|         |           |
++-------> D ---+----> F -----> Zicsr
+|         ^    |      ^
+|         |    /      |
 V ---> Zve64d ---> Zve64f ---> Zve64x
-                      |           |
-                      V           V
-                   Zve32f ---> Zve32x
-                      |           |
-                      V           |
-           Zicsr <--- F           +---> (Zicsr [added in PATCH 1/3])
+               \      |           |
+               |      V           V
+               +-- Zve32f ---> Zve32x
+                                  |
+                                  |
+                                  +---> (Zicsr [added in PATCH 1/3])
 ```
 
 ### Actual Vector CSR Requirements
