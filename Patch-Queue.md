@@ -16,6 +16,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
+*   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
 
 ## Queued
 
