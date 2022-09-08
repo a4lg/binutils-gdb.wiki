@@ -1,5 +1,6 @@
 # `gdbsupport`: Fix `config.status` dependency
 
+*   Status: Approved and pushed
 *   Branch: [`gdbsupport-fix-config-status-dep`](https://github.com/a4lg/binutils-gdb/tree/gdbsupport-fix-config-status-dep)
 *   Tracking PR: [#45 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/45)
 *   Mailing List:
