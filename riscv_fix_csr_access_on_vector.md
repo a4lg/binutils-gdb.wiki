@@ -22,7 +22,7 @@ On the current version of GNU Binutils, CSRs with `CSR_CLASS_V` means they requi
 -   `Zve32f` (superset of `Zve32x`)
 -   `Zve32x`
 
-## Graph: Dependency graph of some vector/FP extensions
+## Graph: Dependency graph of some vector/FP extensions and `Zicsr`
 ```
 +-------> D ---+----> F -----> Zicsr
 |         ^    |      ^
