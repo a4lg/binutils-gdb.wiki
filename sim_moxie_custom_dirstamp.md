@@ -3,7 +3,7 @@
 *   Branch: [`sim-moxie-custom-dirstamp`](https://github.com/a4lg/binutils-gdb/tree/sim-moxie-custom-dirstamp)
 *   Tracking PR: [#47 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/47)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/191750.html) (2022-09-08)
 
 # Issue Solved
 
