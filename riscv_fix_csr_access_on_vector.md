@@ -3,7 +3,7 @@
 *   Branch: [`riscv-fix-csr-access-on-vector`](https://github.com/a4lg/binutils-gdb/tree/riscv-fix-csr-access-on-vector)
 *   Tracking PR: [#46 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/46)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/122771.html) (2022-09-08)
 
 # Based On
 
