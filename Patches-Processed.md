@@ -29,6 +29,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr) (non-tidying part merged)
 *   [Extension: `Zmmul`](./riscv_zmmul) (opcodes part merged)
+*   [RISC-V: Fix CSR accessibility on vector](./riscv_fix_csr_access_on_vector) (without some tests)
 *   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
