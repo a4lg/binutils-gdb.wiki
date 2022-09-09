@@ -1,7 +1,7 @@
 # `gdbsupport`: Fix `config.status` dependency
 
 *   Status: Approved and pushed
-*   Branch: [`gdbsupport-fix-config-status-dep`](https://github.com/a4lg/binutils-gdb/tree/gdbsupport-fix-config-status-dep)
+*   Branch: [`gdbsupport-fix-config-status-dep`](https://github.com/a4lg/binutils-gdb/tree/old/gdbsupport-fix-config-status-dep)
 *   Tracking PR: [#45 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/45)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/191731.html) (2022-09-08)
