@@ -13,6 +13,7 @@ This restriction is introduced in binutils' `RV32E` support commit `7f9995497000
 
 However, the next ratified version of the RISC-V ISA Manual (20190608-Base-Ratified) removed such limitation.
 
-Although this combination is not prohibited, there's no official ABIs that support `RV32EF`, making `-march=rv32ef` on GAS practically unusable (despite of the lack of errors with this commit).
+Although this combination is not prohibited, because RV32E is only used with a soft-float calling convention, there's no official ABIs that support `RV32EF`.
+It means, even if we can assemble a program with `-march=rv32ef -mabi=ilp32e`, floating-point registers are kept in an unmanaged state (outside ABI management).
 
 The purpose of this commit is to suppress unnecessary errors while parsing an ISA string and/or disassembling, not to allow hard-float with RVE.
