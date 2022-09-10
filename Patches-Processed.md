@@ -62,6 +62,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (reorganizing)
 *   [Disassembler: Core improvements and optimizations (batch 2)](./riscv_dis_opts_batch_2)  
     (reorganizing)
+*   [RISC-V: Fix CSR accessibility and implications](./riscv_fix_csr_access_and_imply)  
+    (as it contains multiple discussions, we must split it)
 
 # For GDB next
 

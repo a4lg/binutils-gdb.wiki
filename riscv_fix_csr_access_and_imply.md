@@ -1,5 +1,6 @@
 # RISC-V: Fix CSR accessibility and implications
 
+*   Status: WITHDRAWN (as multiple discussions are related and splitting it is mandatory)
 *   Branch: [`riscv-fix-csr-access-and-imply`](https://github.com/a4lg/binutils-gdb/tree/riscv-fix-csr-access-and-imply)
 *   Tracking PR: [#44 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/44)
 *   Mailing List:
