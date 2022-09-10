@@ -5,6 +5,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 ## Submitted
 
 *   [Combined floating point enhancements](./riscv_float_combined)
+*   [Fix: `RV32EF` conflict no longer exists](./riscv_ext_rv32ef_fix)
 *   [`sim/riscv`: Fix RISC-V multiply instructions on simulator](./sim_riscv_zmmul)
 *   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)
 *   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)

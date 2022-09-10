@@ -1,0 +1,14 @@
+# Fix: `RV32EF` conflict no longer exists
+
+*   Branch: [`riscv-ext-rv32ef-fix`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-rv32ef-fix)
+*   Tracking PR: [#50 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/50)
+*   Mailing List:
+    *   Not yet
+
+# Issue Solved
+
+`RV32EF` combination is no longer prohibited by the ISA Manual.
+
+This restriction is introduced in binutils' `RV32E` support commit `7f99954970001cfc1b155d877ac2966d77e2c647`.  At that time, the latest ratified version of the RISC-V ISA Manual (version 2.2) stated that `F` extension requires `I` base.
+
+However, the next ratified version of the RISC-V ISA Manual (20190608-Base-Ratified) removed such limitation.
