@@ -23,6 +23,6 @@ However, I started considering adding them to GNU Binutils' supported extension 
 
 One of the reason is simple: if we do that, we no longer have to _filter_ ISA strings just for toolchains (if full ISA string is given by a vendor, we can straightly use it).
 
-And there's a fact that support this theory: there's already an (unprivileged) extension which does not provide CSRs or instructions (but only an architectural guarantee): `Zkt` (constant timing guarantee for certain subset of RISC-V instructions).
+And there's a fact that supports this theory: there's already an (unprivileged) extension which does not provide CSRs or instructions (but only an architectural guarantee): `Zkt` (constant timing guarantee for certain subset of RISC-V instructions).
 
 This simple patchset simply adds three privileged extensions I described above.
