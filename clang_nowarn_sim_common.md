@@ -1,4 +1,4 @@
-# Clang: suppress warnings if built with Clang (`sim/common`)
+# Clang: Suppress warnings if built with Clang (`sim/common`)
 
 *   Branch: [`clang-nowarn-sim-common`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-sim-common)
 *   Tracking PR: [#52 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/52)
