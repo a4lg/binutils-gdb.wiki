@@ -22,6 +22,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Clang: Stop using `-Wstack-usage=262144` when built with Clang](./clang_nowarn_wstack_usage_262144)
 *   [Clang: suppress warnings if built with Clang (`sim/common`)](./clang_nowarn_sim_common)
 *   [Clang: Mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
+*   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
 
 ## Queued
 
