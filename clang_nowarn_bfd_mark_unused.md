@@ -1,0 +1,17 @@
+# Clang: Mark unused variables (`bfd`, `binutils` and `gas`)
+
+*   Branch: [`clang-nowarn-bfd-mark-unused`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-bfd-mark-unused)
+*   Tracking PR: [#53 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/53)
+*   Mailing List:
+    *   Not yet
+
+# Issue Solved
+
+Clang generates a warning on "written but not read thereafter" varibles (`-Wset-but-unused-variable`), making the build failure.
+
+We could just remove practically unused variables but instead I chose to keep it but with `ATTRIBUTE_UNUSED`.
+This is because the most of such variables may have possible uses in the future.
+
+`ATTRIBUTE_UNUSED` (`__attribute__((unused))`) marks a variable *possibly unused* and suppresses warnings about "written but not read thereafter" or just "unused" variables.
+
+Note that it only means a variable is "possibly unused".  Even if a variable with this attribute is "used", it's completely safe (removing the attribute when a variable is started to be used is definitely better, though).
