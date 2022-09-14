@@ -72,3 +72,4 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`sim`: Update mailing list address](./sim_fix_ml)
 *   [`sim/riscv`: Complete tidying up with SBREAK](./sim_riscv_tidying_ebreak)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
+*   [Clang: Stop using `-Wstack-usage=262144` when built with Clang](./clang_nowarn_wstack_usage_262144)

@@ -19,7 +19,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 *   [`sim/moxie`: Add custom directory stamp rule](./sim_moxie_custom_dirstamp)
-*   [Clang: Stop using `-Wstack-usage=262144` when built with Clang](./clang_nowarn_wstack_usage_262144)
 *   [Clang: Suppress warnings if built with Clang (`sim/common`)](./clang_nowarn_sim_common)
 *   [Clang: Mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 *   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
