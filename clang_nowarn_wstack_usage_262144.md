@@ -1,6 +1,7 @@
 # Clang: Stop using `-Wstack-usage=262144` when built with Clang
 
-*   Branch: [`clang-nowarn-wstack-usage-262144`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-wstack-usage-262144)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`clang-nowarn-wstack-usage-262144`](https://github.com/a4lg/binutils-gdb/tree/old/clang-nowarn-wstack-usage-262144)
 *   Tracking PR: [#51 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/51)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/122817.html) (2022-09-13)
