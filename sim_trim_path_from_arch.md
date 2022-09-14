@@ -5,6 +5,7 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121814.html) (2022-07-14)
     *   [PATCH v1 (resend to gdb-patches with new cover letter)](https://sourceware.org/pipermail/gdb-patches/2022-August/191564.html) (2022-08-27)
+    *   [PATCH v1 (PING 2)](https://sourceware.org/pipermail/gdb-patches/2022-September/191843.html) (2022-09-14)
 
 # Issue Solved
 
