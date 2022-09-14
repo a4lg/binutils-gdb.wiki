@@ -1,6 +1,6 @@
 # `sim`: Update mailing list address
 
-*   Status: Merged for GDB next
+*   Status: Merged for GDB 13.1
 *   Branch: [`sim-fix-ml`](https://github.com/a4lg/binutils-gdb/tree/old/sim-fix-ml)
 *   Tracking PR: [#38 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/38)
 *   Mailing List:

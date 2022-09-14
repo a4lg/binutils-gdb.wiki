@@ -65,7 +65,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [RISC-V: Fix CSR accessibility and implications](./riscv_fix_csr_access_and_imply)  
     (as it contains multiple discussions, we must split it)
 
-# For GDB next
+# For GDB 13.1
 
 ## Merged
 
