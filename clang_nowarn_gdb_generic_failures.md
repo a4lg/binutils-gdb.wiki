@@ -3,7 +3,9 @@
 *   Branch: [`clang-nowarn-gdb-generic-failures`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-gdb-generic-failures)
 *   Tracking PR: [#54 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/54)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/191858.html) (2022-09-15) -
+        [gdb-patches](https://sourceware.org/pipermail/gdb-patches/2022-September/191858.html) |
+        [binutils](https://sourceware.org/pipermail/binutils/2022-September/122867.html)
 
 # Issue Solved
 
