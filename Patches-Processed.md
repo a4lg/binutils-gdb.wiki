@@ -35,6 +35,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
 *   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
+*   [Clang: Remove/mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 
 ## Withdrawn / Combined with Another
 
