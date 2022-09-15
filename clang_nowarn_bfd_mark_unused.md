@@ -12,8 +12,10 @@
 
 Clang generates a warning on "written but not read thereafter" varibles (`-Wset-but-unused-variable`), making the build failure.
 
-We could just remove practically unused variables but instead I chose to keep it but with `ATTRIBUTE_UNUSED`.
-This is because the most of such variables may have possible uses in the future.
+We could just remove practically unused variables but instead I chose to keep some of them but with `ATTRIBUTE_UNUSED`.
+This is because such variables may have possible uses in the future.
+
+Others are just removed.
 
 `ATTRIBUTE_UNUSED` (`__attribute__((unused))`) marks a variable *possibly unused* and suppresses warnings about "written but not read thereafter" or just "unused" variables.
 
