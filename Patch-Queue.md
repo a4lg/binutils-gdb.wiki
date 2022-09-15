@@ -22,6 +22,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Clang: Suppress warnings if built with Clang (`sim/common`)](./clang_nowarn_sim_common)
 *   [Clang: Mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 *   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
+*   [`configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories](./config_pass_vars_to_children_1)
 
 ## Queued
 
