@@ -1,4 +1,4 @@
-# Clang: Mark unused variables (`bfd`, `binutils` and `gas`)
+# Clang: Remove/mark unused variables (`bfd`, `binutils` and `gas`)
 
 *   Branch: [`clang-nowarn-bfd-mark-unused`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-bfd-mark-unused)
 *   Tracking PR: [#53 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/53)
