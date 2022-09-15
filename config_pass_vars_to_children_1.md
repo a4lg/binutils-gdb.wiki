@@ -3,7 +3,7 @@
 *   Branch: [`config-pass-vars-to-children-1`](https://github.com/a4lg/binutils-gdb/tree/config-pass-vars-to-children-1)
 *   Tracking PR: [#55 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/55)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/122875.html) (2022-09-15)
 
 # Issue Solved
 
