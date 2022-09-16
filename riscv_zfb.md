@@ -2,6 +2,7 @@
 
 *   Status: WITHDRAWN  
     (but kept for educational purposes due to its simplicity)
+    *   Real patch is superseded by [Draft Extension: `Zfa`](./riscv_zfa)
 *   Branch: [`riscv-zfb`](https://github.com/a4lg/binutils-gdb/tree/riscv-zfb)
 *   Tracking PR: [#12 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/12)
 *   Mailing List:

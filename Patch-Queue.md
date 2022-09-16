@@ -38,3 +38,4 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 *   [Extension: `Zihintntl`](./riscv_zihintntl)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
+*   [Draft Extension: `Zfa`](./riscv_zfa)
