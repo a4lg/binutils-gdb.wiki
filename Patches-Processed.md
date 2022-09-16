@@ -66,8 +66,6 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (reorganizing)
 *   [RISC-V: Fix CSR accessibility and implications](./riscv_fix_csr_access_and_imply)  
     (as it contains multiple discussions, we must split it)
-*   [Draft Extension: `Zfb`](./riscv_zfb)  
-    (withdrawn because of additional instructions and rename from `Zfb` to `Zfa` but kept for educational purposes)
 
 # For GDB 13.1
 
@@ -76,3 +74,10 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`sim`: Update mailing list address](./sim_fix_ml)
 *   [`sim/riscv`: Complete tidying up with SBREAK](./sim_riscv_tidying_ebreak)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
+
+# Target Version Undetermined
+
+## Withdrawn
+
+*   [Draft Extension: `Zfb`](./riscv_zfb)  
+    (withdrawn because of additional instructions and rename from `Zfb` to `Zfa` but kept for educational purposes)
