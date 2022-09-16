@@ -9,7 +9,7 @@
 
 # Feature Description
 
-This branch implemented `Zfb` draft extension from [zfb branch of riscv-isa-manual](https://github.com/riscv/riscv-isa-manual/tree/zfb).
+This branch implemented early `Zfb` draft extension from [zfb branch of riscv-isa-manual](https://github.com/riscv/riscv-isa-manual/tree/zfb) except `Zfh` related parts.
 
 Since newer draft of `Zfb` extension requires additional instructions with complex handling and the extension name itself is renamed to `Zfa`, this branch itself is deprecated.
 
