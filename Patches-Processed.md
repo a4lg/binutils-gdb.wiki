@@ -66,6 +66,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (reorganizing)
 *   [RISC-V: Fix CSR accessibility and implications](./riscv_fix_csr_access_and_imply)  
     (as it contains multiple discussions, we must split it)
+*   [Draft Extension: `Zfb`](./riscv_zfb)  
+    (withdrawn because of additional instructions and rename from `Zfb` to `Zfa` but kept for educational purposes)
 
 # For GDB 13.1
 
