@@ -3,7 +3,7 @@
 *   Branch: [`riscv-zfa`](https://github.com/a4lg/binutils-gdb/tree/riscv-zfa)
 *   Tracking PR: [#56 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/56)
 *   Mailing List:
-    *   Not planned for now
+    *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-September/122938.html) (2022-09-18)
 
 # Based On
 
