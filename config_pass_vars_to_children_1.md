@@ -1,5 +1,6 @@
 # `configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories
 
+*   Status: Merged for Binutils 2.40
 *   Branch: [`config-pass-vars-to-children-1`](https://github.com/a4lg/binutils-gdb/tree/config-pass-vars-to-children-1)
 *   Tracking PR: [#55 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/55)
 *   Mailing List:
