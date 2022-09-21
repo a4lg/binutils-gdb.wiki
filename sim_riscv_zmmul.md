@@ -5,6 +5,7 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-August/191609.html) (2022-08-31)
     *   [PATCH v1 (PING 1)](https://sourceware.org/pipermail/gdb-patches/2022-September/191841.html) (2022-09-14)
+    *   [PATCH v1 (PING 2)](https://sourceware.org/pipermail/gdb-patches/2022-September/191995.html) (2022-09-21)
 
 # Based On
 
