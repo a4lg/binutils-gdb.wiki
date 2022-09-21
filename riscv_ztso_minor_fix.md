@@ -1,4 +1,4 @@
-# Extension: Minor fix to `Ztso`
+# Fix: Set ELF flag of `Ztso` on `.option arch`
 
 *   Status: Merged for Binutils 2.40
 *   Branch: [`riscv-ztso-minor-fix`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-ztso-minor-fix)
