@@ -1,7 +1,7 @@
 # Cleaning: Opcode Tidying - Operands (Batch 1)
 
 *   Status: Merged for Binutils 2.40
-*   Branch: [`riscv-opcode-tidying-operands-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-opcode-tidying-operands-1)
+*   Branch: [`riscv-opcode-tidying-operands-1`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-opcode-tidying-operands-1)
 *   Tracking PR: [#34 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/34)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-August/122269.html) (2022-08-07)
