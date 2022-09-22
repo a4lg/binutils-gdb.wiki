@@ -1,6 +1,6 @@
 # Extension: `Zmmul`
 
-*   Status: Waiting for my copyright assignment (GDB) completes.
+*   Status: Binutils part is merged for Binutils 2.40.  [GDB part is separated](./sim_riscv_zmmul).
 *   Branch: [`riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zmmul)
 *   Tracking PR: [#19 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/19)
 *   Mailing List:
