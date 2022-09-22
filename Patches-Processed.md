@@ -35,11 +35,12 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
-*   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
-*   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
+*   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [Clang: Stop using `-Wstack-usage=262144` when built with Clang](./clang_nowarn_wstack_usage_262144)
 *   [Clang: Remove/mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 *   [`configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories](./config_pass_vars_to_children_1)
+*   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
+*   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
 
 ## Withdrawn / Combined with Another
 

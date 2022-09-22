@@ -16,7 +16,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
-*   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 *   [`sim/moxie`: Add custom directory stamp rule](./sim_moxie_custom_dirstamp)
 *   [Clang: Suppress warnings if built with Clang (`sim/common`)](./clang_nowarn_sim_common)
