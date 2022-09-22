@@ -3,7 +3,7 @@
 *   Branch: [`riscv-priv-ext-without-insn-or-csrs`](https://github.com/a4lg/binutils-gdb/tree/riscv-priv-ext-without-insn-or-csrs)
 *   Tracking PR: [#48 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/48)
 *   Mailing List:
-    *   Not yet
+    *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/123014.html) (2022-09-22)
 
 # Conflicts With
 
