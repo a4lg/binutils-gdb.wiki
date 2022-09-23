@@ -1,0 +1,20 @@
+# psABI: Add testcase for DWARF register numbers
+
+*   Branch: [`riscv-psabi-dwarf-reg-tests`](https://github.com/a4lg/binutils-gdb/tree/riscv-psabi-dwarf-reg-tests)
+*   Tracking PR: [#58 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/58)
+*   Mailing List:
+    *   Not yet
+
+# Based On
+
+*   [psABI: Assign DWARF register numbers to vector registers](./riscv_psabi_dwarf_vector_regs)  
+    It was a subset of this patchset.
+
+# Feature Description
+
+Although it had `csr-dw-regnums.d` (for CSRs), it didn't have DWARF register number test for GPRs/FPRs.
+So, this patchset adds it.
+
+The reason I split this is these register numbers are widely accepted already and adding this test first makes possible to completely split [vector register patchset](./riscv_psabi_dwarf_vector_regs) and DWARF register number test itself.
+
+I also made a change so that we test `fp` (alias of `x8` or `s0`; I forgot to add this to the test).
