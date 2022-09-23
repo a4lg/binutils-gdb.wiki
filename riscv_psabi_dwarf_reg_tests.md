@@ -3,7 +3,7 @@
 *   Branch: [`riscv-psabi-dwarf-reg-tests`](https://github.com/a4lg/binutils-gdb/tree/riscv-psabi-dwarf-reg-tests)
 *   Tracking PR: [#58 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/58)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/123056.html) (2022-09-23)
 
 # Based On
 
