@@ -40,7 +40,6 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Clang: Remove/mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 *   [`configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories](./config_pass_vars_to_children_1)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
-*   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
 
 ## Withdrawn / Combined with Another
 
@@ -78,6 +77,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`sim`: Update mailing list address](./sim_fix_ml)
 *   [`sim/riscv`: Complete tidying up with SBREAK](./sim_riscv_tidying_ebreak)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
+*   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
 
 # Target Version Undetermined
 
