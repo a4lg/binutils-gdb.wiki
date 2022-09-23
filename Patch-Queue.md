@@ -15,6 +15,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
+*   [GAS Testsuite: Use real extension names (`B`/`K`)](./riscv_use_real_ext_names_on_testcases)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 *   [`sim/moxie`: Add custom directory stamp rule](./sim_moxie_custom_dirstamp)
