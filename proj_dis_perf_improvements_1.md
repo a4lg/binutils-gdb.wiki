@@ -104,10 +104,10 @@ This is relative to the latest master (commit `8e037eae6823`) and taken on 2022-
 
 ## `objdump -d` (ELF): Extreme Examples
 
-| Program                  |    N | Prerequisites | HTable/Caching | Mapping Syms    | Mapping Syms (in other words) |
-|:------------------------ | ----:| -------------:| --------------:| ---------------:| -----------------------------:|
-| OpenSSL (`libcrypto.so`) |    2 |      1.9-2.6% |       4.8-6.1% | 1131.0%-1151.8% |                x12.310-12.518 |
-| LLVM (`libLLVM.so`)      |    1 |          0.8% |           0.8% |         9708.4% |                       x98.084 |
+| Program | N |  Prereqs | HTable/Caching | Mapping Syms    | (in other words) |
+|:--------| -:| --------:| --------------:| ---------------:| ----------------:|
+| OpenSSL | 2 | 1.9-2.6% |       4.8-6.1% | 1131.0%-1151.8% |   x12.310-12.518 |
+| LLVM    | 1 |     0.8% |           0.8% |         9708.4% |          x98.084 |
 
 *   OpenSSL
     1.  Ubuntu 22.04 LTS (image for HiFive Unmatched) : `/usr/lib/riscv64-linux-gnu/libcrypto.so.3`
