@@ -78,6 +78,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`sim/riscv`: Complete tidying up with SBREAK](./sim_riscv_tidying_ebreak)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
 *   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
+*   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures) (`include` part is upstreamed)
 
 # Target Version Undetermined
 
