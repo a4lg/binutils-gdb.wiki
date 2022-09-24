@@ -72,35 +72,35 @@ This is relative to the latest master (commit `8e037eae6823`) and taken on 2022-
 
 ### Serial Run: All ELF Files Under the Directory
 
-| System                                         | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
-|:---------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |          2.5% |          26.6% |        26.7% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |          2.3% |          26.5% |        26.7% |
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/lib` | 6797 |          2.2% |          14.4% |        90.2% |
-| Debian unstable (as of 2022-07-20)             | `/usr/lib` |  548 |          3.0% |          12.2% |       195.2% |
+| System                                              | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
+|:--------------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          2.5% |          26.6% |        26.7% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          2.3% |          26.5% |        26.7% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/lib` | 6797 |          2.2% |          14.4% |        90.2% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/lib` |  548 |          3.0% |          12.2% |       195.2% |
 
 ### Parallel Run: All (including data-only ELFs)
 
-| System                                         |    N | Prerequisites | HTable/Caching | Mapping Syms |
-|:---------------------------------------------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |          0.9% |          12.4% |        64.1% |
-| Debian unstable (as of 2022-07-20)             |  946 |          4.8% |           6.8% |       133.0% |
+| System                                              |    N | Prerequisites | HTable/Caching | Mapping Syms |
+|:--------------------------------------------------- | ----:| -------------:| --------------:| ------------:|
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |          0.9% |          12.4% |        64.1% |
+| Debian unstable <br />(as of 2022-07-20)            |  946 |          4.8% |           6.8% |       133.0% |
 
 ## Batch: `objdump -D` (as binary) on Linux distribution
 
 ### Serial Run: All ELF Files Under the Directory
 
-| System                                         | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
-|:---------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | `/usr/bin` |  563 |       (-1.4)% |          54.9% |        54.9% |
-| Debian unstable (as of 2022-07-20)             | `/usr/bin` |  269 |       (-1.5)% |          46.2% |        47.0% |
+| System                                              | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
+|:--------------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |       (-1.4)% |          54.9% |        54.9% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |       (-1.5)% |          46.2% |        47.0% |
 
 ### Parallel Run: All (including data-only ELFs)
 
-| System                                         |    N | Prerequisites | HTable/Caching | Mapping Syms |
-|:---------------------------------------------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS (image for HiFive Unmatched)  | 7666 |       (-1.3)% |          63.6% |        63.3% |
-| Debian unstable (as of 2022-07-20)             |  946 |       (-1.0)% |          48.9% |        49.0% |
+| System                                              |    N | Prerequisites | HTable/Caching | Mapping Syms |
+|:--------------------------------------------------- | ----:| -------------:| --------------:| ------------:|
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |       (-1.3)% |          63.6% |        63.3% |
+| Debian unstable <br />(as of 2022-07-20)            |  946 |       (-1.0)% |          48.9% |        49.0% |
 
 ## `objdump -d` (ELF): Extreme Examples
 
