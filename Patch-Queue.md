@@ -20,7 +20,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 *   [`sim/moxie`: Add custom directory stamp rule](./sim_moxie_custom_dirstamp)
-*   [Clang: Suppress warnings if built with Clang (`sim/common`)](./clang_nowarn_sim_common)
+*   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)
 *   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
 
 ## Queued
