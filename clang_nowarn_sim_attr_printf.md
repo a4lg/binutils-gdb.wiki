@@ -1,0 +1,20 @@
+# Clang: Suppress warnings if built with Clang (`sim`: printf-like functions)
+
+*   Branch: [`clang-nowarn-sim-attr-printf`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-sim-attr-printf)
+*   Tracking PR: [#60 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/60)
+*   Mailing List:
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/192108.html)
+
+# Based On
+
+*   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)  
+    PATCH v2 of that moved PATCH v1 1/4 to this patchset.
+
+# Issue Solved
+
+Clang generates a warning if the format string of a `printf`-like function is not a literal (`-Wformat-nonliteral`).
+On the default configuration, it causes a build failure (unless `--disable-werror` is specified).
+
+To avoid warnings on the `printf`-like wrapper, it requires proper `__attribute__((format))` and we have `ATTRIBUTE_PRINTF` macro for this reason.
+
+This patchset adds `ATTRIBUTE_PRINTF` to all functions that require `ATTRIBUTE_PRINTF` macro.
