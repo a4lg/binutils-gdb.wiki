@@ -16,13 +16,15 @@ This patchset fixes typing and styling error on the RISC-V disassembler.
 
 ## Styling
 
-*   Print real immediates with the `immediate` style (`PATCH 1/4`)
-*   Print comma and tabs with the `text` style (`PATCH 4/4`)
+*   Print real immediates with the `immediate` style (`PATCH 1/6`)
+*   Print comma and tabs with the `text` style (`PATCH 4/6`)
+*   Print T-Head literal operand with the `immediate` style (`PATCH 6/6`)
 
 ## Typing on `printf`
 
-*   Fix wrong type for `%x` format specifier (`PATCH 2/4`)
+*   Fix wrong type for `%x` format specifier (`PATCH 2/6`)
+*   Fix minor but various typing issues on T-Head immediates (`PATCH 5/6`)
 
 ## Small Optimization
 
-*   Use smallest portable types possible to print (`PATCH 3/4`)
+*   Use smallest portable types possible to print (`PATCH 3/6`)
