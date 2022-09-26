@@ -23,7 +23,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)
 *   [Clang: Suppress warnings if built with Clang (`sim`: printf-like functions)](./clang_nowarn_sim_attr_printf)
 *   [Clang: Suppress warnings if built with Clang (`gold`)](./clang_nowarn_gold_suppress_bison)
-*   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
+*   [Clang: Suppress warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
 *   [`gdb/xcoffread`: Remove unused `extra_lines` variable](./clang_nowarn_gdb_remove_unused_1)
 
 ## Queued
