@@ -10,6 +10,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)
 *   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)
 *   [RISC-V: Add privileged extensions without instructions/CSRs](./riscv_priv_ext_without_insn_or_csrs)
+*   [RISC-V: Implement common register pair framework](./riscv_common_regpair)
 *   [psABI: Add testcase for DWARF register numbers](./riscv_psabi_dwarf_reg_tests)
 *   [psABI: Assign DWARF register numbers to vector registers](./riscv_psabi_dwarf_vector_regs)
 *   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)
