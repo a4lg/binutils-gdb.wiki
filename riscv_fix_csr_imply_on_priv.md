@@ -7,7 +7,7 @@
 
 # Based On
 
-*   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)  
+*   [RISC-V: Fix CSR accessibility and implications](./riscv_fix_csr_access_and_imply)  
     This is a subset.
 
 # Issue Solved
