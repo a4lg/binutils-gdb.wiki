@@ -40,4 +40,4 @@ Since `fsgnj.[sdq]` (base instruction of `fmv.[sdq]`) are a part of `Z[fdq]inx` 
 
 This patch makes `fmv.[sdq]` available to `Zfinx`/`Zdinx`/`Zqinx` environments.
 
-Note that `fmv.h` instruction is already a part of `Zfh` or `Zhinx` extensions.
+Note that `fmv.h` instruction is already a part of both `Zfh` and `Zhinx` extensions.
