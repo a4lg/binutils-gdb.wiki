@@ -1,7 +1,7 @@
 # RISC-V: `Zfinx`-related fixes (1)
 
 *   Branch: [`riscv-float-combined-min`](https://github.com/a4lg/binutils-gdb/tree/riscv-float-combined-min)
-*   Tracking PR: [#63 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/63)
+*   Tracking PR: [#64 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/64)
 *   Mailing List:
     *   Not yet
 

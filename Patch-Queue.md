@@ -4,7 +4,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Submitted
 
-*   [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_min)
+*   [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1)
 *   [Fix: `RV32EF` conflict no longer exists](./riscv_ext_rv32ef_fix)
 *   [`sim/riscv`: Fix RISC-V multiply instructions on simulator](./sim_riscv_zmmul)
 *   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)
