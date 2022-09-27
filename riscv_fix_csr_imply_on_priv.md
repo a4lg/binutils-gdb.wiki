@@ -10,11 +10,6 @@
 *   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)  
     This is a subset.
 
-# Conflicts With
-
-*   [RISC-V: Add privileged extensions without instructions/CSRs](./riscv_priv_ext_without_insn_or_csrs)  
-    It also adds `Smepmp` extension but corresponding change is exactly the same (so resolving the conflict is easy).
-
 # Issue Solved
 
 Quoting RISC-V Instruction Set Manual Volume II: Privileged Architecture,
@@ -38,11 +33,10 @@ The problem here is, we don't have a "direct" way to represent dependency to the
 As a workaround, we should add implications from privileged extensions that either add new CSRs, extend existing CSRs or depends on using CSRs.
 For ISA strings with those extensions, we can safely assume that we depend on the privileged architecture (and indirectly, the `Zicsr` extension).
 
-`PATCH 1/2` adds implications for existing privileged extensions:
+This patch adds implications for existing privileged extensions:
 
 -   `H`
 -   `Smstateen`
 -   `Sscofpmf`
 -   `Sstc`
-
-`PATCH 2/2` adds support for the `Smepmp` extension (which does not add CSRs itself but extends CSR uses) with indirect dependency to `Zicsr`.
+-   `Smepmp`
