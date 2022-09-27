@@ -34,7 +34,7 @@ However, this resolution is sometimes hard and forces to use some buffering befo
 
 The second best solution would be... `add x14, x15, invalid16` or something like that.
 `invalid16` is used so that the encoding is not valid on the current situation (e.g. ELF attributes meaning RV32E).
-`invalid16` is invented by me but similar solution `unknown` is already used by the RISC-V disassembler.
+Note that similar solution `unknown` is already used by the RISC-V disassembler.
 
 ```
 .insn 0x0107e753
