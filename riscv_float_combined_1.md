@@ -9,6 +9,10 @@
 
 *   [Combined floating point enhancements](./riscv_float_combined)
 
+# Related
+
+*   [RISC-V: `Zfinx`-related fixes (2)](./riscv_float_combined_2)
+
 # Issues Solved
 
 ## 1. Enhance `Zfinx`/`Zdinx`/`Zqinx` Testcases

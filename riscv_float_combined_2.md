@@ -9,6 +9,10 @@
 
 *   [Combined floating point enhancements](./riscv_float_combined)
 
+# Related
+
+*   [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1)
+
 # Issue Solved
 
 On `RV32_Zdinx` and `RV64_Zqinx`, all registers holding a FP64 value must be even (`x0`, `x2`, `x4`... are valid, `x1`, `x3`, `x5`... are invalid).
