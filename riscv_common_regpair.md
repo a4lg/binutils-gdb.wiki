@@ -40,7 +40,7 @@ The second best solution would be... `add x14, x15, invalid16` or something like
 .insn 0x0107e753
 ```
 
-This is a invalid encoding of `fadd.s f14, f15, f16` with a reserved rounding mode.
+This is a invalid encoding of `fadd.s fa4, fa5, fa6` with a reserved rounding mode.
 Current GNU Binutils disassembles this instruction as:
 ```
 fadd.s fa4,fa5,fa6,unknown
