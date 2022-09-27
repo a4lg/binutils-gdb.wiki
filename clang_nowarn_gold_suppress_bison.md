@@ -1,5 +1,6 @@
 # Clang: Suppress warnings if built with Clang (`gold`)
 
+*   Status: Merged for Binutils 2.40
 *   Branch: [`clang-nowarn-gold-suppress-bison`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-gold-suppress-bison)
 *   Tracking PR: [#61 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/61)
 *   Mailing List:
