@@ -70,6 +70,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (reorganizing)
 *   [RISC-V: Fix CSR accessibility and implications](./riscv_fix_csr_access_and_imply)  
     (as it contains multiple discussions, we must split it)
+*   [Combined floating point enhancements](./riscv_float_combined)  
+    (superseded by [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_min) and ongoing changes)
 
 # For GDB 13.1
 
