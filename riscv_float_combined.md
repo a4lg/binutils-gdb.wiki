@@ -1,8 +1,8 @@
 # Combined floating point enhancements
 
-*   Status: Proposed again
-    *   Removed some patches (that are merged into master/v2.39 or coding style-related)
-    *   Made additional changes
+*   Status: WITHDRAWN (Splitted)
+    *   [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1)
+    *   An ongoing patchset
 *   Branch: [`riscv-float-combined`](https://github.com/a4lg/binutils-gdb/tree/riscv-float-combined)
 *   Tracking PR: [#7 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/7)
 *   Mailing List:
