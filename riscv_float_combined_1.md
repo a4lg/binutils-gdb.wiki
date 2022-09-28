@@ -3,7 +3,7 @@
 *   Branch: [`riscv-float-combined-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-float-combined-1)
 *   Tracking PR: [#64 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/64)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/123129.html) (2022-09-28)
 
 # Based On
 
