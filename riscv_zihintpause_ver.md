@@ -1,7 +1,7 @@
 # Extension: version of `Zihintpause`
 
 *   Status: Merged for 2.39
-*   Branch: [`old/riscv-zihintpause-ver`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zihintpause-ver)
+*   Branch: [`riscv-zihintpause-ver`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zihintpause-ver)
 *   Tracking PR: [#10 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/10)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-January/119545.html) (2022-01-30)
