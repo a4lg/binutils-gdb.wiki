@@ -7,7 +7,8 @@
 
 # Based On
 
-*   [Combined floating point enhancements](./riscv_float_combined)
+*   [Combined floating point enhancements](./riscv_float_combined)  
+    This patchset is a subset of this (but modified).
 
 # Related
 
