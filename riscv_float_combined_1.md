@@ -1,6 +1,7 @@
 # RISC-V: `Zfinx`-related fixes (1)
 
-*   Branch: [`riscv-float-combined-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-float-combined-1)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`riscv-float-combined-1`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-float-combined-1)
 *   Tracking PR: [#64 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/64)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/123129.html) (2022-09-28)
