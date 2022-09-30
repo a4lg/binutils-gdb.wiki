@@ -32,6 +32,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Fix: Set ELF flag of `Ztso` on `.option arch`](./riscv_ztso_minor_fix)
 *   [Fix: `riscv_set_tso` declaration](./riscv_ztso_minor_fix_2)
 *   [RISC-V: Fix CSR accessibility on vector](./riscv_fix_csr_access_on_vector) (without some tests)
+*   [RISC-V: Add privileged extensions without instructions/CSRs](./riscv_priv_ext_without_insn_or_csrs)
 *   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
@@ -82,6 +83,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
 *   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
 *   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures) (`include` part is upstreamed)
+*   [`gdb/xcoffread`: Remove unused `extra_lines` variable](./clang_nowarn_gdb_remove_unused_1)
 
 # Target Version Undetermined
 

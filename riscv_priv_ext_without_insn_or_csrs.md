@@ -1,7 +1,7 @@
 # RISC-V: Add privileged extensions without instructions/CSRs
 
-*   Status: Approved but waiting for other feedback.
-*   Branch: [`riscv-priv-ext-without-insn-or-csrs`](https://github.com/a4lg/binutils-gdb/tree/riscv-priv-ext-without-insn-or-csrs)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`riscv-priv-ext-without-insn-or-csrs`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-priv-ext-without-insn-or-csrs)
 *   Tracking PR: [#48 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/48)
 *   Mailing List:
     *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/123014.html) (2022-09-22)

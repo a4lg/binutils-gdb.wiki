@@ -1,6 +1,7 @@
 # `gdb/xcoffread`: Remove unused `extra_lines` variable
 
-*   Branch: [`clang-nowarn-gdb-remove-unused-1`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-gdb-remove-unused-1)
+*   Status: Merged for GDB 13.1
+*   Branch: [`clang-nowarn-gdb-remove-unused-1`](https://github.com/a4lg/binutils-gdb/tree/old/clang-nowarn-gdb-remove-unused-1)
 *   Tracking PR: [#59 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/59)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/192100.html) (2022-09-25)
