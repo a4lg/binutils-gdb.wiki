@@ -14,6 +14,8 @@ We currently expect that following extensions use register pairs:
 
 -   `Zdinx` (ratified)
 -   `Zqinx` (once proposed but not ratified)
+-   `Zbpbo`       (a part of 'P'-extension proposal)  
+    Only used for instruction aliases `WEXT` and `WEXTI`.
 -   `Zpsfoperand` (a part of 'P'-extension proposal)  
     For instance,
     <https://github.com/riscvarchive/riscv-binutils-gdb/pull/257>
@@ -51,10 +53,10 @@ So, my big question is, is it acceptable to apply and extend this idea?
 Here's only a part of such cases:
 
 *   RVE: invalid register number
-*   Register Pairs (`Zdinx`, `Zqinx` and `Zpsfoperand`): invalid register number
+*   Register Pairs (`Zdinx`, `Zqinx`, `Zbpbo` and `Zpsfoperand`): invalid register number
 *   Shift amount (SHAMT): equals to or greater than XLEN
 
-If the idea above is acceptable for RISC-V GNU toolchain developers, this patchset provides common framework for register pairs all for `Zdinx`, `Zqinx` and `Zpsfoperand`.
+If the idea above is acceptable for RISC-V GNU toolchain developers, this patchset provides common framework for register pairs all for `Zdinx`, `Zqinx`, `Zbpbo` and `Zpsfoperand`.
 
 ### Format
 
@@ -69,6 +71,8 @@ If the idea above is acceptable for RISC-V GNU toolchain developers, this patchs
     *   `'t'` for RS2
     *   `'r'` for RS3
     *   `'u'` for RS1 and RS2 (where RS1 == RS2)
+    *   To be added later: `'F'` (for `Zbpbo` `WEXT` aliases)  
+        for RS1 and RS3 (RV32 `"l2F"` only; RS1 is even and `RS3==RS1+1`)
 
 For instance, `"l2d"` means a 64-bit width destination register operand.
 On RV32, it would require a register pair and the register number must be even.
