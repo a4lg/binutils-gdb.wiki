@@ -3,7 +3,7 @@
 *   Branch: [`riscv-common-regpair`](https://github.com/a4lg/binutils-gdb/tree/riscv-common-regpair)
 *   Tracking PR: [#62 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/62)
 *   Mailing List:
-    *   Not yet
+    *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123234.html) (2022-10-01)
 
 # Feature Description
 
