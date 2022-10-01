@@ -5,6 +5,10 @@
 *   Mailing List:
     *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123234.html) (2022-10-01)
 
+# Related
+
+*   [RISC-V: Implement extension variants](./riscv_insn_ext_variants)
+
 # Feature Description
 
 I might able to provide another proposal not only for `Zfinx` fixes.
