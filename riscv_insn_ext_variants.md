@@ -3,7 +3,7 @@
 *   Branch: [`riscv-insn-ext-variants`](https://github.com/a4lg/binutils-gdb/tree/riscv-insn-ext-variants)
 *   Tracking PR: [#65 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/65)
 *   Mailing List:
-    *   Not yet
+    *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123236.html) (2022-10-01)
 
 # Based On
 
