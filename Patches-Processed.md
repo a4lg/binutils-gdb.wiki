@@ -48,7 +48,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 ## Withdrawn / Combined with Another
 
-*   [Disassembler: Fix `zip` / `unzip` on disassembler](./riscv_dqis_rv32_zip)  
+*   [Disassembler: Fix `zip` / `unzip` on disassembler](./riscv_dis_rv32_zip)  
     (superseded by [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias))
 *   [Disassembler: Rounding mode on widening instructions](./riscv_dis_float_rounding_widening)  
     (superseded by [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings))
