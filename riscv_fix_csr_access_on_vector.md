@@ -1,7 +1,7 @@
 # RISC-V: Fix CSR accessibility on vector
 
 *   Status: Merged for Binutils 2.40 (except some tests that are considered vector implication tests)
-*   Branch: [`riscv-fix-csr-access-on-vector`](https://github.com/a4lg/binutils-gdb/tree/riscv-fix-csr-access-on-vector)
+*   Branch: [`riscv-fix-csr-access-on-vector`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-fix-csr-access-on-vector)
 *   Tracking PR: [#46 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/46)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/122771.html) (2022-09-08)
