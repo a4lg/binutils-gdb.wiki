@@ -1,5 +1,6 @@
 # psABI: Add testcase for DWARF register numbers
 
+*   Status: Mostly merged for Binutils 2.40
 *   Branch: [`riscv-psabi-dwarf-reg-tests`](https://github.com/a4lg/binutils-gdb/tree/riscv-psabi-dwarf-reg-tests)
 *   Tracking PR: [#58 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/58)
 *   Mailing List:

@@ -34,6 +34,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [RISC-V: Fix CSR accessibility on vector](./riscv_fix_csr_access_on_vector) (without some tests)
 *   [RISC-V: Add privileged extensions without instructions/CSRs](./riscv_priv_ext_without_insn_or_csrs)
 *   [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1)
+*   [psABI: Add testcase for DWARF register numbers](./riscv_psabi_dwarf_reg_tests) (mostly merged)
+*   [psABI: Assign DWARF register numbers to vector registers](./riscv_psabi_dwarf_vector_regs)
 *   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
