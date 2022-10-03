@@ -5,6 +5,7 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-August/122172.html) (2022-08-03)
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-September/123090.html) (2022-09-26)
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-October/123274.html) (2022-10-03)
 
 # Conflicts With
 
