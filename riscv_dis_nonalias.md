@@ -1,5 +1,7 @@
 # Disassembler: Make some instruction non-aliases
 
+*   Status: WITHDRAWN  
+    (Jan worked on a similar patch and that is upstreamed)
 *   Based on
     *   [Fix `zip`/`unzip` on disassembler](./riscv_dis_rv32_zip)
 *   Branch: [`riscv-dis-nonalias`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-nonalias)

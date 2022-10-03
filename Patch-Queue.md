@@ -12,7 +12,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Implement common register pair framework](./riscv_common_regpair)
 *   [RISC-V: Implement extension variants](./riscv_insn_ext_variants)
 *   [psABI: Add testcase for DWARF register numbers](./riscv_psabi_dwarf_reg_tests) (`x8 == fp` not approved yet)
-*   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)
 *   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)

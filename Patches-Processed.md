@@ -76,6 +76,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (as it contains multiple discussions, we must split it)
 *   [Combined floating point enhancements](./riscv_float_combined)  
     (superseded by [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1) and ongoing changes)
+*   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)  
+    (Jan upstreamed roughly equivalent patch)
 
 # For GDB 13.1
 
