@@ -4,7 +4,7 @@
     (Jan worked on a similar patch and that is upstreamed)
 *   Based on
     *   [Fix `zip`/`unzip` on disassembler](./riscv_dis_rv32_zip)
-*   Branch: [`riscv-dis-nonalias`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-nonalias)
+*   Branch: [`riscv-dis-nonalias`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-nonalias)
 *   Tracking PR: [#16 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/16)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121674.html) (2022-07-09)
