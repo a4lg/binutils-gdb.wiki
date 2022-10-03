@@ -1,4 +1,4 @@
-# GAS Testsuite: Use real extension names (`B`/`K`)
+# GAS Testsuite: Use real extension names (`B` / `K`)
 
 *   Branch: [`riscv-use-real-ext-names-on-testcases`](https://github.com/a4lg/binutils-gdb/tree/riscv-use-real-ext-names-on-testcases)
 *   Tracking PR: [#57 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/57)

@@ -1,4 +1,4 @@
-# Fix `zip`/`unzip` on disassembler
+# Fix `zip` / `unzip` on disassembler
 
 *   Status: WITHDRAWN  
     [Combined with another fixes and superseded by `riscv-dis-nonalias`](./riscv_dis_nonalias)
