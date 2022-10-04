@@ -1,7 +1,7 @@
 # QUICK fix on Li's Zhinx implementation
 
 *   Status: Merged for 2.39 (all but non-functional part)
-*   Branch: [`riscv-zhinx-quick-fix`](https://github.com/a4lg/binutils-gdb/tree/riscv-zhinx-quick-fix)
+*   Branch: [`riscv-zhinx-quick-fix`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zhinx-quick-fix)
 *   Tracking PR: [#9 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/9)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-June/121170.html) (2022-06-05)

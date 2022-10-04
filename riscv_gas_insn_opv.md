@@ -1,7 +1,7 @@
 # GAS: Add `OP_V` to `.insn` directive
 
 *   Status: Merged for 2.40
-*   Branch: [`riscv-gas-insn-opv`](https://github.com/a4lg/binutils-gdb/tree/riscv-gas-insn-opv)
+*   Branch: [`riscv-gas-insn-opv`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-gas-insn-opv)
 *   Tracking PR: [#18 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/18)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121680.html) (2022-07-09)

@@ -2,7 +2,7 @@
 
 *   Status: WITHDRAWN  
     Reorganizing to new batches
-*   Branch: [`riscv-dis-opts-batch-2`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-2)
+*   Branch: [`riscv-dis-opts-batch-2`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opts-batch-2)
 *   Tracking PR: [#31 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/31)
 
 # Requires

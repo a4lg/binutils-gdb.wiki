@@ -2,15 +2,13 @@
 
 *   Status: WITHDRAWN  
     Reorganizing to new batches
-*   Branch: [`riscv-dis-opts-batch-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1)
-    *   Rebased against [`riscv-dis-fix-addr`](./riscv_dis_fix_addr): [`riscv-dis-opts-batch-1.new`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1.new)
+*   Branch: [`riscv-dis-opts-batch-1`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opts-batch-1)
 *   Tracking PR: [#28 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/28)
 
 # Conflicts With
 
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr)  
     It also touches the core disassembler.
-    *   [Rebased branch](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opts-batch-1.new) is available
 *   Pending: [Disassembler: Implement "generic subsets"](./riscv_dis_generics) (PATCH v1 only)  
     It also changes the core disassembler.  Note that the latest version depends on this patchset.
 *   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 1)](./riscv_dis_shift_xlen)  
