@@ -17,4 +17,4 @@ On the default configuration, it causes a build failure (unless `--disable-werro
 
 To avoid warnings on the `printf`-like wrapper, it requires proper `__attribute__((format))` and we have `ATTRIBUTE_PRINTF` macro for this reason.
 
-This patchset adds `ATTRIBUTE_PRINTF` to all functions that require `ATTRIBUTE_PRINTF` macro.
+This patchset adds `ATTRIBUTE_PRINTF` to all function declarations that require `ATTRIBUTE_PRINTF` macro.
