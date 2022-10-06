@@ -28,6 +28,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 ## Merged
 
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr) (non-tidying part merged)
+*   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
 *   [Extension: `Zmmul`](./riscv_zmmul) (opcodes part merged)
 *   [Fix: Set ELF flag of `Ztso` on `.option arch`](./riscv_ztso_minor_fix)
 *   [Fix: `riscv_set_tso` declaration](./riscv_ztso_minor_fix_2)
