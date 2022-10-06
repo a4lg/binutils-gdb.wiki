@@ -3,7 +3,7 @@
 *   Branch: [`clang-nowarn-sim-attr-printf`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-sim-attr-printf)
 *   Tracking PR: [#60 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/60)
 *   Mailing List:
-    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/192108.html)
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/192108.html) (2022-09-25)
 
 # Based On
 
