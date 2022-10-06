@@ -15,7 +15,7 @@
 
 This patchset deals with two kinds of warnings but with similar methods.
 
-## `gdb/unittests`: PR28413, suppress custom warnings by Gnulib (`PATCH 1/4, 3/4`)
+## `gdb/unittests`: PR28413, suppress custom warnings by Gnulib (`PATCH 1/2`)
 
 Gnulib generates a warning (`-Wuser-defined-warnings` on Clang) if the system version of certain functions are used (to redirect the developer to use Gnulib version).
 However, this behavior is found harmful to `gdb/unittests/string_view-selftests.c`, making the build failure.
@@ -35,7 +35,7 @@ So, directly fixing the location which generates the warning is partially imposs
 In the past, there were [a proposal to fix this issue from the Gnulib side](https://lists.gnu.org/archive/html/bug-gnulib/2021-10/msg00003.html) but rejected because it ruins the intent of Gnulib warnings.
 So, a fix from the Binutils / GDB side is desired.
 
-## `gdb`: Suppress "unused" variable warning on Clang in Bison-generated code (`PATCH 2/4, 4/4`)
+## `gdb`: Suppress "unused" variable warning on Clang in Bison-generated code (`PATCH 2/2`)
 
 Clang generates a warning on "written but not read thereafter" varibles (`-Wset-but-unused-variable`), making the build failure.
 
