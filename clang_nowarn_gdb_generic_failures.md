@@ -46,4 +46,5 @@ So, directly fixing the location which causes the warning is nonfeasible.
 
 In either cases, we can resolve the problem if we use `include/diagnostics.h`.
 This header file defines a set of macros to suppress certain warnings only when necessary.
-In this patchset (`PATCH 1-2/4`), it adds two *ignore warning* macros and uses them when necessary (`PATCH 3-4/4`).
+
+In this patchset (PATCH v2), it added two *ignore warning* macros (this part is merged already).
