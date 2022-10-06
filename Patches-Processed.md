@@ -32,6 +32,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Extension: `Zmmul`](./riscv_zmmul) (opcodes part merged)
 *   [Fix: Set ELF flag of `Ztso` on `.option arch`](./riscv_ztso_minor_fix)
 *   [Fix: `riscv_set_tso` declaration](./riscv_ztso_minor_fix_2)
+*   [Fix: stack-based buffer overflow caused by `riscv_insn_length` change](./riscv_dis_print_insn_buf) (Binutils part)
 *   [RISC-V: Fix CSR accessibility on vector](./riscv_fix_csr_access_on_vector) (without some tests)
 *   [RISC-V: Add privileged extensions without instructions/CSRs](./riscv_priv_ext_without_insn_or_csrs)
 *   [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1)
@@ -85,6 +86,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 ## Merged
 
+*   [Fix: stack-based buffer overflow caused by `riscv_insn_length` change](./riscv_dis_print_insn_buf) (GDB part)
 *   [`sim`: Update mailing list address](./sim_fix_ml)
 *   [`sim/riscv`: Complete tidying up with SBREAK](./sim_riscv_tidying_ebreak)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
