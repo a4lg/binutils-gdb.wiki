@@ -4,8 +4,16 @@
 *   Tracking PR: [#8 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/8)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121677.html) (2022-07-09)
+    *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-October/123409.html) (2022-10-06)
 
-# Issue Solved
+# Issue Solved (v2)
+
+After partial long instruction support up to 176-bit, it is found that it can break `validate_riscv_insn` function.
+In this version, it deals with the problem by ignoring instructions longer than 64-bits.
+
+It also contains the same fix in v1.
+
+# Issue Solved (v1)
 
 First ― just to experiment ― we change mask value of `fcvt.d.s` instruction from `MASK_FCVT_D_S|MASK_RM` to `MASK_FCVT_D_S` while not touching operands `"D,S"` and we run compiled assembler, we get following message:
 ```
