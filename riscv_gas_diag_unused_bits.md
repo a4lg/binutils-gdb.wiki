@@ -5,8 +5,9 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121677.html) (2022-07-09)
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-October/123409.html) (2022-10-06)
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-October/123423.html) (2022-10-06)
 
-# Issue Solved (v2)
+# Issue Solved (v2/v3)
 
 After partial long instruction support up to 176-bit, it is found that it can break `validate_riscv_insn` function.
 In this version, it deals with the problem by ignoring instructions longer than 64-bits.
