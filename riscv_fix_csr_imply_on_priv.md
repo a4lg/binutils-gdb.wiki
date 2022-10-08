@@ -3,7 +3,7 @@
 *   Branch: [`riscv-fix-csr-imply-on-priv`](https://github.com/a4lg/binutils-gdb/tree/riscv-fix-csr-imply-on-priv)
 *   Tracking PR: [#49 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/49)
 *   Mailing List:
-    *   Not yet
+    *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123452.html) (2022-10-08)
 
 # Based On
 
