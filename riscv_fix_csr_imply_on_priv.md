@@ -35,8 +35,8 @@ For ISA strings with those extensions, we can safely assume that we depend on th
 
 This patch adds implications for existing privileged extensions:
 
--   `H`
--   `Smstateen`
--   `Sscofpmf`
--   `Sstc`
--   `Smepmp`
+*   `H`
+*   `Smstateen`
+*   `Sscofpmf`
+*   `Sstc`
+*   `Smepmp`
