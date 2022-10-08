@@ -1,7 +1,7 @@
 # Project: Disassembler Performance Improvements (Optimization 1)
 
 *   Working Branches:
-    *   [`riscv-dis-opt1-req-tidying`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-tidying)
+    *   [`riscv-dis-opt1-req-tidying`](./riscv_dis_opt1_req_tidying)
     *   [`riscv-dis-opt1-req-reorganize`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-reorganize)
 *   Working Branch: [`riscv-dis-opt1-1-hashtable-and-caching`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-1-hashtable-and-caching)
 *   Working Branch: [`riscv-dis-opt1-2-mapping`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-2-mapping)
@@ -28,7 +28,7 @@ This is relative to the latest master (commit `8e037eae6823`) and taken on 2022-
 ## Columns
 
 *   Prerequisites  
-    [`riscv-dis-opt1-req-tidying`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-tidying) and [`riscv-dis-opt1-req-reorganize`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-reorganize)
+    [`riscv-dis-opt1-req-tidying`](./riscv_dis_opt1_req_tidying) and [`riscv-dis-opt1-req-reorganize`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-reorganize)
 *   HTable/Caching  
     All previous changes + [`riscv-dis-opt1-1-hashtable-and-caching`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-1-hashtable-and-caching)
 *   Mapping Syms  
