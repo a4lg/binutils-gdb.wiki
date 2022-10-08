@@ -7,12 +7,10 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: `Zfinx`-related fixes (2)](./riscv_float_combined_2)
 *   [Fix: `RV32EF` conflict no longer exists](./riscv_ext_rv32ef_fix)
 *   [`sim/riscv`: Fix RISC-V multiply instructions on simulator](./sim_riscv_zmmul)
-*   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)
 *   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)
 *   [RISC-V: Implement common register pair framework](./riscv_common_regpair)
 *   [RISC-V: Implement extension variants](./riscv_insn_ext_variants)
 *   [psABI: Add testcase for DWARF register numbers](./riscv_psabi_dwarf_reg_tests) (`x8 == fp` not approved yet)
-*   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [Disassembler: Tidying for Optimization (Batch 1)](./riscv_dis_opt1_req_tidying)
 *   [Disassembler: Optimization: Cache per-BFD disassembler](./riscv_dis_opt2_gdb_cache)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
@@ -35,6 +33,8 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 # Proposed
 
 *   Waiting for Some Prerequisites: [Disassembler: Print data using `.dword` on RV64](./riscv_dis_data_large)
+*   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)
+*   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 
 # Unratified (wait to be frozen)
 
