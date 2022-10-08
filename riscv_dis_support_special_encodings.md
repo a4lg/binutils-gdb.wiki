@@ -9,8 +9,6 @@
 
 *   [Combined floating point enhancements](./riscv_float_combined)  
     It also touches floating point instructions.  But rebasing this patch on `riscv-float-combined` is not hard.
-*   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)  
-    It also touches definition of `fence.tso`.  Easy to rebase.
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)  
     It also touches definition of `fence.i`.  Easy to rebase.
 
