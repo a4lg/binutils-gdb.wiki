@@ -7,7 +7,7 @@
 
 # Issue Solved
 
-If maintainer mode is enabled and try to build moxie simulator, the build fails because there's no rule to make `sim/moxie/.dirstamp` to build `sim/moxie/moxie-gdb.dtb`.
+If maintainer mode is enabled and try to build Moxie simulator, the build fails because there's no rule to make `sim/moxie/.dirstamp` to build `sim/moxie/moxie-gdb.dtb`.
 
 Normally, Automake creates directory stamp file when an output is in a subdirectory.
 However, only if the output is either a program or a library.
