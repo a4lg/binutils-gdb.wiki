@@ -14,6 +14,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [psABI: Add testcase for DWARF register numbers](./riscv_psabi_dwarf_reg_tests) (`x8 == fp` not approved yet)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 *   [Disassembler: Tidying for Optimization (Batch 1)](./riscv_dis_opt1_req_tidying)
+*   [Disassembler: Optimization: Cache per-BFD disassembler](./riscv_dis_opt2_gdb_cache)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
 *   [GAS Testsuite: Use real extension names (`B` / `K`)](./riscv_use_real_ext_names_on_testcases)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
