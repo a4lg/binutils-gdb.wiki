@@ -17,6 +17,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [GAS Testsuite: Use real extension names (`B` / `K`)](./riscv_use_real_ext_names_on_testcases)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Opcode Tidying (Hints)](./riscv_opcode_tidying_hints_1)
+*   [Cleaning: Move certain Arrays](./riscv_opcode_tidying_move_arrays)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 *   [`sim/moxie`: Add custom directory stamp rule](./sim_moxie_custom_dirstamp)
 *   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)
