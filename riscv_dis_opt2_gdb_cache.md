@@ -3,7 +3,7 @@
 *   Branch: [`riscv-dis-opt2-gdb-cache`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt2-gdb-cache)
 *   Tracking PR: [#70 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/70)
 *   Mailing List:
-    *   Not yet
+    *   [RFC PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-October/192494.html) (2022-10-09)
 
 # Feature Description
 
