@@ -40,5 +40,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 # Unratified (wait to be frozen)
 
 *   [Extension: `Zihintntl`](./riscv_zihintntl)
+*   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Zfa`](./riscv_zfa)
