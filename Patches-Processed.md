@@ -89,6 +89,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Fix: stack-based buffer overflow caused by `riscv_insn_length` change](./riscv_dis_print_insn_buf) (GDB part)
 *   [`sim`: Update mailing list address](./sim_fix_ml)
 *   [`sim/riscv`: Complete tidying up with SBREAK](./sim_riscv_tidying_ebreak)
+*   [`sim/moxie`: Add custom directory stamp rule](./sim_moxie_custom_dirstamp)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
 *   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
 *   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures) (`include` part is upstreamed)
