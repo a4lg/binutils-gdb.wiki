@@ -6,7 +6,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 *   [RISC-V: `Zfinx`-related fixes (2)](./riscv_float_combined_2)
 *   [Fix: `RV32EF` conflict no longer exists](./riscv_ext_rv32ef_fix)
-*   [`sim/riscv`: Fix RISC-V multiply instructions on simulator](./sim_riscv_zmmul)
 *   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)
 *   [RISC-V: Implement common register pair framework](./riscv_common_regpair)
 *   [RISC-V: Implement extension variants](./riscv_insn_ext_variants)

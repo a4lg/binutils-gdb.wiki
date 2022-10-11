@@ -1,5 +1,6 @@
 # `sim/riscv`: Fix RISC-V multiply instructions on simulator
 
+*   Status: Merged for GDB 13.1
 *   Branch: [`sim-riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/sim-riscv-zmmul)
 *   Tracking PR: [#41 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/41)
 *   Mailing List:
@@ -31,3 +32,5 @@ After adding the `Zmmul` extension, `INSN_CLASS_M` is splitted to:
 So, the simulator must handle `INSN_CLASS_ZMMUL` separately.
 
 My patchset fixed that and I added a testcase (checks whether all RV32M instructions run without any fault) but only opcodes part is applied so it's now broken state for the simulator.
+
+My patchset is merged with almost completely written commit message by Andrew Burgess.
