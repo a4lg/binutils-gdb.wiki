@@ -1,7 +1,7 @@
 # `sim/moxie`: Add custom directory stamp rule
 
 *   Status: Merged for GDB 13.1
-*   Branch: [`sim-moxie-custom-dirstamp`](https://github.com/a4lg/binutils-gdb/tree/sim-moxie-custom-dirstamp)
+*   Branch: [`sim-moxie-custom-dirstamp`](https://github.com/a4lg/binutils-gdb/tree/old/sim-moxie-custom-dirstamp)
 *   Tracking PR: [#47 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/47)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/191750.html) (2022-09-08)

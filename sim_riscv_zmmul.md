@@ -1,7 +1,7 @@
 # `sim/riscv`: Fix RISC-V multiply instructions on simulator
 
 *   Status: Merged for GDB 13.1
-*   Branch: [`sim-riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/sim-riscv-zmmul)
+*   Branch: [`sim-riscv-zmmul`](https://github.com/a4lg/binutils-gdb/tree/old/sim-riscv-zmmul)
 *   Tracking PR: [#41 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/41)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-August/191609.html) (2022-08-31)

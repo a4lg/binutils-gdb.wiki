@@ -18,8 +18,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying (Hints)](./riscv_opcode_tidying_hints_1)
 *   [Cleaning: Move certain Arrays](./riscv_opcode_tidying_move_arrays)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
-*   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)
-*   [Clang: Suppress warnings if built with Clang (`sim`: printf-like functions)](./clang_nowarn_sim_attr_printf)
 *   [Clang: Suppress warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
 
 ## Queued

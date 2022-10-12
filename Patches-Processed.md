@@ -94,6 +94,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
 *   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
 *   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures) (`include` part is upstreamed)
+*   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)
+*   [Clang: Suppress warnings if built with Clang (`sim`: printf-like functions)](./clang_nowarn_sim_attr_printf)
 *   [`gdb/xcoffread`: Remove unused `extra_lines` variable](./clang_nowarn_gdb_remove_unused_1)
 
 # Target Version Undetermined

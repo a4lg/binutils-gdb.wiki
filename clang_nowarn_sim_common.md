@@ -1,6 +1,7 @@
 # Clang: Suppress warnings if built with Clang (`sim`)
 
-*   Branch: [`clang-nowarn-sim-common`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-sim-common)
+*   Status: Merged for GDB 13.1
+*   Branch: [`clang-nowarn-sim-common`](https://github.com/a4lg/binutils-gdb/tree/old/clang-nowarn-sim-common)
 *   Tracking PR: [#52 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/52)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/191814.html) (2022-09-13)
