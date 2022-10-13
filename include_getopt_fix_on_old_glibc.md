@@ -8,6 +8,7 @@
 # Issue Solved
 
 My [commit `340aa4f6872c`](https://sourceware.org/git/?p=binutils-gdb.git;a=commit;h=340aa4f6872ca3c4f7fc4a79671537064d0ca91f) (part of [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)) is [reported to break CentOS (7) build](https://sourceware.org/pipermail/gdb-patches/2022-October/192616.html).
+It took a while to figure out but [I finally found a cause](https://sourceware.org/pipermail/gdb-patches/2022-October/192645.html).
 
 This issue is reproduced by `make all-sim` with (for example):
 
