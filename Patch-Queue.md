@@ -19,6 +19,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Move certain Arrays](./riscv_opcode_tidying_move_arrays)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 *   [Clang: Suppress warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
+*   [Fix: Declare `getopt` function on older GNU libc](./include_getopt_fix_on_old_glibc)
 
 ## Queued
 
