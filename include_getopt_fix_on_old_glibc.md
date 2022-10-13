@@ -15,7 +15,7 @@ This issue is reproduced by `make all-sim` with (for example):
 *   `--target=m32c-unknown-elf`
 *   `--target=rl78-unknown-elf`
 
-The reason I could not reproduce issue is because this bug only occurs on GNU libc 2.25 or before.
+The reason I initially could not reproduce issue is because this bug only occurs on GNU libc 2.25 or before.
 
 On GNU libc 2.25 or before, `<unistd.h>` includes `<getopt.h>` with `__need_getopt` macro defined (to declare `getopt` function).
 That `<getopt.h>` is intended to be a part of GNU libc but `<unistd.h>` actually includes `include/getopt.h` in this project.
