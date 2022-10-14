@@ -30,7 +30,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr) (non-tidying part merged)
 *   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
 *   [Disassembler: Tidying for Optimization (Batch 1)](./riscv_dis_opt1_req_tidying)
-*   [Extension: `Zmmul`](./riscv_zmmul) (opcodes part merged)
+*   [Extension: `Zmmul`](./riscv_zmmul)
 *   [Fix: Set ELF flag of `Ztso` on `.option arch`](./riscv_ztso_minor_fix)
 *   [Fix: `riscv_set_tso` declaration](./riscv_ztso_minor_fix_2)
 *   [Fix: stack-based buffer overflow caused by `riscv_insn_length` change](./riscv_dis_print_insn_buf) (Binutils part)
