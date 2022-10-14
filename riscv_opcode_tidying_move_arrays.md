@@ -1,6 +1,7 @@
 # Cleaning: Move certain Arrays
 
-*   Branch: [`riscv-opcode-tidying-move-arrays`](https://github.com/a4lg/binutils-gdb/tree/riscv-opcode-tidying-move-arrays)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`riscv-opcode-tidying-move-arrays`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-opcode-tidying-move-arrays)
 *   Tracking PR: [#71 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/71)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123461.html) (2022-10-09)

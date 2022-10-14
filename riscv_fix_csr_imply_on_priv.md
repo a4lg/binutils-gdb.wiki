@@ -1,6 +1,7 @@
 # RISC-V: Workaround for CSR implications to the Privileged Architecture
 
-*   Branch: [`riscv-fix-csr-imply-on-priv`](https://github.com/a4lg/binutils-gdb/tree/riscv-fix-csr-imply-on-priv)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`riscv-fix-csr-imply-on-priv`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-fix-csr-imply-on-priv)
 *   Tracking PR: [#49 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/49)
 *   Mailing List:
     *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123452.html) (2022-10-08)
@@ -40,3 +41,7 @@ This patch adds implications for existing privileged extensions:
 *   `Sscofpmf`
 *   `Sstc`
 *   `Smepmp`
+
+# Related Discussion
+
+*   https://sourceware.org/pipermail/binutils/2022-October/123559.html

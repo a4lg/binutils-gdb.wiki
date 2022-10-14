@@ -1,6 +1,7 @@
 # Disassembler: Tidying for Optimization (Batch 1)
 
-*   Branch: [`riscv-dis-opt1-req-tidying`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-tidying)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`riscv-dis-opt1-req-tidying`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opt1-req-tidying)
 *   Tracking PR: [#69 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/69)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123454.html) (2022-10-08)

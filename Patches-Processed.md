@@ -29,25 +29,30 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 *   [Disassembler: Fix address printer](./riscv_dis_fix_addr) (non-tidying part merged)
 *   [Disassembler: Fix types and styles](./riscv_dis_printf_styles_and_types_1)
+*   [Disassembler: Tidying for Optimization (Batch 1)](./riscv_dis_opt1_req_tidying)
 *   [Extension: `Zmmul`](./riscv_zmmul) (opcodes part merged)
 *   [Fix: Set ELF flag of `Ztso` on `.option arch`](./riscv_ztso_minor_fix)
 *   [Fix: `riscv_set_tso` declaration](./riscv_ztso_minor_fix_2)
 *   [Fix: stack-based buffer overflow caused by `riscv_insn_length` change](./riscv_dis_print_insn_buf) (Binutils part)
 *   [RISC-V: Fix CSR accessibility on vector](./riscv_fix_csr_access_on_vector) (without some tests)
 *   [RISC-V: Add privileged extensions without instructions/CSRs](./riscv_priv_ext_without_insn_or_csrs)
+*   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)
 *   [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1)
-*   [psABI: Add testcase for DWARF register numbers](./riscv_psabi_dwarf_reg_tests) (mostly merged)
+*   [psABI: Add testcase for DWARF register numbers](./riscv_psabi_dwarf_reg_tests)
 *   [psABI: Assign DWARF register numbers to vector registers](./riscv_psabi_dwarf_vector_regs)
 *   [GAS: Add `OP_V` to `.insn` directive](./riscv_gas_insn_opv)
 *   [GAS: Fix a broken testcase (2022-08-05)](./gas_fix_testcase_20220805)
 *   [I18N: Consistency Fix (June 2022)](./i18n_202206_1) (Mach-O portion)
 *   [Cleaning: Move RISC-V supervisor instructions after all unprivileged ones](./riscv_opcode_tidying_csr_1)
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
+*   [Cleaning: Opcode Tidying (Hints)](./riscv_opcode_tidying_hints_1)
+*   [Cleaning: Move certain Arrays](./riscv_opcode_tidying_move_arrays)
 *   [Clang: Stop using `-Wstack-usage=262144` when built with Clang](./clang_nowarn_wstack_usage_262144)
 *   [Clang: Remove/mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 *   [Clang: Suppress warnings if built with Clang (`gold`)](./clang_nowarn_gold_suppress_bison)
 *   [`configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories](./config_pass_vars_to_children_1)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
+
 
 ## Withdrawn / Combined with Another
 
