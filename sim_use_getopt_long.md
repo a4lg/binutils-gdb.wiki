@@ -1,0 +1,16 @@
+# `sim`: Use `getopt_long` instead of `getopt`
+
+*   Branch: [`sim-use-getopt-long`](https://github.com/a4lg/binutils-gdb/tree/sim-use-getopt-long)
+*   Tracking PR: [#74 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/74)
+*   Mailing List:
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-October/192803.html) (2022-10-18)
+
+# Related
+
+*   [Fix: Declare `getopt` function on older GNU libc](./include_getopt_fix_on_old_glibc)
+
+# Issue Solved
+
+Because of Binutils/GCC hack, `getopt` on GNU libc (2.25 or before) is currently unusable on sim, causing a regression on CentOS 7.
+
+Getting rid of `include/getopt.h` is the best solution to avoid hacking but as a short-term solution, this commit replaces calls to `getopt` to call `getopt_long`.
