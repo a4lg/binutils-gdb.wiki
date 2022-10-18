@@ -53,7 +53,6 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories](./config_pass_vars_to_children_1)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
 
-
 ## Withdrawn / Combined with Another
 
 *   [Disassembler: Fix `zip` / `unzip` on disassembler](./riscv_dis_rv32_zip)  
@@ -102,6 +101,11 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)
 *   [Clang: Suppress warnings if built with Clang (`sim`: printf-like functions)](./clang_nowarn_sim_attr_printf)
 *   [`gdb/xcoffread`: Remove unused `extra_lines` variable](./clang_nowarn_gdb_remove_unused_1)
+
+## Rejected
+
+*   [Disassembler: Optimization: Cache per-BFD disassembler](./riscv_dis_opt2_gdb_cache)  
+    (Preparing second proposal)
 
 # Target Version Undetermined
 

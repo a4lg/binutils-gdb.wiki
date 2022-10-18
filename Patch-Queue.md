@@ -8,7 +8,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Fix: `RV32EF` conflict no longer exists](./riscv_ext_rv32ef_fix)
 *   [RISC-V: Implement common register pair framework](./riscv_common_regpair)
 *   [RISC-V: Implement extension variants](./riscv_insn_ext_variants)
-*   [Disassembler: Optimization: Cache per-BFD disassembler](./riscv_dis_opt2_gdb_cache)
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
 *   [GAS Testsuite: Use real extension names (`B` / `K`)](./riscv_use_real_ext_names_on_testcases)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
