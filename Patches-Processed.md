@@ -53,6 +53,10 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories](./config_pass_vars_to_children_1)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
 
+## Rejected
+
+*   [Fix: Declare `getopt` function on older GNU libc](./include_getopt_fix_on_old_glibc)
+
 ## Withdrawn / Combined with Another
 
 *   [Disassembler: Fix `zip` / `unzip` on disassembler](./riscv_dis_rv32_zip)  

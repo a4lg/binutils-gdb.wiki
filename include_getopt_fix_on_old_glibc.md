@@ -1,6 +1,7 @@
 # Fix: Declare `getopt` function on older GNU libc
 
-*   Branch: [`include-getopt-fix-on-old-glibc`](https://github.com/a4lg/binutils-gdb/tree/include-getopt-fix-on-old-glibc)
+*   Status: Rejected / Withdrawn (because it is too "hacky")
+*   Branch: [`include-getopt-fix-on-old-glibc`](https://github.com/a4lg/binutils-gdb/tree/old/include-getopt-fix-on-old-glibc)
 *   Tracking PR: [#73 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/73)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123544.html) (2022-10-13)
