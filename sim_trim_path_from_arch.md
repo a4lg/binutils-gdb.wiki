@@ -33,7 +33,7 @@ It should be fixed if we give `CC_FOR_TARGET_RISCV` variable to the `configure` 
 
 I searched for a cause and I found that `arch` variable (the return value of `sim_arch` function) has a problem.  On the RISC-V simulator testsuite, `arch` is supposed to be `riscv` but it was `./riscv`.  Clearly, `sim_arch` has failed to trim extra path components.
 
-Also, it is found that it only occurs on parallel testing (found after a CNR report).
+Also, it is found that [it only occurs on parallel testing](https://sourceware.org/pipermail/gdb-patches/2022-October/192719.html) (found after [a CNR report by Andrew Burgess](https://sourceware.org/pipermail/gdb-patches/2022-October/192554.html)).
 For instance, `make -C sim check-DEJAGNU-parallel` can force parallel testing.
 
 This commit fixes that by extra `file tail` call.
