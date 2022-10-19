@@ -6,11 +6,6 @@
 *   Mailing List:
     *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/123014.html) (2022-09-22)
 
-# Conflicts With
-
-*   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)  
-    It also adds `Smepmp` extension but corresponding change is exactly the same (so resolving the conflict is easy).
-
 # Issue Solved
 
 Currently, GNU Binutils does not support following privileged extensions:

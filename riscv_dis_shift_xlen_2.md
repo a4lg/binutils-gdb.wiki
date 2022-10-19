@@ -5,13 +5,6 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/122101.html) (2022-07-30)
 
-# Conflicts With
-
-*   [Disassembler: Fix `printf` types on `riscv-dis.c`](./riscv_dis_printf_types)  
-    It also touches the same location. Merging is easy (this patch takes precedence).
-
-Unlike idea 1, conflicts are minimal.
-
 # Issue Solved
 
 In the disassembler, there's no validation whether shift amount is valid on specific architecture.

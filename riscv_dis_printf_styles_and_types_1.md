@@ -8,11 +8,6 @@
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-September/123090.html) (2022-09-26)
     *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-October/123274.html) (2022-10-03)
 
-# Conflicts With
-
-*   Pending (RFC): [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)  
-    It also touches the same location.
-
 # Issues Solved / Feature Summary
 
 This patchset fixes typing and styling error on the RISC-V disassembler.
