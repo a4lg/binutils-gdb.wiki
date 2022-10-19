@@ -55,7 +55,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 
 ## Rejected
 
-*   [Fix: Declare `getopt` function on older GNU libc](./include_getopt_fix_on_old_glibc)
+*   [Fix: Declare `getopt` function on older GNU libc](./include_getopt_fix_on_old_glibc)  
+    (short-term fix is submitted as [`sim`: Use `getopt_long` instead of `getopt`](./sim_use_getopt_long))
 
 ## Withdrawn / Combined with Another
 
