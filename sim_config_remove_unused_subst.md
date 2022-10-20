@@ -3,7 +3,7 @@
 *   Branch: [`sim-config-remove-unused-subst`](https://github.com/a4lg/binutils-gdb/tree/sim-config-remove-unused-subst)
 *   Tracking PR: [#76 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/76)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-October/192826.html) (2022-10-19)
 
 # Feature Description
 

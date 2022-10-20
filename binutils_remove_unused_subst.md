@@ -3,7 +3,7 @@
 *   Branch: [`binutils-remove-unused-subst`](https://github.com/a4lg/binutils-gdb/tree/binutils-remove-unused-subst)
 *   Tracking PR: [#75 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/75)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123706.html) (2022-10-19)
 
 # Feature Description
 

@@ -3,7 +3,7 @@
 *   Branch: [`riscv-ext-rv32ef-fix`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-rv32ef-fix)
 *   Tracking PR: [#50 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/50)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123716.html) (2022-10-19)
 
 # Issue Solved
 
