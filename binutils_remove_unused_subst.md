@@ -1,6 +1,7 @@
 # Cleaning: Remove unused substitution (`binutils`, `@PROGRAM@`)
 
-*   Branch: [`binutils-remove-unused-subst`](https://github.com/a4lg/binutils-gdb/tree/binutils-remove-unused-subst)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`binutils-remove-unused-subst`](https://github.com/a4lg/binutils-gdb/tree/old/binutils-remove-unused-subst)
 *   Tracking PR: [#75 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/75)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123706.html) (2022-10-19)

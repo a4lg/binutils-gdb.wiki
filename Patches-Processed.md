@@ -51,6 +51,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Clang: Remove/mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 *   [Clang: Suppress warnings if built with Clang (`gold`)](./clang_nowarn_gold_suppress_bison)
 *   [`configure`: Pass `CPPFLAGS_FOR_BUILD` to subdirectories](./config_pass_vars_to_children_1)
+*   [Cleaning: Remove unused substitution (`binutils`, `@PROGRAM@`)](./binutils_remove_unused_subst)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (pushed as a new committer)
 
 ## Rejected
