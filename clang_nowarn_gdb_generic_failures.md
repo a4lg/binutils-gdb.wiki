@@ -12,6 +12,11 @@
         [binutils](https://sourceware.org/pipermail/binutils/2022-September/123016.html)
     *   [PATCH v3](https://sourceware.org/pipermail/gdb-patches/2022-October/192802.html) (2022-10-18)
 
+# Based On
+
+*   [Clang: Suppress warnings if built with Clang (`sim` and `gdb`, big batch 1)](./clang_nowarn_1)  
+    This patch was a subset of `clang-nowarn-1` (in development).
+
 # Issue Solved
 
 This patchset deals with two kinds of warnings but with similar methods.
