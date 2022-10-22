@@ -11,7 +11,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [GAS: Improve "bits undefined" diagnostics](./riscv_gas_diag_unused_bits)
 *   [GAS Testsuite: Use real extension names (`B` / `K`)](./riscv_use_real_ext_names_on_testcases)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
-*   [Cleaning: Remove unused substitution (`sim`, `@CXXFLAGS@`)](./sim_config_remove_unused_subst)
 *   [`sim`: Use `getopt_long` instead of `getopt`](./sim_use_getopt_long)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)
 *   [Clang: Suppress warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
