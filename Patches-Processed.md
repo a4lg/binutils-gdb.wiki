@@ -91,6 +91,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (superseded by [RISC-V: `Zfinx`-related fixes (1)](./riscv_float_combined_1) and ongoing changes)
 *   [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias)  
     (Jan upstreamed roughly equivalent patch)
+*   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)  
+    (Mike Frysinger fixed the bug with different approach)
 
 # For GDB 13.1
 

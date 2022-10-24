@@ -1,6 +1,8 @@
 # `sim/testsuite`: Trim extra path from arch
 
-*   Branch: [`sim-trim-path-from-arch`](https://github.com/a4lg/binutils-gdb/tree/sim-trim-path-from-arch)
+*   Status: WITHDRAWN  
+    (Mike Frysinger fixed the bug with different approach)
+*   Branch: [`sim-trim-path-from-arch`](https://github.com/a4lg/binutils-gdb/tree/old/sim-trim-path-from-arch)
 *   Tracking PR: [#26 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/26)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121814.html) (2022-07-14)
