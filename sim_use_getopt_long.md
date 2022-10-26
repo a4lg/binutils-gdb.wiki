@@ -12,6 +12,6 @@
 
 # Issue Solved
 
-Because of Binutils/GCC hack, `getopt` on GNU libc (2.25 or before) is currently unusable on sim, causing a regression on CentOS 7.
+Because of Libiberty hack, `getopt` on GNU libc (2.25 or before) is currently unusable on sim, causing a regression on CentOS 7.
 
 Getting rid of `include/getopt.h` is the best solution to avoid hacking but as a short-term solution, this commit replaces calls to `getopt` to call `getopt_long`.
