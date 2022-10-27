@@ -6,6 +6,7 @@
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-October/192803.html) (2022-10-18)
     *   [PATCH v2](https://sourceware.org/pipermail/gdb-patches/2022-October/193115.html) (2022-10-25)
     *   [PATCH v3](https://sourceware.org/pipermail/gdb-patches/2022-October/193168.html) (2022-10-26)
+    *   [PATCH v4](https://sourceware.org/pipermail/gdb-patches/2022-October/193200.html) (2022-10-27)
 
 # Related
 
