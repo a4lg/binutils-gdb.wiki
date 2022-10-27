@@ -5,7 +5,7 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123927.html) (2022-10-27)
 
-# Issue Solved
+# Feature Summary
 
 A macro to disable `-Wdeprecated-declarations` warning option, `DIAGNOSTIC_IGNORE_DEPRECATED_DECLARATIONS` is available but only on Clang.
 
