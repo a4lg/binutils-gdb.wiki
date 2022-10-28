@@ -1,6 +1,7 @@
 # GAS: Improve "bits undefined" diagnostics
 
-*   Branch: [`riscv-gas-diag-unused-bits`](https://github.com/a4lg/binutils-gdb/tree/riscv-gas-diag-unused-bits)
+*   Status: Merged for Binutils 2.40
+*   Branch: [`riscv-gas-diag-unused-bits`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-gas-diag-unused-bits)
 *   Tracking PR: [#8 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/8)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121677.html) (2022-07-09)
