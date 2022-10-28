@@ -15,7 +15,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [`sim`: Use `getopt_long` instead of `getopt`](./sim_use_getopt_long)
 *   [Clang: Suppress warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
 *   [Clang: Suppress warnings if built with Clang (`sim` and `gdb`, big batch 1)](./clang_nowarn_1)
-*   [GCC: Define macro to disable `-Wdeprecated-declarations`](./gcc_nowarn_deprecated_decl)
 
 ## Queued
 
