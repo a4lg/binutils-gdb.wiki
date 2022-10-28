@@ -34,6 +34,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [Fix: Set ELF flag of `Ztso` on `.option arch`](./riscv_ztso_minor_fix)
 *   [Fix: `riscv_set_tso` declaration](./riscv_ztso_minor_fix_2)
 *   [Fix: stack-based buffer overflow caused by `riscv_insn_length` change](./riscv_dis_print_insn_buf) (Binutils part)
+*   [Fix: Build failure on RISC-V mapping symbol handling with GCC 12](./riscv_gas_mapping_syms_failure_1)
 *   [RISC-V: Fix CSR accessibility on vector](./riscv_fix_csr_access_on_vector) (without some tests)
 *   [RISC-V: Add privileged extensions without instructions/CSRs](./riscv_priv_ext_without_insn_or_csrs)
 *   [RISC-V: Workaround for CSR implications to the Privileged Architecture](./riscv_fix_csr_imply_on_priv)
