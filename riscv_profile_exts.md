@@ -14,3 +14,7 @@ It implements:
 2.  `Ssstateen` extension (supervisor/hypervisor view of the `Smstateen` extension)
 
 from RISC-V Profiles.
+
+# References
+
+*   [The latest draft of RISC-V Profiles](https://github.com/riscv/riscv-profiles/blob/main/profiles.adoc)
