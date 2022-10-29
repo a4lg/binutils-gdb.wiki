@@ -1,5 +1,6 @@
 # Clang: Suppress warnings if built with Clang (`sim` and `gdb`, big batch 1)
 
+*   Status: 5 commits upstreamed
 *   Branch: [`clang-nowarn-1`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-1)
 *   Tracking PR: [#77 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/77)
 *   Mailing List:
