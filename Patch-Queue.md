@@ -35,4 +35,5 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
+*   [Draft Extension: `ZiCondOps`](./riscv_zicondops)
 *   [Draft Extension: `Zfa`](./riscv_zfa)
