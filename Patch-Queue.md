@@ -33,6 +33,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: `Zihintntl`](./riscv_zihintntl)
 *   [Extension: Multiple extensions from RISC-V Profiles](./riscv_profile_exts)
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
+*   [Draft Extension: `Smclic`](./riscv_smclic) (Core Local Interrupt Controller - Fast Interrupts)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
 *   [Draft Extension: `ZiCondOps`](./riscv_zicondops)
