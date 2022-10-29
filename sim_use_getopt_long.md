@@ -1,6 +1,7 @@
 # `sim`: Use `getopt_long` instead of `getopt`
 
-*   Branch: [`sim-use-getopt-long`](https://github.com/a4lg/binutils-gdb/tree/sim-use-getopt-long)
+*   Status: Merged for GDB 13.1
+*   Branch: [`sim-use-getopt-long`](https://github.com/a4lg/binutils-gdb/tree/old/sim-use-getopt-long)
 *   Tracking PR: [#74 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/74)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-October/192803.html) (2022-10-18)
