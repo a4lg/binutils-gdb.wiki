@@ -25,7 +25,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 # Proposed
 
 *   Waiting for Some Prerequisites: [Disassembler: Print data using `.dword` on RV64](./riscv_dis_data_large)
-*   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)
 *   [Disassembler: Check shift amount against XLEN (Idea 2)](./riscv_dis_shift_xlen_2)
 
 # Unratified (wait to be frozen)

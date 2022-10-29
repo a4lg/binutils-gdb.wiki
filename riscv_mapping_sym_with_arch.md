@@ -1,5 +1,7 @@
 # RISC-V: Support mapping symbols with ISA string
 
+*   Status: WITHDRWAN  
+    (implemented by Nelson)
 *   Branch: [`riscv-mapping-sym-with-arch`](https://github.com/a4lg/binutils-gdb/tree/riscv-mapping-sym-with-arch)
 *   Tracking PR: [#36 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/36)
 *   Mailing List:

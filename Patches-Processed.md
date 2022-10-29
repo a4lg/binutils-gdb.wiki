@@ -95,6 +95,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (Jan upstreamed roughly equivalent patch)
 *   [`sim/testsuite`: Trim extra path from arch](./sim_trim_path_from_arch)  
     (Mike Frysinger fixed the bug with different approach)
+*   [RISC-V: Support mapping symbols with ISA string](./riscv_mapping_sym_with_arch)  
+    (implemented by Nelson)
 *   [GAS: Mapping symbol with ISA string whenever non-default architecture is used](./riscv_gas_mapping_syms_fix_segemit)  
     (Some clarification is required and Nelson will fix at least the assembler side)
 
