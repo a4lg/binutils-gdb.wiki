@@ -1,0 +1,16 @@
+# Draft Extension: `Svadu`
+
+*   Branch: [`riscv-svadu`](https://github.com/a4lg/binutils-gdb/tree/riscv-svadu)
+*   Tracking PR: [#83 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/83)
+*   Mailing List:
+    *   Not yet
+
+# Feature Description
+
+This patch adds support for the `Svadu` extension, controlling Hardware Updating of PTE A/D Bits.
+
+While it does not define new instructions or new CSRs, it defines new CSR bits.
+
+# References
+
+*   [Hardware Updating of PTE A/D Bits (`Svadu`)](https://github.com/riscv/riscv-svadu)
