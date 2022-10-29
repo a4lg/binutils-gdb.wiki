@@ -9,7 +9,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Implement common register pair framework](./riscv_common_regpair)
 *   [RISC-V: Implement extension variants](./riscv_insn_ext_variants)
 *   [GAS Testsuite: Use real extension names (`B` / `K`)](./riscv_use_real_ext_names_on_testcases)
-*   [GAS: Mapping symbol with ISA string whenever non-default architecture is used](./riscv_gas_mapping_syms_fix_segemit)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
 *   [`sim`: Use `getopt_long` instead of `getopt`](./sim_use_getopt_long)

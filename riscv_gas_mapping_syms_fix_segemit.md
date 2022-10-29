@@ -1,5 +1,7 @@
 # GAS: Mapping symbol with ISA string whenever non-default architecture is used
 
+*   Status: WITHDRAWN  
+    (Nelson will fix the issue)
 *   Branch: [`riscv-gas-mapping-syms-fix-segemit`](https://github.com/a4lg/binutils-gdb/tree/riscv-gas-mapping-syms-fix-segemit)
 *   Tracking PR: [#81 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/81)
 *   Mailing List:
