@@ -1,6 +1,6 @@
 # `sim/moxie`: Add custom directory stamp rule
 
-*   Status: Merged for GDB 13.1
+*   Status: Merged for GDB 13
 *   Branch: [`sim-moxie-custom-dirstamp`](https://github.com/a4lg/binutils-gdb/tree/old/sim-moxie-custom-dirstamp)
 *   Tracking PR: [#47 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/47)
 *   Mailing List:

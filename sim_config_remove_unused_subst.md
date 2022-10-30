@@ -1,6 +1,6 @@
 # Cleaning: Remove unused substitution (`sim`, `@CXXFLAGS@`)
 
-*   Status: Merged for GDB 13.1
+*   Status: Merged for GDB 13
 *   Branch: [`sim-config-remove-unused-subst`](https://github.com/a4lg/binutils-gdb/tree/old/sim-config-remove-unused-subst)
 *   Tracking PR: [#76 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/76)
 *   Mailing List:

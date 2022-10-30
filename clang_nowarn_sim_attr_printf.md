@@ -1,6 +1,6 @@
 # Clang: Suppress warnings if built with Clang (`sim`: printf-like functions)
 
-*   Status: Merged for GDB 13.1 but another patchset is required to fix new bugs
+*   Status: Merged for GDB 13 but another patchset is required to fix new bugs
 *   Branch: [`clang-nowarn-sim-attr-printf`](https://github.com/a4lg/binutils-gdb/tree/old/clang-nowarn-sim-attr-printf)
 *   Tracking PR: [#60 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/60)
 *   Mailing List:

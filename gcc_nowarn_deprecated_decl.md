@@ -1,6 +1,6 @@
 # GCC: Define macro to disable `-Wdeprecated-declarations`
 
-*   Status: Merged for GDB 13.1
+*   Status: Merged for GDB 13
 *   Branch: [`gcc-nowarn-deprecated-decl`](https://github.com/a4lg/binutils-gdb/tree/old/gcc-nowarn-deprecated-decl)
 *   Tracking PR: [#79 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/79)
 *   Mailing List:

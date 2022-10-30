@@ -1,6 +1,6 @@
 # Fix: stack-based buffer overflow caused by `riscv_insn_length` change
 
-*   Status: Merged for Binutils 2.40 / GDB 13.1
+*   Status: Merged for Binutils 2.40 / GDB 13
 *   Branch: [`riscv-dis-print-insn-buf`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-print-insn-buf)
 *   Tracking PR: None
 *   Mailing List:

@@ -1,6 +1,6 @@
 # Clang: Suppress warnings if built with Clang (`gdb`)
 
-*   Status: Binutils part merged, waiting approval for GDB 13.1
+*   Status: Binutils part merged, waiting approval for GDB 13
 *   Branch: [`clang-nowarn-gdb-generic-failures`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-gdb-generic-failures)
 *   Tracking PR: [#54 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/54)
 *   Mailing List:

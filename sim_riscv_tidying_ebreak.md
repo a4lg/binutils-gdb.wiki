@@ -1,6 +1,6 @@
 # `sim/riscv`: Complete tidying up with SBREAK
 
-*   Status: Merged for GDB 13.1
+*   Status: Merged for GDB 13
 *   Branch: [`sim-riscv-tidying-ebreak`](https://github.com/a4lg/binutils-gdb/tree/old/sim-riscv-tidying-ebreak)
 *   Tracking PR: [#43 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/43)
 *   Mailing List:
