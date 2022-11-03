@@ -1,5 +1,6 @@
 # Extension: Multiple extensions from RISC-V Profiles
 
+*   Status: Approved but waiting for further clarification
 *   Branch: [`riscv-profile-exts`](https://github.com/a4lg/binutils-gdb/tree/riscv-profile-exts)
 *   Tracking PR: [#82 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/82)
 *   Mailing List:
