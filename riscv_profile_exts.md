@@ -3,7 +3,7 @@
 *   Branch: [`riscv-profile-exts`](https://github.com/a4lg/binutils-gdb/tree/riscv-profile-exts)
 *   Tracking PR: [#82 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/82)
 *   Mailing List:
-    *   Not yet
+    *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-November/124155.html) (2022-11-03)
 
 # Feature Description
 
