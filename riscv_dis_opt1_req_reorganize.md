@@ -1,0 +1,15 @@
+# Disassembler: Core reorganization for Optimization (Batch 1)
+
+*   Branch: [`riscv-dis-opt1-req-reorganize`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-reorganize)
+*   Tracking PR: [#87 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/87)
+*   Mailing List:
+    *   Not yet
+
+# Based On
+
+*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)  
+    This patchset was a part of it.
+
+# Feature Description
+
+To prepare further optimizations, this patchset reorganizes the core disassembler.
