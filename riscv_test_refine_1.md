@@ -16,3 +16,5 @@ This patchset:
 2.  Adds small testing utilities
 3.  Combines multiple testcases
 4.  Improves test coverage
+    *   Add "no required extensions" testcases
+    *   Uses different registers per operand (as long as allowed)
