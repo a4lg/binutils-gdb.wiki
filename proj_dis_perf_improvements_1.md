@@ -122,3 +122,16 @@ For large library with many symbols, the effect of the mapping symbol optimizati
 I did expect some improvements but not *that* huge.
 
 This optimization also benefits Arm architecture (not AArch64, due to different mapping symbol handlings).
+
+## Mapping Symbol Related
+
+| Program                                            | w/ISA | Prerequisites | HTable/Caching | Mapping Syms |
+|:---------------------------------------------------| ----- | -------------:| --------------:| ------------:|
+| Busybox 1.35.1 (`RV64GC`) with debug info          | N     |          4.3% |          34.9% |        38.8% |
+| Busybox 1.35.1 (`RV64GC`) with debug info          | Y     |        176.3% |         256.7% |       264.8% |
+| Linux kernel 5.19 (`vmlinux`) without debug info   | N     |         15.0% |          47.6% |        64.5% |
+| Linux kernel 5.19 (`vmlinux`) without debug info   | Y     |        269.0% |         350.6% |       501.9% |
+| Linux kernel 5.19 (`vmlinux.o`) without debug info | N     |         58.4% |          75.2% |       235.8% |
+| Linux kernel 5.19 (`vmlinux.o`) without debug info | Y     |        192.4% |         224.4% |       454.8% |
+
+Mapping symbols with ISA benefits from new optimizations.
