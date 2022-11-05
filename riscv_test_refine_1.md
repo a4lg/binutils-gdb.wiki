@@ -3,7 +3,7 @@
 *   Branch: [`riscv-test-refine-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-test-refine-1)
 *   Tracking PR: [#86 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/86)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124195.html) (2022-11-05)
 
 # Feature Description
 
