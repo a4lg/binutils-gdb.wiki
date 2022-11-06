@@ -19,8 +19,8 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 
 | Type                 | Expected Improvements (in general) |
 | -------------------- | ----------------------------------:|
-| Binary Files         |                            40-120% |
-| RISC-V ELF Programs  |                             20-40% |
+| Binary Files         |                            50-130% |
+| RISC-V ELF Programs  |                             30-40% |
 | RISC-V ELF Libraries |                            30-500% |
 
 This is relative to the latest master (commit `beaad4923538`) and taken on 2022-11-02.
