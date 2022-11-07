@@ -4,7 +4,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Submitted
 
-*   [Fix: `RV32EF` conflict no longer exists](./riscv_ext_rv32ef_fix)
 *   [RISC-V: Test refinements (Batch 1)](./riscv_test_refine_1)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
