@@ -3,7 +3,7 @@
 *   Branch: [`riscv-dis-opt1-req-reorganize`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-req-reorganize)
 *   Tracking PR: [#87 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/87)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124378.html) (2022-11-15)
 
 # Based On
 
