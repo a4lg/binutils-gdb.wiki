@@ -7,7 +7,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Test refinements (Batch 1)](./riscv_test_refine_1)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
-*   [Clang: Suppress warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
 
 ## Submitted (may withdraw or redesign significantly)
 
