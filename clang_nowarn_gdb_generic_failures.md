@@ -2,7 +2,7 @@
 
 *   Status: Merged for Binutils 2.40 and GDB 13  
     ([GDB part has slightly changed by Simon Marchi](https://sourceware.org/git/?p=binutils-gdb.git;a=commit;h=a5b6e43669b78729d2ef78d668e19bac2b11197d))
-*   Branch: [`clang-nowarn-gdb-generic-failures`](https://github.com/a4lg/binutils-gdb/tree/clang-nowarn-gdb-generic-failures)
+*   Branch: [`clang-nowarn-gdb-generic-failures`](https://github.com/a4lg/binutils-gdb/tree/old/clang-nowarn-gdb-generic-failures)
 *   Tracking PR: [#54 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/54)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-September/191858.html) (2022-09-15) -

@@ -1,7 +1,7 @@
 # Fix: `RV32EF` conflict no longer exists
 
 *   Status: Merged for Binutils 2.40
-*   Branch: [`riscv-ext-rv32ef-fix`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-rv32ef-fix)
+*   Branch: [`riscv-ext-rv32ef-fix`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-ext-rv32ef-fix)
 *   Tracking PR: [#50 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/50)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123716.html) (2022-10-19)

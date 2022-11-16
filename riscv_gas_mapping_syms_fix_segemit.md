@@ -2,7 +2,7 @@
 
 *   Status: WITHDRAWN  
     (Nelson will fix the issue)
-*   Branch: [`riscv-gas-mapping-syms-fix-segemit`](https://github.com/a4lg/binutils-gdb/tree/riscv-gas-mapping-syms-fix-segemit)
+*   Branch: [`riscv-gas-mapping-syms-fix-segemit`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-gas-mapping-syms-fix-segemit)
 *   Tracking PR: [#81 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/81)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123972.html) (2022-10-28)
