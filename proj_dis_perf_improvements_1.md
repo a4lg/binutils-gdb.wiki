@@ -62,6 +62,9 @@ This is relative to the latest master (commit `cf76db71dd68`) and taken on 2022-
 | Random files (`/dev/urandom`)    |    (-4.6)-6.1% |   115.5-140.4% | 119.2-140.7% |
 | 1M (1048576) CSR instructions    |          21.4% |         685.6% |       698.2% |
 
+Despite that the CSR optimization is in the "Prerequisites", its effect is significant in "HTable/Caching" or later.
+Hash table optimization adds great synergy to the CSR optimization.
+
 ## `gdb`: `disas` of near all code region
 
 | Program                                          | Prerequisites | HTable/Caching | Mapping Syms |
