@@ -23,7 +23,7 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 | RISC-V ELF Programs  |                             30-40% |
 | RISC-V ELF Libraries |                            30-500% |
 
-This is relative to the latest master (commit `beaad4923538`) and taken on 2022-11-02.
+This is relative to the latest master (commit `cf76db71dd68`) and taken on 2022-11-17.
 
 ## Columns
 
@@ -41,35 +41,35 @@ This is relative to the latest master (commit `beaad4923538`) and taken on 2022-
 
 | Program                          | Prerequisites  | HTable/Caching | Mapping Syms | Notes              |
 |:-------------------------------- | --------------:| --------------:| ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |       2.9-3.9% |     34.8-38.3% |   38.6-39.8% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |       5.5-7.8% |     64.3-65.8% |   70.6-71.6% |                    |
-| Linux kernel 5.19 (`vmlinux`)    |     15.0-20.3% |     47.6-52.2% |   65.3-81.5% |                    |
-| Linux kernel 5.19 (`vmlinux.o`)  |     58.6-68.9% |     69.5-75.3% | 234.0-471.7% | Not finally linked |
-| glibc (`libc.so.6`)              |       4.9-6.6% |     33.3-37.7% |   38.6-43.0% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |       5.0-5.2% |     35.7-39.3% |   37.3-38.6% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |       8.3-9.2% |     65.2-65.8% |   69.0-70.3% |                    |
+| Linux kernel 5.19 (`vmlinux`)    |     15.6-22.1% |     47.7-53.6% |   63.2-81.2% |                    |
+| Linux kernel 5.19 (`vmlinux.o`)  |     59.3-65.7% |     69.4-77.5% | 235.9-452.3% | Not finally linked |
+| glibc (`libc.so.6`)              |       6.2-6.9% |     33.8-38.4% |   37.3-42.1% |                    |
 
 ## `objdump -d` (ELF-based archive)
 
 | Program                          | Prerequisites | HTable/Caching | Mapping Syms   |
 |:-------------------------------- | -------------:| --------------:| --------------:|
-| glibc (`libc.a`)                 |   96.8-102.7% |   104.0-108.9% | 1067.8-1127.6% |
-| newlib (`libc.a`)                |    63.8-71.6% |     70.3-80.1% |   265.8-295.3% |
+| glibc (`libc.a`)                 |   96.0-103.1% |   107.9-114.3% | 1115.3-1180.4% |
+| newlib (`libc.a`)                |    58.0-65.6% |     73.5-83.0% |   274.9-306.5% |
 
 ## `objdump -D` (binary)
 
 | Program                          | Prerequisites  | HTable/Caching | Mapping Syms |
 |:-------------------------------- | --------------:| --------------:| ------------:|
-| Linux kernel 5.19 (`vmlinux`)    | (-2.1)-(-0.9)% |   114.7-138.9% | 115.7-138.8% |
-| Random files (`/dev/urandom`)    | (-2.4)-(-2.2)% |   142.5-144.2% | 142.8-143.7% |
-| 1M (1048576) CSR instructions    |           2.2% |         672.3% |       681.2% |
+| Linux kernel 5.19 (`vmlinux`)    |   (-2.5)-17.9% |    95.9-135.6% |  95.0-135.9% |
+| Random files (`/dev/urandom`)    |    (-4.6)-6.1% |   115.5-140.4% | 119.2-140.7% |
+| 1M (1048576) CSR instructions    |          21.4% |         685.6% |       698.2% |
 
 ## `gdb`: `disas` of near all code region
 
 | Program                                          | Prerequisites | HTable/Caching | Mapping Syms |
 |:------------------------------------------------ | -------------:| --------------:| ------------:|
-| Linux kernel 5.19 (`vmlinux`) with debug info    |         34.8% |          38.8% |        39.3% |
-| Linux kernel 5.19 (`vmlinux`) without debug info |         92.7% |         106.5% |       106.4% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |    65.6-66.6% |     80.2-80.7% |   80.2-80.3% |
-| 1M (1048576) CSR instructions (ELF)              |         64.2% |         300.7% |       304.3% |
+| Linux kernel 5.19 (`vmlinux`) with debug info    |         32.4% |          36.5% |        36.3% |
+| Linux kernel 5.19 (`vmlinux`) without debug info |         88.4% |         101.1% |       102.3% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |    62.5-62.9% |     77.3-77.7% |   76.9-77.5% |
+| 1M (1048576) CSR instructions (ELF)              |         62.0% |         305.1% |       304.4% |
 
 ## Batch: `objdump -d` on Linux distribution
 
@@ -77,17 +77,17 @@ This is relative to the latest master (commit `beaad4923538`) and taken on 2022-
 
 | System                                              | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          2.3% |          29.6% |        31.3% |
-| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          1.8% |          29.4% |        31.0% |
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/lib` | 6797 |         49.8% |          67.7% |       183.9% |
-| Debian unstable <br />(as of 2022-07-20)            | `/usr/lib` |  548 |         82.5% |         101.4% |       433.3% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          4.7% |          30.5% |        30.3% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          5.3% |          30.0% |        30.5% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/lib` | 6797 |         51.0% |          70.7% |       185.7% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/lib` |  548 |         89.2% |         110.5% |       450.2% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                              |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |         38.6% |          54.6% |       128.5% |
-| Debian unstable <br />(as of 2022-07-20)            |  946 |        119.8% |         123.5% |       389.7% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |         38.8% |          55.7% |       127.6% |
+| Debian unstable <br />(as of 2022-07-20)            |  946 |        123.3% |         130.6% |       394.3% |
 
 ## Batch: `objdump -D` (as binary) on Linux distribution
 
@@ -95,22 +95,22 @@ This is relative to the latest master (commit `beaad4923538`) and taken on 2022-
 
 | System                                              | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          1.4% |          79.0% |        80.4% |
-| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          1.1% |          66.8% |        68.0% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          6.1% |          77.8% |        79.3% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          5.3% |          65.0% |        65.7% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                              |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |       (-0.4)% |          82.2% |        83.2% |
-| Debian unstable <br />(as of 2022-07-20)            |  946 |          0.7% |          66.9% |        67.5% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |          5.7% |          81.4% |        81.6% |
+| Debian unstable <br />(as of 2022-07-20)            |  946 |          5.5% |          66.1% |        66.0% |
 
 ## `objdump -d` (ELF): Extreme Examples
 
 | Program | N | Prerequisites | HTable/Caching | Mapping Syms    | (in other words) |
 |:--------| -:| -------------:| --------------:| ---------------:| ----------------:|
-| OpenSSL | 2 |  119.7-124.5% |   124.6-129.6% | 2664.3%-2677.8% |   x27.643-27.778 |
-| LLVM    | 1 |        129.2% |         128.7% |        22164.8% |         x222.648 |
+| OpenSSL | 2 |  126.6-135.2% |   134.8-149.3% |  2728.1-2821.6% |   x26.281-27.216 |
+| LLVM    | 1 |        141.7% |         142.1% |        23211.5% |         x231.115 |
 
 *   OpenSSL
     1.  Ubuntu 22.04 LTS (image for HiFive Unmatched) : `/usr/lib/riscv64-linux-gnu/libcrypto.so.3`
@@ -127,11 +127,11 @@ This optimization also benefits Arm architecture (not AArch64, due to different 
 
 | Program                                            | w/ISA | Prerequisites | HTable/Caching | Mapping Syms |
 |:---------------------------------------------------| ----- | -------------:| --------------:| ------------:|
-| Busybox 1.35.1 (`RV64GC`) with debug info          | N     |          4.3% |          34.9% |        38.8% |
-| Busybox 1.35.1 (`RV64GC`) with debug info          | Y     |        176.3% |         256.7% |       264.8% |
-| Linux kernel 5.19 (`vmlinux`) without debug info   | N     |         15.0% |          47.6% |        64.5% |
-| Linux kernel 5.19 (`vmlinux`) without debug info   | Y     |        269.0% |         350.6% |       501.9% |
-| Linux kernel 5.19 (`vmlinux.o`) without debug info | N     |         58.4% |          75.2% |       235.8% |
-| Linux kernel 5.19 (`vmlinux.o`) without debug info | Y     |        192.4% |         224.4% |       454.8% |
+| Busybox 1.35.1 (`RV64GC`) with debug info          | N     |          5.6% |          36.1% |        37.8% |
+| Busybox 1.35.1 (`RV64GC`) with debug info          | Y     |        162.6% |         238.3% |       244.2% |
+| Linux kernel 5.19 (`vmlinux`) without debug info   | N     |         16.0% |          48.0% |        63.9% |
+| Linux kernel 5.19 (`vmlinux`) without debug info   | Y     |        248.5% |         326.1% |       452.6% |
+| Linux kernel 5.19 (`vmlinux.o`) without debug info | N     |         58.8% |          77.7% |       236.5% |
+| Linux kernel 5.19 (`vmlinux.o`) without debug info | Y     |        177.9% |         214.6% |       436.3% |
 
 Mapping symbols with ISA benefits from new optimizations.
