@@ -12,7 +12,8 @@
 
 # Part Of
 
-*   [Project: Disassembler Performance Improvements (Optimization 1)](./proj_dis_perf_improvements_1)
+*   [Project: Disassembler Performance Improvements (Optimization 1)](./proj_dis_perf_improvements_1)  
+    This is Part 2 of the 4-Part project.
 
 # Feature Description
 

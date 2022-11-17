@@ -6,6 +6,11 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123454.html) (2022-10-08)
 
+# Part Of
+
+*   [Project: Disassembler Performance Improvements (Optimization 1)](./proj_dis_perf_improvements_1)  
+    This is Part 1 of the 4-Part project.
+
 # Feature Description
 
 Batch 1, Part 1 is the only hardly-functional part of the whole patchsets and considered non-debatable.
