@@ -1,7 +1,8 @@
 # Project: Disassembler Performance Improvements (Optimization 1)
 
-*   Working Branches:
+*   Applied Branches
     *   [Disassembler: Tidying for Optimization (Batch 1)](./riscv_dis_opt1_req_tidying)
+*   Working Branches
     *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   Working Branch: [`riscv-dis-opt1-1-hashtable-and-caching`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-1-hashtable-and-caching)
 *   Working Branch: [`riscv-dis-opt1-2-mapping`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-2-mapping)
@@ -27,8 +28,9 @@ This is relative to the latest master (commit `cf76db71dd68`) and taken on 2022-
 
 ## Columns
 
-*   Prerequisites (applying both):
+*   Base (already merged)
     *   [Disassembler: Tidying for Optimization (Batch 1)](./riscv_dis_opt1_req_tidying)
+*   Prerequisites
     *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   HTable/Caching  
     *   All previous changes
