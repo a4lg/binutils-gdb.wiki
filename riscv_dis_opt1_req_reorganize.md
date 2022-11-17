@@ -10,6 +10,10 @@
 *   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)  
     This patchset was a part of it.
 
+# Part Of
+
+*   [Project: Disassembler Performance Improvements (Optimization 1)](./proj_dis_perf_improvements_1)
+
 # Feature Description
 
 To prepare further optimizations, this patchset reorganizes the core disassembler.
