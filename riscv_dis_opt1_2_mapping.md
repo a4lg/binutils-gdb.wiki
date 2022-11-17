@@ -1,0 +1,20 @@
+# Disassembler: Core Optimization 1-2 (Mapping symbols)
+
+*   Branch: [`riscv-dis-opt1-2-mapping`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-2-mapping)
+*   Tracking PR: [#89 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/89)
+*   Mailing List:
+    *   Not yet
+
+# Based On
+
+*   [Disassembler: Core improvements and optimizations (batch 2)](./riscv_dis_opts_batch_2)  
+    This patchset is a refined version of it (with mapping symbol with ISA string support).
+
+# Part Of
+
+*   [Project: Disassembler Performance Improvements (Optimization 1)](./proj_dis_perf_improvements_1)  
+    This is Part 4 of the 4-Part project.
+
+# Feature Description
+
+This is a core RISC-V disassembler optimization.
