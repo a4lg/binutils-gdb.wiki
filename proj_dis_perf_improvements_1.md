@@ -114,8 +114,8 @@ Hash table optimization adds great synergy to the CSR optimization.
 
 | Program | N | Prerequisites | HTable/Caching | Mapping Syms    | (in other words) |
 |:--------| -:| -------------:| --------------:| ---------------:| ----------------:|
-| OpenSSL | 2 |  126.6-135.2% |   134.8-149.3% |  2728.1-2821.6% |   x26.281-27.216 |
-| LLVM    | 1 |        141.7% |         142.1% |        23211.5% |         x231.115 |
+| OpenSSL | 2 |  126.6-135.2% |   134.8-149.3% |  2728.1-2821.6% |   x28.281-29.216 |
+| LLVM    | 1 |        141.7% |         142.1% |        23211.5% |         x233.115 |
 
 *   OpenSSL
     1.  Ubuntu 22.04 LTS (image for HiFive Unmatched) : `/usr/lib/riscv64-linux-gnu/libcrypto.so.3`
