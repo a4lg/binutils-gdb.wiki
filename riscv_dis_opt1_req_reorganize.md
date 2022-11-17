@@ -15,6 +15,11 @@
 *   [Project: Disassembler Performance Improvements (Optimization 1)](./proj_dis_perf_improvements_1)  
     This is Part 2 of the 4-Part project.
 
+# Related
+
+*   [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching)
+*   [Disassembler: Core Optimization 1-2 (Mapping symbols)](./riscv_dis_opt1_2_mapping)
+
 # Feature Description
 
 To prepare further optimizations, this patchset reorganizes the core disassembler.

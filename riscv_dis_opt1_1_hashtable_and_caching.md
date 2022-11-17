@@ -15,6 +15,11 @@
 *   [Project: Disassembler Performance Improvements (Optimization 1)](./proj_dis_perf_improvements_1)  
     This is Part 3 of the 4-Part project.
 
+# Related
+
+*   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
+*   [Disassembler: Core Optimization 1-2 (Mapping symbols)](./riscv_dis_opt1_2_mapping)
+
 # Feature Description
 
 This is a core RISC-V disassembler optimization.
