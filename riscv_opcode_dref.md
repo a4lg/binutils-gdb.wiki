@@ -5,6 +5,11 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124471.html) (2022-11-18)
 
+# Conflicts With
+
+*   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)  
+    It also touches definition of some T-Head custom instructions.
+
 # Feature Description
 
 This commit adds `INSN_DREF` flag (and size-related flags) to instruction which reads/writes the memory directly.
