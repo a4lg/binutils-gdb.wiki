@@ -1,5 +1,7 @@
 # Disassembler: Support special (non-standard) encodings
 
+*   Status: WITHDRAWN  
+    splitted to multiple patchsets
 *   Branch: [`riscv-dis-support-special-encodings`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-support-special-encodings)
 *   Tracking PR: [#17 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/17)
 *   Mailing List:

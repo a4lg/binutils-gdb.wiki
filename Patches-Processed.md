@@ -102,6 +102,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (implemented by Nelson)
 *   [GAS: Mapping symbol with ISA string whenever non-default architecture is used](./riscv_gas_mapping_syms_fix_segemit)  
     (Some clarification is required and Nelson will fix at least the assembler side)
+*   [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)  
+    (will be superseded by multiple patchsets)
 
 # For GDB 13
 
