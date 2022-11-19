@@ -1,6 +1,6 @@
 # Extension: Multiple extensions from RISC-V Profiles
 
-*   Status: Approved but waiting for further clarification
+*   Status: Approved and PATCH 1/2 is merged for Binutils 2.40 (waiting for PATCH 2/2 for further clarification)
 *   Branch: [`riscv-profile-exts`](https://github.com/a4lg/binutils-gdb/tree/riscv-profile-exts)
 *   Tracking PR: [#82 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/82)
 *   Mailing List:
@@ -14,7 +14,7 @@ It implements:
     (each denoting certain property / capability of the platform)
 2.  `Ssstateen` extension (supervisor/hypervisor view of the `Smstateen` extension)
 
-from RISC-V Profiles.
+from RISC-V Profiles.  `Ssstateen` is merged.
 
 # References
 

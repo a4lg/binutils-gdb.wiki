@@ -9,6 +9,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Add `INSN_DREF` to memory read/write instructions](./riscv_opcode_dref)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
+*   [Extension: Multiple extensions from RISC-V Profiles](./riscv_profile_exts) (Platform property/capability portion)
 
 ## Submitted (may withdraw or redesign significantly)
 
@@ -35,7 +36,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 # Unratified (wait to be frozen)
 
 *   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
-*   [Extension: Multiple extensions from RISC-V Profiles](./riscv_profile_exts)
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
 *   [Draft Extension: `Smclic`](./riscv_smclic) (Core Local Interrupt Controller - Fast Interrupts)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
