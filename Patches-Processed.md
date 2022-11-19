@@ -117,7 +117,7 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
 *   [`sim/moxie`: Add custom directory stamp rule](./sim_moxie_custom_dirstamp)
 *   [`gdb`, `opcodes`: Add non-enum disassembler options](./gdb_opcodes_add_nonenum_disasm_opts) (GDB part pushed as a committer)
 *   [`gdbsupport`: Fix `config.status` dependency](./gdbsupport_fix_config_status_dep)
-*   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures) (`include` part is upstreamed)
+*   [Clang: Suppress some general warnings if built with Clang (`gdb`)](./clang_nowarn_gdb_generic_failures)
 *   [Clang: Suppress warnings if built with Clang (`sim`)](./clang_nowarn_sim_common)
 *   [Clang: Suppress warnings if built with Clang (`sim`: printf-like functions)](./clang_nowarn_sim_attr_printf)
 *   [Clang: Suppress warnings if built with Clang (`sim` and `gdb`, big batch 1)](./clang_nowarn_1) (5 patches upstreamed)
