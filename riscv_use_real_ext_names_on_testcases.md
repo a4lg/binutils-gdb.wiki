@@ -1,6 +1,8 @@
 # GAS Testsuite: Use real extension names (`B` / `K`)
 
-*   Branch: [`riscv-use-real-ext-names-on-testcases`](https://github.com/a4lg/binutils-gdb/tree/riscv-use-real-ext-names-on-testcases)
+*   Status: WITHDRAWN  
+    (will be superseded by another testing patchset)
+*   Branch: [`riscv-use-real-ext-names-on-testcases`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-use-real-ext-names-on-testcases)
 *   Tracking PR: [#57 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/57)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-September/123052.html) (2022-09-23)

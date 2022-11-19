@@ -104,6 +104,8 @@ For ongoing work, see [Patch Queue](./Patch-Queue).
     (Some clarification is required and Nelson will fix at least the assembler side)
 *   [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)  
     (will be superseded by multiple patchsets)
+*   [GAS Testsuite: Use real extension names (`B` / `K`)](./riscv_use_real_ext_names_on_testcases)  
+    (will be superseded by another testing patchset)
 
 # For GDB 13
 

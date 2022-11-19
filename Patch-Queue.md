@@ -17,7 +17,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: `Zfinx`-related fixes (2)](./riscv_float_combined_2)
 *   [RISC-V: Implement common register pair framework](./riscv_common_regpair)
 *   [RISC-V: Implement extension variants](./riscv_insn_ext_variants)
-*   [GAS Testsuite: Use real extension names (`B` / `K`)](./riscv_use_real_ext_names_on_testcases)
 *   [Clang: Suppress warnings if built with Clang (`sim` and `gdb`, big batch 1)](./clang_nowarn_1)
 
 ## Queued
