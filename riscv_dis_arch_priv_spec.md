@@ -7,7 +7,7 @@
 
 # Requires
 
-*   [Disassembler: Core improvements and optimizations (batch 1)](./riscv_dis_opts_batch_1)
+*   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 
 # Based On
 
