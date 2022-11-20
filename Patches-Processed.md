@@ -1,6 +1,6 @@
 For ongoing work, see [Patch Queue](./Patch-Queue).
 
-For withdrawn / combined works, see [Patch Withdrawn](./Patch-Withdrawn).
+For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 
 # For Binutils 2.39
 
