@@ -4,6 +4,7 @@
 *   Tracking PR: [#86 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/86)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124195.html) (2022-11-05)
+        *   [PING^1](https://sourceware.org/pipermail/binutils/2022-November/124531.html) (2022-11-20)
 
 # Feature Description
 
