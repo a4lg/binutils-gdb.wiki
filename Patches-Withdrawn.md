@@ -1,6 +1,4 @@
-# Patches Withdrawn
-
-## 2022
+# 2022
 
 *   [Disassembler: Fix `zip` / `unzip` on disassembler](./riscv_dis_rv32_zip)  
     (superseded by [Disassembler: Make some instruction non-aliases](./riscv_dis_nonalias))
