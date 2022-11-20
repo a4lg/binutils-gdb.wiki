@@ -1,7 +1,7 @@
 # Disassembler: Optimization: Cache per-BFD disassembler
 
 *   Status: First proposal was rejected due to possible unsafety. Preparing second proposal.
-*   Branch: [`riscv-dis-opt2-gdb-cache`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt2-gdb-cache)
+*   Branch: [`riscv-dis-opt2-gdb-cache`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opt2-gdb-cache)
 *   Tracking PR: [#70 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/70)
 *   Mailing List:
     *   [RFC PATCH v1](https://sourceware.org/pipermail/gdb-patches/2022-October/192494.html) (2022-10-09)
