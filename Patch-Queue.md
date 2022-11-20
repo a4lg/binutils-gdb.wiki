@@ -5,6 +5,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 ## Submitted
 
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
+*   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
 *   [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching)
 *   [Disassembler: Core Optimization 1-2 (Mapping symbols)](./riscv_dis_opt1_2_mapping)
 *   [RISC-V: Test refinements (Batch 1)](./riscv_test_refine_1)
@@ -23,8 +24,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Queued
 
-*   Waiting for Some Prerequisites: [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
-    *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
+*   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
 
 # Proposed

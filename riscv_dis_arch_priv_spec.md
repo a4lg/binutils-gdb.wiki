@@ -1,11 +1,9 @@
 # Disassembler: Add overridable `priv-spec` and `arch` options
 
-*   Status
-    *   Waiting for prerequisites (to complete)
 *   Branch: [`riscv-dis-arch-priv-spec`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-arch-priv-spec)
 *   Tracking PR: [#29 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/29)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-November/124527.html) (2022-11-20)
 
 # Requires
 
@@ -13,7 +11,8 @@
 
 # Based On
 
-*   [Disassembler: Add `arch` disassembler option](./riscv_dis_arch)
+*   [Disassembler: Add `arch` disassembler option](./riscv_dis_arch)  
+    Version count is derived from this.
 *   [Disassembler: Make ELF `priv-spec` overridable](./riscv_dis_priv_spec)
 
 # Feature Description
