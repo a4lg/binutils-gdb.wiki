@@ -3,7 +3,7 @@
 *   Branch: [`riscv-dis-opt1-1-hashtable-and-caching`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-1-hashtable-and-caching)
 *   Tracking PR: [#88 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/88)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124519.html) (2022-11-20)
 
 # Based On
 

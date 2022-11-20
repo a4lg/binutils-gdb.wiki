@@ -3,7 +3,7 @@
 *   Branch: [`riscv-dis-opt1-2-mapping`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-opt1-2-mapping)
 *   Tracking PR: [#89 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/89)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124523.html) (2022-11-20)
 
 # Based On
 
