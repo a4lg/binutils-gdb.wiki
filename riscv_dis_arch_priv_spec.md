@@ -3,7 +3,7 @@
 *   Branch: [`riscv-dis-arch-priv-spec`](https://github.com/a4lg/binutils-gdb/tree/riscv-dis-arch-priv-spec)
 *   Tracking PR: [#29 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/29)
 *   Mailing List:
-    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-November/124527.html) (2022-11-20)
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-November/124527.html) (2022-11-20) - [binutils](https://sourceware.org/pipermail/binutils/2022-November/124527.html) | [gdb-patches](https://sourceware.org/pipermail/gdb-patches/2022-November/194008.html)
 
 # Requires
 
