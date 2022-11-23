@@ -2,6 +2,10 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 # Intended for Binutils 2.40 / GDB 13
 
+## Approved but Pending for Other Reasons
+
+*   [Extension: Multiple extensions from RISC-V Profiles](./riscv_profile_exts) (Platform property/capability portion)
+
 ## Submitted
 
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
@@ -13,7 +17,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Better support for long instructions (`64 < x <= 176 [bits]`)](./riscv_long_insn_1)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
-*   [Extension: Multiple extensions from RISC-V Profiles](./riscv_profile_exts) (Platform property/capability portion)
 
 ## Submitted (may withdraw or redesign significantly)
 
