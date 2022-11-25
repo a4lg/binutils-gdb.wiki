@@ -5,6 +5,7 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124516.html) (2022-11-19)
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-November/124596.html) (2022-11-23)
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2022-November/124643.html) (2022-11-25)
 
 # Issue Solved
 
