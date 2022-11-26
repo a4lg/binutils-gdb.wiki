@@ -1,0 +1,14 @@
+# Linker: Allow merging `H` extension
+
+*   Branch: [`riscv-ld-merge-h-ext`](https://github.com/a4lg/binutils-gdb/tree/riscv-ld-merge-h-ext)
+*   Tracking PR: [#95 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/95)
+*   Mailing List:
+    *   Not yet
+
+# Issue Solved
+
+Because `riscv_merge_std_ext` function did not merge the `H` extension, linked executables lacked `H` extension when multiple objects are linked.
+
+This issue is found while building OpenSBI with `H` extension (resulting ELF files did not contain `h1p0` in `Tag_RISCV_arch`).
+
+This commit adds `'h'` to standard_exts variable to merge `H` extension.

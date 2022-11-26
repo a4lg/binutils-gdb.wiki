@@ -27,6 +27,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Queued
 
+*   [Linker: Allow merging `H` extension](./riscv_ld_merge_h_ext)
 *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
 
