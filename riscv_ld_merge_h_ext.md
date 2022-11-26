@@ -3,7 +3,7 @@
 *   Branch: [`riscv-ld-merge-h-ext`](https://github.com/a4lg/binutils-gdb/tree/riscv-ld-merge-h-ext)
 *   Tracking PR: [#95 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/95)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124679.html) (2022-11-26)
 
 # Issue Solved
 
