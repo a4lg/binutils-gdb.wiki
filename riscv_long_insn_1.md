@@ -1,5 +1,6 @@
 # RISC-V: Better support for long instructions (`64 < x <= 176 [bits]`)
 
+*   Status: Approved by a global maintainer but waiting for arch maintainer before committing (for a couple of days)
 *   Branch: [`riscv-long-insn-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-long-insn-1)
 *   Tracking PR: [#91 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/91)
 *   Mailing List:
