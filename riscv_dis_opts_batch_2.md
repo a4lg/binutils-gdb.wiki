@@ -1,7 +1,7 @@
 # Disassembler: Core improvements and optimizations (batch 2)
 
 *   Status: WITHDRAWN  
-    Reorganizing to new batches
+    (superseded by [Disassembler: Core Optimization 1-2 (Mapping symbols)](./riscv_dis_opt1_2_mapping))
 *   Branch: [`riscv-dis-opts-batch-2`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opts-batch-2)
 *   Tracking PR: [#31 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/31)
 

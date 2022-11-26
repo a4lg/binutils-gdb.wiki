@@ -1,7 +1,7 @@
 # Disassembler: Core improvements and optimizations (batch 1)
 
 *   Status: WITHDRAWN  
-    Reorganizing to new batches
+    (superseded by [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching))
 *   Branch: [`riscv-dis-opts-batch-1`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-dis-opts-batch-1)
 *   Tracking PR: [#28 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/28)
 
