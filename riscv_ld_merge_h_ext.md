@@ -7,7 +7,7 @@
 
 # Issue Solved
 
-Because `riscv_merge_std_ext` function did not merge the `H` extension, linked executables lacked `H` extension when multiple objects are linked.
+Because `riscv_merge_std_ext` function did not merge the `H` extension, linked executables lacked `H` extension when multiple objects are merged.
 
 This issue is found while building OpenSBI with `H` extension (resulting ELF files did not contain `h1p0` in `Tag_RISCV_arch`).
 
