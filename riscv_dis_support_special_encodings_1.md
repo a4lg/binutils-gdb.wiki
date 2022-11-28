@@ -20,7 +20,7 @@
 Some of the floating point instructions does not depend on the rounding mode despite the existence of `rm` (rounding mode) field.
 Such examples are widening conversion instructions.
 
-Quoting "11.2 Floating-Point Control and Status Register" from the RISC-V ISA Manual (version 20191213):
+Quoting "11.2 Floating-Point Control and Status Register" from the RISC-V ISA Manual (version `20191213`):
 
 > Some instructions, including widening conversions, have the `rm` field but
 > are nevertheless unaffected by the rounding mode; software should set
@@ -28,7 +28,7 @@ Quoting "11.2 Floating-Point Control and Status Register" from the RISC-V ISA Ma
 
 The latest draft of the ISA Manual is clarified further:
 
-Quoting "13.2 Floating-Point Control and Status Register" from the RISC-V ISA Manual (version draft-20221119-5234c63):
+Quoting "13.2 Floating-Point Control and Status Register" from the RISC-V ISA Manual (version `draft-20221119-5234c63`):
 
 > Some instructions, including widening conversions, have the `rm` field but
 > are nevertheless mathematically unaffected by the rounding mode; software
