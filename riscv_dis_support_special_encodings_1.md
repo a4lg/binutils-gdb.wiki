@@ -63,3 +63,44 @@ Condition (2) is an intentional choice to detect invalid encodings.
 Still, it could be removed, too (I don't recommend though).
 
 On the assembler, specifying optional rounding mode is prohibited (except `FCVT.Q.L` and `FCVT.Q.LU`) or accepted with a warning (`FCVT.Q.L` and `FCVT.Q.LU`).
+
+## Disassembler Dumps
+
+### Before this patchset: `objdump -d` (with my comment)
+
+```
+8000002c:       42058553                fcvt.d.s        fa0,fa1
+80000030:       42059553                .4byte          0x42059553  # Valid (but not recommended) encoding of FCVT.D.S
+80000034:       4205a553                .4byte          0x4205a553  # Valid (but not recommended) encoding of FCVT.D.S
+80000038:       4205b553                .4byte          0x4205b553  # Valid (but not recommended) encoding of FCVT.D.S
+8000003c:       4205c553                .4byte          0x4205c553  # Valid (but not recommended) encoding of FCVT.D.S
+80000040:       4205f553                .4byte          0x4205f553  # Valid (but not recommended) encoding of FCVT.D.S
+80000044:       4205d553                .4byte          0x4205d553  # Invalid FCVT.D.S (reserved rounding mode 0b101)
+80000048:       4205e553                .4byte          0x4205e553  # Invalid FCVT.D.S (reserved rounding mode 0b110)
+```
+
+### After this patchset: `objdump -d`
+
+```
+8000002c:       42058553                fcvt.d.s        fa0,fa1
+80000030:       42059553                fcvt.d.s        fa0,fa1
+80000034:       4205a553                fcvt.d.s        fa0,fa1
+80000038:       4205b553                fcvt.d.s        fa0,fa1
+8000003c:       4205c553                fcvt.d.s        fa0,fa1
+80000040:       4205f553                fcvt.d.s        fa0,fa1
+80000044:       4205d553                fcvt.d.s        fa0,fa1,unknown
+80000048:       4205e553                fcvt.d.s        fa0,fa1,unknown
+```
+
+### After this patchset: `objdump -M no-aliases -d`
+
+```
+8000002c:       42058553                fcvt.d.s        fa0,fa1
+80000030:       42059553                fcvt.d.s        fa0,fa1,rtz
+80000034:       4205a553                fcvt.d.s        fa0,fa1,rdn
+80000038:       4205b553                fcvt.d.s        fa0,fa1,rup
+8000003c:       4205c553                fcvt.d.s        fa0,fa1,rmm
+80000040:       4205f553                fcvt.d.s        fa0,fa1,dyn
+80000044:       4205d553                fcvt.d.s        fa0,fa1,unknown
+80000048:       4205e553                fcvt.d.s        fa0,fa1,unknown
+```
