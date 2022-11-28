@@ -12,6 +12,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
 *   [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching)
 *   [Disassembler: Core Optimization 1-2 (Mapping symbols)](./riscv_dis_opt1_2_mapping)
+*   [Disassembler: Support special (non-standard) encodings (widening FP ops)](./riscv_dis_support_special_encodings_1)
 *   [RISC-V: Test refinements (Batch 1)](./riscv_test_refine_1)
 *   [RISC-V: Add `INSN_DREF` to memory read/write instructions](./riscv_opcode_dref)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
