@@ -55,6 +55,6 @@ I think removing condition (1) might be an option.
 Because, despite that we can now see the actual rounding mode with condition (1), it's not valid as an assembler mnemonic.
 
 Condition (2) is an intentional choice to detect invalid encodings.
-Still, it can be removed, too.
+Still, it could be removed, too (I don't recommend though).
 
 On the assembler, specifying optional rounding mode is prohibited (except `FCVT.Q.L` and `FCVT.Q.LU`) or accepted with a warning (`FCVT.Q.L` and `FCVT.Q.LU`).
