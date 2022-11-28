@@ -5,6 +5,11 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-November/124714.html) (2022-11-28)
 
+# Requires
+
+*   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)  
+    It's currently required but it's due to my development process and this dependency can be removed.
+
 # Based On
 
 *   [Disassembler: Support special (non-standard) encodings](./riscv_dis_support_special_encodings)  
