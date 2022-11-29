@@ -3,7 +3,7 @@
 *   Branch: [`riscv-sspmp`](https://github.com/a4lg/binutils-gdb/tree/riscv-sspmp)
 *   Tracking PR: [#94 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/94)
 *   Mailing List:
-    *   Not yet
+    *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-November/124756.html) (2022-11-29)
 
 # Feature Description
 

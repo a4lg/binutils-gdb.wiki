@@ -3,7 +3,8 @@
 *   Branch: [`riscv-smrnmi`](https://github.com/a4lg/binutils-gdb/tree/riscv-smrnmi)
 *   Tracking PR: [#13 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/13)
 *   Mailing List:
-    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121689.html) (2022-07-09)
+    *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-July/121689.html) (2022-07-09)
+    *   [REVIEW ONLY v2](https://sourceware.org/pipermail/binutils/2022-November/124759.html) (2022-11-29)
 
 # Feature Description
 

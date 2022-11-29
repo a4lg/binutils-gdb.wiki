@@ -3,7 +3,7 @@
 *   Branch: [`riscv-zisslpcfi`](https://github.com/a4lg/binutils-gdb/tree/riscv-zisslpcfi)
 *   Tracking PR: [#92 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/92)
 *   Mailing List:
-    *   Not yet
+    *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-November/124761.html) (2022-11-29)
 
 # Feature Description
 

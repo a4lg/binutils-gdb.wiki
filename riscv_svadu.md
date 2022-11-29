@@ -3,7 +3,7 @@
 *   Branch: [`riscv-svadu`](https://github.com/a4lg/binutils-gdb/tree/riscv-svadu)
 *   Tracking PR: [#83 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/83)
 *   Mailing List:
-    *   Not yet
+    *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-November/124752.html) (2022-11-29)
 
 # Feature Description
 
