@@ -42,3 +42,5 @@
     (will be superseded by another testing patchset)
 *   [Draft Extension: `Zfb`](./riscv_zfb)  
     (withdrawn because of additional instructions and rename from `Zfb` to `Zfa` but kept for educational purposes)
+*   [Draft Extension: `ZiCondOps`](./riscv_zicondops) (Conditional Operations)  
+    (superseded by [Draft Extension: `ZiCond`](./riscv_zicond))

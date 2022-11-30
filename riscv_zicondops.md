@@ -1,6 +1,8 @@
 # Draft Extension: `ZiCondOps`
 
-*   Branch: [`riscv-zicondops`](https://github.com/a4lg/binutils-gdb/tree/riscv-zicondops)
+*   Status: WITHDRAWN  
+    (superseded by [Draft Extension: `ZiCond`](./riscv_zicond))
+*   Branch: [`riscv-zicondops`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zicondops)
 *   Tracking PR: [#84 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/84)
 *   Mailing List:
     *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-November/124750.html) (2022-11-29)
