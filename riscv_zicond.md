@@ -5,6 +5,7 @@
 *   Mailing List:
     *   `ZiCondOps`: [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-November/124750.html) (2022-11-29)
     *   `ZiCondOps`: [REVIEW ONLY v2](https://sourceware.org/pipermail/binutils/2022-November/124768.html) (2022-11-29)
+    *   [REVIEW ONLY v3](https://sourceware.org/pipermail/binutils/2022-December/124854.html) (2022-12-01)
 
 # Based On
 
