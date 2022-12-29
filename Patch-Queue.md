@@ -8,6 +8,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Submitted
 
+*   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
 *   [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching)
