@@ -55,6 +55,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Cleaning: Opcode Tidying - Operands (Batch 1)](./riscv_opcode_tidying_operands_1)
 *   [Cleaning: Opcode Tidying (Hints)](./riscv_opcode_tidying_hints_1)
 *   [Cleaning: Move certain Arrays](./riscv_opcode_tidying_move_arrays)
+*   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (merged: 1 of 2)
 *   [Clang: Stop using `-Wstack-usage=262144` when built with Clang](./clang_nowarn_wstack_usage_262144)
 *   [Clang: Remove/mark unused variables (`bfd`, `binutils` and `gas`)](./clang_nowarn_bfd_mark_unused)
 *   [Clang: Suppress warnings if built with Clang (`gold`)](./clang_nowarn_gold_suppress_bison)

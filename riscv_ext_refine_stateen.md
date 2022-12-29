@@ -1,5 +1,6 @@
 # Cleaning: Logic for State Enable extensions
 
+*   Status: 1 of 2 patches merged for Binutils 2.40
 *   Branch: [`riscv-ext-refine-stateen`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-refine-stateen)
 *   Tracking PR: [#99 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/99)
 *   Mailing List:

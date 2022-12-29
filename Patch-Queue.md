@@ -18,7 +18,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Add `INSN_DREF` to memory read/write instructions](./riscv_opcode_dref)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
-*   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen)
+*   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
 
 ## Submitted (may withdraw or redesign significantly)
 
