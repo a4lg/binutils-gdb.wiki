@@ -3,7 +3,7 @@
 *   Branch: [`gdb-regen-artifacts-202301`](https://github.com/a4lg/binutils-gdb/tree/gdb-regen-artifacts-202301)
 *   Tracking PR: [#101 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/101)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2023-January/195295.html) (2023-01-04)
 
 # Feature Description
 

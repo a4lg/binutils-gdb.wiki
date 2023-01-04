@@ -3,7 +3,7 @@
 *   Branch: [`sim-move-getopt-checking`](https://github.com/a4lg/binutils-gdb/tree/sim-move-getopt-checking)
 *   Tracking PR: [#100 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/100)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2023-January/195294.html) (2023-01-04)
 
 # Based On
 
