@@ -19,7 +19,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
 *   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
-*   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301)
+*   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`gdb`/`gdbsupport`/`gnulib` part)
 *   [`sim`: Move `getopt` checking inside `SIM_AC_PLATFORM`](./sim_move_getopt_checking)
 
 ## Submitted (may withdraw or redesign significantly)

@@ -1,5 +1,6 @@
 # `gdb`: Regenerate certain files using the maintainer mode (January 2023)
 
+*   Status: `sim` part (originally PATCH 2/2) merged for GDB 14
 *   Branch: [`gdb-regen-artifacts-202301`](https://github.com/a4lg/binutils-gdb/tree/gdb-regen-artifacts-202301)
 *   Tracking PR: [#101 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/101)
 *   Mailing List:

@@ -93,3 +93,9 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 
 *   [Disassembler: Optimization: Cache per-BFD disassembler](./riscv_dis_opt2_gdb_cache)  
     (Preparing second proposal)
+
+# For GDB 14
+
+## Merged
+
+*   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`sim` part)
