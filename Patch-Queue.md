@@ -1,6 +1,6 @@
 For works in the past, see [Patches Processed](./Patches-Processed).
 
-# Intended for Binutils 2.40 / GDB 13
+# Intended for Binutils 2.41 / GDB 14
 
 ## Approved but Pending for Other Reasons
 
