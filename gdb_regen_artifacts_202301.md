@@ -5,6 +5,7 @@
 *   Tracking PR: [#101 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/101)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/gdb-patches/2023-January/195295.html) (2023-01-04)
+    *   [PATCH v2](https://sourceware.org/pipermail/gdb-patches/2023-January/195328.html) (2023-01-05)
 
 # Feature Description
 
