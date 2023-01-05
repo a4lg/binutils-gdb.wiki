@@ -1,5 +1,6 @@
 # `sim`: Move `getopt` checking inside `SIM_AC_PLATFORM`
 
+*   Status: Merged for GDB 14
 *   Branch: [`sim-move-getopt-checking`](https://github.com/a4lg/binutils-gdb/tree/sim-move-getopt-checking)
 *   Tracking PR: [#100 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/100)
 *   Mailing List:
