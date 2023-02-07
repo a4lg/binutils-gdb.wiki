@@ -9,5 +9,5 @@
 
 This commit adds support for `Ssecorrupt` extension draft (RAS exceptions) and its CSRs.
 
-This is based on:
+This is based on the latest draft as of 2023-02-07:
 <https://docs.google.com/document/d/1swYY0W5M-Srhy3d35AkNBFeFuPEny_4Bfut3HYcP_l4>
