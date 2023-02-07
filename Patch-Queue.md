@@ -43,6 +43,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 *   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
+*   [Draft Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Draft Extension: `ZiCond`](./riscv_zicond) (Conditional Operations)
 *   [Draft Extension: `Zisslpcfi`](./riscv_zisslpcfi) (CFI: Shadow Stacks and Landing Pads)
 *   [Draft Extension: `Zfa`](./riscv_zfa) (Misc. Basic scalar FP)
