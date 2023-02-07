@@ -51,5 +51,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Draft Extension: `Smclic` and CLIC extensions](./riscv_smclic) (Core Local Interrupt Controller - Fast Interrupts)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Sscdeleg`](./riscv_sscdeleg) (Supervisor Counter Delegation)
+*   [Draft Extension: `Ssecorrupt`](./riscv_ssecorrupt)
 *   [Draft Extension: `Sspmp`](./riscv_sspmp) (SPMP - Supervisor-mode PMP)
 *   [Draft Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)

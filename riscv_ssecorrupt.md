@@ -1,0 +1,13 @@
+# Draft Extension: `Ssecorrupt`
+
+*   Branch: [`riscv-ssecorrupt`](https://github.com/a4lg/binutils-gdb/tree/riscv-ssecorrupt)
+*   Tracking PR: [#104 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/104)
+*   Mailing List:
+    *   Not yet
+
+# Feature Description
+
+This commit adds support for `Ssecorrupt` extension draft (RAS exceptions) and its CSRs.
+
+This is based on:
+<https://docs.google.com/document/d/1swYY0W5M-Srhy3d35AkNBFeFuPEny_4Bfut3HYcP_l4>
