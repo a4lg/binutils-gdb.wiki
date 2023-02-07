@@ -1,4 +1,4 @@
-# Draft Extension: `Smclic`
+# Draft Extension: `Smclic` and other CLIC extensions
 
 *   Branch: [`riscv-smclic`](https://github.com/a4lg/binutils-gdb/tree/riscv-smclic)
 *   Tracking PR: [#85 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/85)
