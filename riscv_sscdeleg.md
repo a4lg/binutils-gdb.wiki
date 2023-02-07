@@ -5,6 +5,10 @@
 *   Mailing List:
     *   Not yet
 
+# Requires
+
+*   [Draft Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
+
 # Feature Description
 
 This commit adds support for `Sscdeleg` extension draft (Supervisor Counter Delegation extension) and its CSRs.
