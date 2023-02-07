@@ -12,8 +12,6 @@ This patchset implements `Zisslpcfi` extension, which is a control flow integrit
 It also adds stub `Zimop` extension as a dependency from `Zisslpcfi`.
 
 This is based on:
-<https://github.com/riscv/riscv-cfi/tree/954358b90f86ba076494fa5e0d8cef43e7a05b3b>
-
-Note that `riscv-cfi.pdf` in this commit is outdated.
+<https://github.com/riscv/riscv-cfi/commit/c6a8311dd86fdf5dac66800d9036e3ed922a54c4>
 
 Because CSR addresses are not determined, this branch comes with a instantiation script (`instantiate-zisslpcfi.sh`).
