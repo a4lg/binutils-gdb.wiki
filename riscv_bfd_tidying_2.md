@@ -1,5 +1,6 @@
 # Cleaning and Optimization: Linker Relaxation Passes
 
+*   Status: Merged for Binutils 2.41
 *   Branch: [`riscv-bfd-tidying-2`](https://github.com/a4lg/binutils-gdb/tree/riscv-bfd-tidying-2)
 *   Tracking PR: [#107 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/107)
 *   Mailing List:

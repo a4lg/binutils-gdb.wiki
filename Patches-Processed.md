@@ -94,6 +94,12 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Disassembler: Optimization: Cache per-BFD disassembler](./riscv_dis_opt2_gdb_cache)  
     (Preparing second proposal)
 
+# For Binutils 2.41
+
+## Merged
+
+*   [Cleaning and Optimization: Linker Relaxation Passes](./riscv_bfd_tidying_2)
+
 # For GDB 14
 
 ## Merged
