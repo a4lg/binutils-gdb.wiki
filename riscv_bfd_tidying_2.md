@@ -3,7 +3,7 @@
 *   Branch: [`riscv-bfd-tidying-2`](https://github.com/a4lg/binutils-gdb/tree/riscv-bfd-tidying-2)
 *   Tracking PR: [#107 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/107)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-February/125974.html) (2023-02-10)
 
 # Issue Solved
 
