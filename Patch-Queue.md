@@ -16,6 +16,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Support special (non-standard) encodings (widening FP ops)](./riscv_dis_support_special_encodings_1)
 *   [RISC-V: Test refinements (Batch 1)](./riscv_test_refine_1)
 *   [RISC-V: Add `INSN_DREF` to memory read/write instructions](./riscv_opcode_dref)
+*   [Cleaning and Optimization: Linker Relaxation Passes](./riscv_bfd_tidying_2)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
 *   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
@@ -34,7 +35,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
-*   [Cleaning and Optimization: Linker Relaxation Passes](./riscv_bfd_tidying_2)
 
 # Proposed
 
