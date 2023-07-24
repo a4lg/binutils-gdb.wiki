@@ -8,6 +8,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Submitted
 
+*   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
@@ -42,7 +43,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 # Unratified (wait to be frozen)
 
-*   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
 *   [Draft Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Draft Extension: `ZiCond`](./riscv_zicond) (Conditional Operations)
