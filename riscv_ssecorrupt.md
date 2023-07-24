@@ -1,6 +1,8 @@
 # Draft Extension: `Ssecorrupt`
 
-*   Branch: [`riscv-ssecorrupt`](https://github.com/a4lg/binutils-gdb/tree/riscv-ssecorrupt)
+*   Status: WITHDRAWN  
+    (as the specification itself is dropped from discussion)
+*   Branch: [`riscv-ssecorrupt`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-ssecorrupt)
 *   Tracking PR: [#104 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/104)
 *   Mailing List:
     *   Not yet

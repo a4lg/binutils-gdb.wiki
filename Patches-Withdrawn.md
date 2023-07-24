@@ -1,3 +1,8 @@
+# 2023
+
+*   [Draft Extension: `Ssecorrupt`](./riscv_ssecorrupt) (RAS Exceptions and Interrupts)
+    (as the extension is dropped)
+
 # 2022
 
 *   [Disassembler: Fix `zip` / `unzip` on disassembler](./riscv_dis_rv32_zip)  
