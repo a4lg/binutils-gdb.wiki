@@ -99,7 +99,8 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 ## Merged
 
 *   [Cleaning and Optimization: Linker Relaxation Passes](./riscv_bfd_tidying_2)
-*   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
+*   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)  
+    (as a part of others' upstream `Zfa` work)
 
 # For GDB 14
 
