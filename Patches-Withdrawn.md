@@ -2,6 +2,8 @@
 
 *   [Draft Extension: `Ssecorrupt`](./riscv_ssecorrupt) (RAS Exceptions and Interrupts)
     (as the extension is dropped)
+*   [Draft Extension: `ZiCond`](./riscv_zicond) (Conditional Operations)  
+    (Philipp Tomsich upstreamed the support)
 
 # 2022
 
