@@ -3,7 +3,7 @@
 *   Branch: [`riscv-zc-1.0.4-1-fixes`](https://github.com/a4lg/binutils-gdb/tree/riscv-zc-1.0.4-1-fixes)
 *   Tracking PR: [#108 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/108)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-July/128551.html) (2023-07-24)
 
 # Feature Description
 
