@@ -1,6 +1,8 @@
 # Draft Extension: `Zfa`
 
-*   Branch: [`riscv-zfa`](https://github.com/a4lg/binutils-gdb/tree/riscv-zfa)
+*   Status: WITHDRAWN  
+    (Christoph Müllner et al. upstreamed the support; my work is partially used)
+*   Branch: [`riscv-zfa`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zfa)
 *   Tracking PR: [#56 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/56)
 *   Mailing List:
     *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-September/122938.html) (2022-09-18)

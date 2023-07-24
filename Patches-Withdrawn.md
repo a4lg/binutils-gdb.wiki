@@ -4,6 +4,8 @@
     (as the extension is dropped)
 *   [Draft Extension: `ZiCond`](./riscv_zicond) (Conditional Operations)  
     (Philipp Tomsich upstreamed the support)
+*   [Draft Extension: `Zfa`](./riscv_zfa) (Misc. Basic scalar FP)  
+    (Christoph Müllner et al. upstreamed the support; my work is partially used)
 
 # 2022
 

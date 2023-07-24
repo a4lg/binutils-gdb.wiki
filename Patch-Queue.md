@@ -47,7 +47,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
 *   [Draft Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Draft Extension: `Zisslpcfi`](./riscv_zisslpcfi) (CFI: Shadow Stacks and Landing Pads)
-*   [Draft Extension: `Zfa`](./riscv_zfa) (Misc. Basic scalar FP)
 *   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
 *   [Draft Extension: `Smclic` and other CLIC extensions](./riscv_smclic) (Core Local Interrupt Controller)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
