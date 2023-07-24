@@ -1,6 +1,7 @@
 # Cleaning: Allocate "Various" Operand Type
 
-*   Branch: [`riscv-opcode-tidying-operand-various`](https://github.com/a4lg/binutils-gdb/tree/riscv-opcode-tidying-operand-various)
+*   Status: Merged for 2.41 (as a part of upstream `Zfa` extension work)
+*   Branch: [`riscv-opcode-tidying-operand-various`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-opcode-tidying-operand-various)
 *   Tracking PR: [#78 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/78)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-October/123884.html) (2022-10-25)

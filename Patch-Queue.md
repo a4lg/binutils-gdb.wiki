@@ -19,7 +19,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [RISC-V: Test refinements (Batch 1)](./riscv_test_refine_1)
 *   [RISC-V: Add `INSN_DREF` to memory read/write instructions](./riscv_opcode_dref)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
-*   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
 *   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
 *   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`gdbsupport`/`gnulib` part)
 *   [`sim`: Move `getopt` checking inside `SIM_AC_PLATFORM`](./sim_move_getopt_checking)

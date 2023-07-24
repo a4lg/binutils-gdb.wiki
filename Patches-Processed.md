@@ -99,6 +99,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 ## Merged
 
 *   [Cleaning and Optimization: Linker Relaxation Passes](./riscv_bfd_tidying_2)
+*   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)
 
 # For GDB 14
 
