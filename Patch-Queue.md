@@ -9,7 +9,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 ## Submitted
 
 *   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
-*   [Extension: Code size reduction version 1.0.4-1](./riscv_zc_1.0.4_1_fixes)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)

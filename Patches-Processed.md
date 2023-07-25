@@ -107,3 +107,9 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 ## Merged
 
 *   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`sim` part)
+
+# For Binutils 2.42
+
+## Merged
+
+*   [Extension: Code size reduction version 1.0.4-1](./riscv_zc_1.0.4_1_fixes)
