@@ -3,7 +3,7 @@
 *   Branch: [`riscv-rve`](https://github.com/a4lg/binutils-gdb/tree/riscv-rve)
 *   Tracking PR: [#110 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/110)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-July/128583.html) (2023-07-25)
 
 # Feature Description
 
