@@ -6,9 +6,10 @@
     *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-July/121682.html) (2022-07-09)
     *   [REVIEW ONLY v2](https://sourceware.org/pipermail/binutils/2022-September/122940.html) (2022-09-18)
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-July/128547.html) (2023-07-24)
+    *   [PATCH v2](https://sourceware.org/pipermail/binutils/2023-July/128586.html) (2023-07-25)
 
 # Feature Description
 
 REVIEW ONLY patch sets implemented `Zihintntl` draft extension from [latest master branch of riscv-isa-manual](https://github.com/riscv/riscv-isa-manual/tree/master) at the time of writing.
 
-PATCH v1 implemented the ratified specification of the `Zihintntl` extension.
+PATCH v1 and later implements the ratified specification of the `Zihintntl` extension.
