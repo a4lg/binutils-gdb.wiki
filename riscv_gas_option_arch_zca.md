@@ -1,5 +1,6 @@
 # GAS: Enable RVC when `Zca` is enabled via `.option arch`
 
+*   Status: Merged for Binutils 2.42
 *   Branch: [`riscv-gas-option-arch-zca`](https://github.com/a4lg/binutils-gdb/tree/riscv-gas-option-arch-zca)
 *   Tracking PR: [#109 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/109)
 *   Mailing List:
