@@ -10,6 +10,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 *   [ISA: ratified RV32E and RV64E](./riscv_rve)
 *   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
+*   [Extension: `Zvkt`](./riscv_zvkt) (Vector Data-Independent Execution Latency)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
@@ -32,7 +33,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Queued
 
-*   [Extension: `Zvkt`](./riscv_zvkt) (Vector Data-Independent Execution Latency)
 *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
