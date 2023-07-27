@@ -3,7 +3,7 @@
 *   Branch: [`riscv-ext-imply-complex`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-imply-complex)
 *   Tracking PR: [#112 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/112)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-July/128639.html) (2023-07-27)
 
 # Issue Solved
 
