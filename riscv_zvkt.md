@@ -1,6 +1,7 @@
 # Extension: `Zvkt`
 
-*   Branch: [`riscv-zvkt`](https://github.com/a4lg/binutils-gdb/tree/riscv-zvkt)
+*   Status: Merged for Binutils 2.42
+*   Branch: [`riscv-zvkt`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zvkt)
 *   Tracking PR: [#111 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/111)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-July/128625.html) (2023-07-26)
