@@ -1,6 +1,6 @@
 # Extension: `Zvkt`
 
-*   Status: Merged for Binutils 2.42
+*   Status: Merged for Binutils 2.41 and 2.42
 *   Branch: [`riscv-zvkt`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zvkt)
 *   Tracking PR: [#111 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/111)
 *   Mailing List:

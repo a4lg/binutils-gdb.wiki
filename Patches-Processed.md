@@ -98,6 +98,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 
 ## Merged
 
+*   [Extension: `Zvkt`](./riscv_zvkt) (Vector Data-Independent Execution Latency; after release branching)
 *   [Cleaning and Optimization: Linker Relaxation Passes](./riscv_bfd_tidying_2)
 *   [Cleaning: Allocate "Various" Operand Type](./riscv_opcode_tidying_operand_various)  
     (as a part of others' upstream `Zfa` work)
