@@ -1,6 +1,8 @@
 # Draft Extension: `Zisslpcfi`
 
-*   Branch: [`riscv-zisslpcfi`](https://github.com/a4lg/binutils-gdb/tree/riscv-zisslpcfi)
+*   Status: WITHDRAWN  
+    (due to intensive specification changes and new extension names, new implementation will get a new branch)
+*   Branch: [`riscv-zisslpcfi`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zisslpcfi)
 *   Tracking PR: [#92 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/92)
 *   Mailing List:
     *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-November/124761.html) (2022-11-29)

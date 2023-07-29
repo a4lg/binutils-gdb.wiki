@@ -6,6 +6,8 @@
     (Philipp Tomsich upstreamed the support)
 *   [Draft Extension: `Zfa`](./riscv_zfa) (Misc. Basic scalar FP)  
     (Christoph Müllner et al. upstreamed the support; my work is partially used)
+*   [Draft Extension: `Zisslpcfi`](./riscv_zisslpcfi) (CFI: Shadow Stacks and Landing Pads)  
+    (due to intensive specification changes and new extension names, new implementation will get a new branch)
 
 # 2022
 

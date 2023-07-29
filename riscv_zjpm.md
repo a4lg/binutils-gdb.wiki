@@ -7,7 +7,7 @@
 
 # Feature Description
 
-This commit adds `Zjpm` extension (Pointer masking) version 0.3 and its CSRs.
+This commit adds `Zjpm` extension (Pointer masking) version 0.5.4 and its CSRs.
 
 This is based on:
-<https://github.com/riscv/riscv-j-extension/commit/2ba018aee0fb16fab24f08a85870f4647e6719b5>
+<https://github.com/riscv/riscv-j-extension/commit/4839cc51581ebd670cf4bd22b4c8a08c163ec9ac>
