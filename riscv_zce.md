@@ -3,7 +3,7 @@
 *   Branch: [`riscv-zce`](https://github.com/a4lg/binutils-gdb/tree/riscv-zce)
 *   Tracking PR: [#113 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/113)
 *   Mailing List:
-    *   Not yet
+    *   [REVIEW ONLY](https://sourceware.org/pipermail/binutils/2023-July/128714.html) (2023-07-29)
 
 # Based On
 
