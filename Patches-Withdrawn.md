@@ -8,6 +8,8 @@
     (Christoph Müllner et al. upstreamed the support; my work is partially used)
 *   [Draft Extension: `Zisslpcfi`](./riscv_zisslpcfi) (CFI: Shadow Stacks and Landing Pads)  
     (due to intensive specification changes and new extension names, new implementation will get a new branch)
+*   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`gdbsupport`/`gnulib` part)  
+    (there's no point keeping this)
 
 # 2022
 
