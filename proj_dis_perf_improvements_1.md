@@ -11,7 +11,7 @@
 
 This benchmark is performed on:
 
-*   Ubuntu 22.04 LTS
+*   Ubuntu 23.04
 *   AMD Ryzen 5 PRO 5650G processor.
 
 In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; although the processor has 12 hardware threads, `-j12` just slowed the benchmark).
@@ -22,9 +22,9 @@ In the parallel run, I ran 6 parallel jobs with `-j6` (corresponding 6 cores; al
 | -------------------- | ----------------------------------:|
 | Binary Files         |                            50-130% |
 | RISC-V ELF Programs  |                             30-40% |
-| RISC-V ELF Libraries |                            30-500% |
+| RISC-V ELF Libraries |                             0-500% |
 
-This is relative to the latest master (commit `cf76db71dd68`) and taken on 2022-11-17.
+This is relative to the latest master (commit `c8e1332cc7d4`) and taken on 2023-08-01.
 
 ## Columns
 
@@ -43,26 +43,26 @@ This is relative to the latest master (commit `cf76db71dd68`) and taken on 2022-
 
 | Program                          | Prerequisites  | HTable/Caching | Mapping Syms | Notes              |
 |:-------------------------------- | --------------:| --------------:| ------------:| ------------------ |
-| Busybox 1.35.1 (`RV64GC`)        |       5.0-5.2% |     35.7-39.3% |   37.3-38.6% |                    |
-| OpenSBI 1.1 (generic `fw_*.elf`) |       8.3-9.2% |     65.2-65.8% |   69.0-70.3% |                    |
-| Linux kernel 5.19 (`vmlinux`)    |     15.6-22.1% |     47.7-53.6% |   63.2-81.2% |                    |
-| Linux kernel 5.19 (`vmlinux.o`)  |     59.3-65.7% |     69.4-77.5% | 235.9-452.3% | Not finally linked |
-| glibc (`libc.so.6`)              |       6.2-6.9% |     33.8-38.4% |   37.3-42.1% |                    |
+| Busybox 1.35.1 (`RV64GC`)        |       3.4-3.7% |     39.2-43.0% |   39.7-45.4% |                    |
+| OpenSBI 1.1 (generic `fw_*.elf`) |       4.6-8.4% |     73.4-75.5% |   74.3-76.0% |                    |
+| Linux kernel 5.19 (`vmlinux`)    |       3.7-3.7% |     40.1-40.5% |   40.2-40.7% |                    |
+| Linux kernel 5.19 (`vmlinux.o`)  |    (-0.1)-2.5% |      1.2-25.1% |    3.7-25.3% | Not finally linked |
+| glibc (`libc.so.6`)              |       3.1-5.5% |     34.9-40.6% |   35.8-41.3% |                    |
 
 ## `objdump -d` (ELF-based archive)
 
 | Program                          | Prerequisites | HTable/Caching | Mapping Syms   |
 |:-------------------------------- | -------------:| --------------:| --------------:|
-| glibc (`libc.a`)                 |   96.0-103.1% |   107.9-114.3% | 1115.3-1180.4% |
-| newlib (`libc.a`)                |    58.0-65.6% |     73.5-83.0% |   274.9-306.5% |
+| glibc (`libc.a`)                 |      0.8-1.9% |     15.1-18.4% |     15.1-18.4% |
+| newlib (`libc.a`)                |      0.5-3.2% |      7.4-15.4% |      7.4-16.4% |
 
 ## `objdump -D` (binary)
 
 | Program                          | Prerequisites  | HTable/Caching | Mapping Syms |
 |:-------------------------------- | --------------:| --------------:| ------------:|
-| Linux kernel 5.19 (`vmlinux`)    |   (-2.5)-17.9% |    95.9-135.6% |  95.0-135.9% |
-| Random files (`/dev/urandom`)    |    (-4.6)-6.1% |   115.5-140.4% | 119.2-140.7% |
-| 1M (1048576) CSR instructions    |          21.4% |         685.6% |       698.2% |
+| Linux kernel 5.19 (`vmlinux`)    |       1.5-2.0% |   134.0-162.4% | 133.5-161.2% |
+| Random files (`/dev/urandom`)    |       0.9-2.4% |   165.0-170.8% | 163.0-169.9% |
+| 1M (1048576) CSR instructions    |           4.3% |         777.7% |       771.5% |
 
 Despite that the CSR optimization is in the "Prerequisites", its effect is significant in "HTable/Caching" or later.
 Hash table optimization adds great synergy to the CSR optimization.
@@ -71,10 +71,10 @@ Hash table optimization adds great synergy to the CSR optimization.
 
 | Program                                          | Prerequisites | HTable/Caching | Mapping Syms |
 |:------------------------------------------------ | -------------:| --------------:| ------------:|
-| Linux kernel 5.19 (`vmlinux`) with debug info    |         32.4% |          36.5% |        36.3% |
-| Linux kernel 5.19 (`vmlinux`) without debug info |         88.4% |         101.1% |       102.3% |
-| OpenSBI 1.1 (generic `fw_*.elf`)                 |    62.5-62.9% |     77.3-77.7% |   76.9-77.5% |
-| 1M (1048576) CSR instructions (ELF)              |         62.0% |         305.1% |       304.4% |
+| Linux kernel 5.19 (`vmlinux`) with debug info    |         51.0% |          58.1% |        58.0% |
+| Linux kernel 5.19 (`vmlinux`) without debug info |        149.0% |         169.9% |       172.9% |
+| OpenSBI 1.1 (generic `fw_*.elf`)                 |  100.5-102.1% |   120.2-121.0% | 122.2-122.8% |
+| 1M (1048576) CSR instructions (ELF)              |         82.9% |         381.7% |       378.2% |
 
 ## Batch: `objdump -d` on Linux distribution
 
@@ -82,17 +82,17 @@ Hash table optimization adds great synergy to the CSR optimization.
 
 | System                                              | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          4.7% |          30.5% |        30.3% |
-| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          5.3% |          30.0% |        30.5% |
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/lib` | 6797 |         51.0% |          70.7% |       185.7% |
-| Debian unstable <br />(as of 2022-07-20)            | `/usr/lib` |  548 |         89.2% |         110.5% |       450.2% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          3.2% |          33.9% |        34.6% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          2.3% |          32.8% |        33.1% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/lib` | 6797 |         27.1% |          49.1% |        86.0% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/lib` |  548 |         92.9% |         109.3% |       497.0% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                              |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |         38.8% |          55.7% |       127.6% |
-| Debian unstable <br />(as of 2022-07-20)            |  946 |        123.3% |         130.6% |       394.3% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |         18.7% |          35.5% |        57.4% |
+| Debian unstable <br />(as of 2022-07-20)            |  946 |        122.3% |         136.2% |       454.6% |
 
 ## Batch: `objdump -D` (as binary) on Linux distribution
 
@@ -100,22 +100,22 @@ Hash table optimization adds great synergy to the CSR optimization.
 
 | System                                              | Path       |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ---------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          6.1% |          77.8% |        79.3% |
-| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          5.3% |          65.0% |        65.7% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | `/usr/bin` |  563 |          3.1% |          90.5% |        90.8% |
+| Debian unstable <br />(as of 2022-07-20)            | `/usr/bin` |  269 |          3.5% |          75.9% |        76.4% |
 
 ### Parallel Run: All (including data-only ELFs)
 
 | System                                              |    N | Prerequisites | HTable/Caching | Mapping Syms |
 |:--------------------------------------------------- | ----:| -------------:| --------------:| ------------:|
-| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |          5.7% |          81.4% |        81.6% |
-| Debian unstable <br />(as of 2022-07-20)            |  946 |          5.5% |          66.1% |        66.0% |
+| Ubuntu 22.04 LTS <br />(image for HiFive Unmatched) | 7666 |          3.2% |          93.8% |        93.9% |
+| Debian unstable <br />(as of 2022-07-20)            |  946 |          3.4% |          75.2% |        75.7% |
 
 ## `objdump -d` (ELF): Extreme Examples
 
 | Program | N | Prerequisites | HTable/Caching | Mapping Syms    | (in other words) |
 |:--------| -:| -------------:| --------------:| ---------------:| ----------------:|
-| OpenSSL | 2 |  126.6-135.2% |   134.8-149.3% |  2728.1-2821.6% |   x28.281-29.216 |
-| LLVM    | 1 |        141.7% |         142.1% |        23211.5% |         x233.115 |
+| OpenSSL | 2 |  132.5-133.6% |   138.0-141.1% |  3247.6-3286.8% |   x33.476-33.868 |
+| LLVM    | 1 |        152.2% |         152.4% |        29048.6% |         x291.486 |
 
 *   OpenSSL
     1.  Ubuntu 22.04 LTS (image for HiFive Unmatched) : `/usr/lib/riscv64-linux-gnu/libcrypto.so.3`
@@ -127,16 +127,3 @@ For large library with many symbols, the effect of the mapping symbol optimizati
 I did expect some improvements but not *that* huge.
 
 This optimization also benefits Arm architecture (not AArch64, due to different mapping symbol handlings).
-
-## Mapping Symbol Related
-
-| Program                                            | w/ISA | Prerequisites | HTable/Caching | Mapping Syms |
-|:---------------------------------------------------| ----- | -------------:| --------------:| ------------:|
-| Busybox 1.35.1 (`RV64GC`) with debug info          | N     |          5.6% |          36.1% |        37.8% |
-| Busybox 1.35.1 (`RV64GC`) with debug info          | Y     |        162.6% |         238.3% |       244.2% |
-| Linux kernel 5.19 (`vmlinux`) without debug info   | N     |         16.0% |          48.0% |        63.9% |
-| Linux kernel 5.19 (`vmlinux`) without debug info   | Y     |        248.5% |         326.1% |       452.6% |
-| Linux kernel 5.19 (`vmlinux.o`) without debug info | N     |         58.8% |          77.7% |       236.5% |
-| Linux kernel 5.19 (`vmlinux.o`) without debug info | Y     |        177.9% |         214.6% |       436.3% |
-
-Mapping symbols with ISA benefits from new optimizations.
