@@ -1,4 +1,4 @@
-# Extensions: Complex implications
+# Extension: Complex implications
 
 *   Branch: [`riscv-ext-imply-complex`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-imply-complex)
 *   Tracking PR: [#112 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/112)

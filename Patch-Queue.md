@@ -9,7 +9,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 ## Submitted
 
 *   [ISA: ratified RV32E and RV64E](./riscv_rve)
-*   [Extensions: Complex implications](./riscv_ext_imply_complex) (such like `C` + `F` or `D`)
+*   [Extension: Complex implications](./riscv_ext_imply_complex) (such like `C` + `F` or `D`)
 *   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
 *   [Extension: Implication from `Zve32x` to `Zicsr`](./riscv_zve32x_imply_zicsr)
