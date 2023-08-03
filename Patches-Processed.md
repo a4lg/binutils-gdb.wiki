@@ -116,5 +116,6 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 
 *   [Extension: Code size reduction version 1.0.4-1](./riscv_zc_1.0.4_1_fixes)
 *   [Extension: `Zvkt`](./riscv_zvkt) (Vector Data-Independent Execution Latency)
+*   [Extension: Implication from `Zve32x` to `Zicsr`](./riscv_zve32x_imply_zicsr)
 *   [GAS: Enable RVC when `Zca` is enabled via `.option arch`](./riscv_gas_option_arch_zca)
 *   ...and [2 commits to fix typos](./typo)

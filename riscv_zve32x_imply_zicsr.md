@@ -1,5 +1,6 @@
 # Extension: Implication from `Zve32x` to `Zicsr`
 
+*   Status: Merged for Binutils 2.42
 *   Branch: [`riscv-zve32x-imply-zicsr`](https://github.com/a4lg/binutils-gdb/tree/riscv-zve32x-imply-zicsr)
 *   Tracking PR: [#114 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/114)
 *   Mailing List:
