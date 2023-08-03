@@ -1,9 +1,12 @@
 # Extension: `Zve32f`, `Zve64f` and `Zve64d` with `Zfinx`-based configuration
 
-*   Branch: [`riscv-zvef-allow-zfinx`](https://github.com/a4lg/binutils-gdb/tree/riscv-zvef-allow-zfinx)
+*   Status: WITHDRAWN  
+    (I referred the "V" spec "1.0" but that's public review version and not ratified one)
+*   Branch: [`riscv-zvef-allow-zfinx`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zvef-allow-zfinx)
 *   Tracking PR: [#117 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/117)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128781.html) (2023-08-03)
+    *   [PATCH v2](https://sourceware.org/pipermail/binutils/2023-August/128788.html) (2023-08-03)
 
 # Feature Description
 
