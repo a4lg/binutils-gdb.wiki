@@ -10,8 +10,8 @@
 This commit adds support for vector FP16 extensions: `Zvfh` and `Zvfhmin`.
 
 This is based on:
-<https://github.com/riscv/riscv-v-spec/blob/master/v-spec.adoc#zvfhmin-vector-extension-for-minimal-half-precision-floating-point>
-<https://github.com/riscv/riscv-v-spec/blob/master/v-spec.adoc#zvfh-vector-extension-for-half-precision-floating-point>
+1.  <https://github.com/riscv/riscv-v-spec/blob/master/v-spec.adoc#zvfhmin-vector-extension-for-minimal-half-precision-floating-point>
+2.  <https://github.com/riscv/riscv-v-spec/blob/master/v-spec.adoc#zvfh-vector-extension-for-half-precision-floating-point>
 
 Despite not having any new instructions, it will be necessary since those extensions are already implemented in GCC.
 
