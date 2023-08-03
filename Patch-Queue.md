@@ -37,6 +37,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Extension: Remove non-existing `Zve32d`](./riscv_zve32d)
+*   [Extension: `Zve32f`, `Zve64f` and `Zve64d` with `Zfinx`-based configuration](./riscv_zvef_allow_zfinx)
 
 # Proposed
 
