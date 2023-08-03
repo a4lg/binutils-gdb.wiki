@@ -46,11 +46,14 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 # Unratified (wait to be frozen)
 
-*   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
 *   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
 *   [Draft Extension: `Zfbfmin`, `Zvfbfmin` and `Zvfbfwma`](./riscv_bfloat16) (BFloat16)
 *   [Draft Extension: `Smclic` and other CLIC extensions](./riscv_smclic) (Core Local Interrupt Controller)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
-*   [Draft Extension: `Sscdeleg`](./riscv_sscdeleg) (Supervisor Counter Delegation)
 *   [Draft Extension: `Sspmp`](./riscv_sspmp) (SPMP - Supervisor-mode PMP)
 *   [Draft Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
+
+# Unratified (and to be changed significantly)
+
+*   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
+*   [Draft Extension: `Sscdeleg`](./riscv_sscdeleg) (Supervisor Counter Delegation)
