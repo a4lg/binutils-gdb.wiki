@@ -37,6 +37,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
+*   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 
 # Proposed
 
@@ -46,7 +47,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 # Unratified (wait to be frozen)
 
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
-*   [Draft Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
 *   [Draft Extension: `Zfbfmin`, `Zvfbfmin` and `Zvfbfwma](./riscv_bfloat16) (BFloat16)
 *   [Draft Extension: `Smclic` and other CLIC extensions](./riscv_smclic) (Core Local Interrupt Controller)
