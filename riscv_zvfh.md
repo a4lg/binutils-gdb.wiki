@@ -1,6 +1,7 @@
 # Extension: `Zvfh` and `Zvfhmin`
 
-*   Branch: [`riscv-zvfh`](https://github.com/a4lg/binutils-gdb/tree/riscv-zvfh)
+*   Status: Merged for Binutils 2.42
+*   Branch: [`riscv-zvfh`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zvfh)
 *   Tracking PR: [#118 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/118)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128780.html) (2023-08-03)
