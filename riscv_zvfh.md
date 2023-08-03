@@ -15,7 +15,7 @@ This is based on:
 
 Despite not having any new instructions, it will be necessary since those extensions are already implemented in GCC.
 
-Note that however, in this commit, this dependency is implemented.
+Note that however, in this commit, following dependency is implemented.
 
 1.  `Zvfhmin` → `Zve32f`
 2.  `Zvfh` → `Zvfhmin` (not `Zvfh` → `Zve32f` as in the documentation)
