@@ -17,7 +17,7 @@ Current Binutils lacks support for following configurations:
 
 The reason behind it is probably because `Zfinx` and `Zdinx` are not ratified at the time when the `V` support is added.
 
-Since all `V`, `Zfinx` and `Zdinx` are ratified, it's time to implement embedded vector configurations as this commit does.
+Since all `V`, `Zfinx` and `Zdinx` are ratified, it's time to implement vector configurations for embedded systems as this commit does.
 
 This commit doesn't normally affect the programs that use the `V` extension since it does not allow `Zfinx`-based configuration.
 However, if the program is compiled with `Zve*[fd]` extensions, it might need additional `F` or `Zfinx` extension to the "-march" option.
