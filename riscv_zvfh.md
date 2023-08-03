@@ -3,7 +3,7 @@
 *   Branch: [`riscv-zvfh`](https://github.com/a4lg/binutils-gdb/tree/riscv-zvfh)
 *   Tracking PR: [#118 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/118)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128780.html) (2023-08-03)
 
 # Feature Description
 

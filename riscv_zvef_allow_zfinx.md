@@ -3,7 +3,7 @@
 *   Branch: [`riscv-zvef-allow-zfinx`](https://github.com/a4lg/binutils-gdb/tree/riscv-zvef-allow-zfinx)
 *   Tracking PR: [#117 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/117)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128781.html) (2023-08-03)
 
 # Feature Description
 
