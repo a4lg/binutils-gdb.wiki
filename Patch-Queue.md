@@ -46,6 +46,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 # Unratified (wait to be frozen)
 
+*   [Draft Extension: `Zicfiss` and `Zicfilp`](./riscv_zicfiss_zicfilp) (Control Flow Integrity)
 *   [Draft Extension: `Zimop` and `Zcmop`](./riscv_zimop_zcmop) ("May Be Ops")
 *   [Draft Extension: `Zfbfmin`, `Zvfbfmin` and `Zvfbfwma`](./riscv_bfloat16) (BFloat16)
 *   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
