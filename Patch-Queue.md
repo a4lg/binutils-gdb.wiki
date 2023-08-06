@@ -46,8 +46,9 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 # Unratified (wait to be frozen)
 
-*   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
+*   [Draft Extension: `Zimop` and `Zcmop`](./riscv_zimop_zcmop) ("May Be Ops")
 *   [Draft Extension: `Zfbfmin`, `Zvfbfmin` and `Zvfbfwma`](./riscv_bfloat16) (BFloat16)
+*   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
 *   [Draft Extension: `Smclic` and other CLIC extensions](./riscv_smclic) (Core Local Interrupt Controller)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Sspmp`](./riscv_sspmp) (SPMP - Supervisor-mode PMP)
