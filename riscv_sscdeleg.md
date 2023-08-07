@@ -1,6 +1,8 @@
 # Draft Extension: `Sscdeleg`
 
-*   Branch: [`riscv-sscdeleg`](https://github.com/a4lg/binutils-gdb/tree/riscv-sscdeleg)
+*   Status: WITHDRAWN  
+    (as the Supervisor Counter Delegation proposal has completely changed as well as extension names)
+*   Branch: [`riscv-sscdeleg`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-sscdeleg)
 *   Tracking PR: [#103 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/103)
 *   Mailing List:
     *   Not yet

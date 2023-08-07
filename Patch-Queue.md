@@ -58,4 +58,3 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 # Unratified (and to be changed significantly)
 
 *   [Draft Extension: `P`](./riscv_p_ext) (Packed SIMD)
-*   [Draft Extension: `Sscdeleg`](./riscv_sscdeleg) (Supervisor Counter Delegation)

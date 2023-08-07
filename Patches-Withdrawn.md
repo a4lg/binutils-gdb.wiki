@@ -8,6 +8,8 @@
     (Christoph Müllner et al. upstreamed the support; my work is partially used)
 *   [Draft Extension: `Zisslpcfi`](./riscv_zisslpcfi) (CFI: Shadow Stacks and Landing Pads)  
     (due to intensive specification changes and new extension names, new implementation will get a new branch)
+*   [Draft Extension: `Sscdeleg`](./riscv_sscdeleg) (Supervisor Counter Delegation)  
+    (as the Supervisor Counter Delegation proposal has completely changed as well as extension names)
 *   [Extension: `Zve32f`, `Zve64f` and `Zve64d` with `Zfinx`-based configuration](./riscv_zvef_allow_zfinx)  
     (I referred the "V" spec "1.0" but that's public review version and not ratified one)
 *   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`gdbsupport`/`gnulib` part)  
