@@ -14,6 +14,8 @@
     (I referred the "V" spec "1.0" but that's public review version and not ratified one)
 *   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`gdbsupport`/`gnulib` part)  
     (there's no point keeping this)
+*   [Fix: Support Extension version 0.0](./riscv_ext_support_version_0p0)  
+    (as 0.0 is intentionally handled as invalid)
 
 # 2022
 

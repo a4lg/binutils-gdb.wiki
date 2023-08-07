@@ -1,6 +1,8 @@
 # Fix: Support Extension version 0.0
 
-*   Branch: [`riscv-ext-support-version-0p0`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-support-version-0p0)
+*   Status: WITHDRAWN  
+    (as 0.0 is intentionally handled as invalid)
+*   Branch: [`riscv-ext-support-version-0p0`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-ext-support-version-0p0)
 *   Tracking PR: [#122 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/122)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128834.html) (2023-08-07)
