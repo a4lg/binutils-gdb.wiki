@@ -15,6 +15,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: Remove non-existing `Zve32d`](./riscv_zve32d)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Fix: Opcode entries of `vmsge{,u}.vx`](./riscv_opcode_fix_vmsge_vx)
+*   [Fix: Support Extension version 0.0](./riscv_ext_support_version_0p0)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
 *   [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching)
@@ -38,7 +39,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` support](./riscv_dis_rv32e)
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
-*   [Fix: Support Extension version 0.0](./riscv_ext_support_version_0p0)
 
 # Proposed
 
