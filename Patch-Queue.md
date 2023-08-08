@@ -51,7 +51,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Draft Extension: `Zimop` and `Zcmop`](./riscv_zimop_zcmop) ("May Be Ops")
 *   [Draft Extension: `Zfbfmin`, `Zvfbfmin` and `Zvfbfwma`](./riscv_bfloat16) (BFloat16)
 *   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
-*   [Draft Extension: `Smcdeleg` and `Ssccfg`](./riscv_smcdeleg_ssccfg)
+*   [Draft Extension: `Smcdeleg` and `Ssccfg`](./riscv_smcdeleg_ssccfg) (Supervisor Counter Delegation)
 *   [Draft Extension: `Smclic` and other CLIC extensions](./riscv_smclic) (Core Local Interrupt Controller)
 *   [Draft Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR access)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
