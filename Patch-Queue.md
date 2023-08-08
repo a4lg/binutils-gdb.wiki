@@ -13,6 +13,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
+*   [Extension: version of `Ztso`](./riscv_ztso_ver)
 *   [Extension: Remove non-existing `Zve32d`](./riscv_zve32d)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Fix: Opcode entries of `vmsge{,u}.vx`](./riscv_opcode_fix_vmsge_vx)
