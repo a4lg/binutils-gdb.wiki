@@ -1,0 +1,16 @@
+# Fix: Add conflicting combination `E` and `H`
+
+*   Branch: [`riscv-ext-rve-h-fix`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-rve-h-fix)
+*   Tracking PR: [#123 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/123)
+*   Mailing List:
+    *   Not yet
+
+# Issue Solved
+
+According to [the ratified privileged specification (version 20211203)](https://github.com/riscv/riscv-isa-manual/releases/tag/Priv-v1.12), it says:
+
+> The hypervisor extension depends on an "I" base integer ISA with 32 x registers (RV32I or RV64I), not RV32E, which has only 16 x registers.
+
+Also in the latest draft, it also prohibits `RV64E` with the `H` extension.
+
+This commit prohibits the combination of `E` and `H` extensions.
