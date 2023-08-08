@@ -56,6 +56,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Draft Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR Access)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Sspmp`](./riscv_sspmp) (SPMP - Supervisor-mode PMP)
+*   [Draft Extension: `Ssqosid`](./riscv_ssqosid) (Capacity and Bandwidth Controller QoS Register Interface)
 *   [Draft Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
 
 # Unratified (and to be changed significantly)
