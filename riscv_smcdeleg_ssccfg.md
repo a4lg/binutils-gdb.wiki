@@ -8,6 +8,7 @@
 # Requires
 
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
+*   [Draft Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR access)
 
 # Feature Description
 
