@@ -52,6 +52,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Draft Extension: `Zfbfmin`, `Zvfbfmin` and `Zvfbfwma`](./riscv_bfloat16) (BFloat16)
 *   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)
 *   [Draft Extension: `Smclic` and other CLIC extensions](./riscv_smclic) (Core Local Interrupt Controller)
+*   [Draft Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR access)
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Sspmp`](./riscv_sspmp) (SPMP - Supervisor-mode PMP)
 *   [Draft Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
