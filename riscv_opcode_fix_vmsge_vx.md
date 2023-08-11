@@ -1,6 +1,7 @@
 # Fix: Opcode entries of `vmsge{,u}.vx`
 
-*   Branch: [`riscv-opcode-fix-vmsge-vx`](https://github.com/a4lg/binutils-gdb/tree/riscv-opcode-fix-vmsge-vx)
+*   Status: Merged for Binutils 2.42
+*   Branch: [`riscv-opcode-fix-vmsge-vx`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-opcode-fix-vmsge-vx)
 *   Tracking PR: [#119 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/119)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128829.html) (2023-08-06)
