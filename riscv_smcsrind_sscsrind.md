@@ -3,7 +3,7 @@
 *   Branch: [`riscv-smcsrind-sscsrind`](https://github.com/a4lg/binutils-gdb/tree/riscv-smcsrind-sscsrind)
 *   Tracking PR: [#125 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/125)
 *   Mailing List:
-    *   Not yet
+    *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2023-August/128973.html) (2023-08-11)
 
 # Feature Description
 
