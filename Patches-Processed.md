@@ -109,6 +109,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 
 *   [`gdb`: Regenerate certain files using the maintainer mode (January 2023)](./gdb_regen_artifacts_202301) (`sim` part)
 *   [`sim`: Move `getopt` checking inside `SIM_AC_PLATFORM`](./sim_move_getopt_checking)
+*   [Fix: Stub VLEN support on GDB (1)](./gdb_riscv_stub_vlen_1)
 
 # For Binutils 2.42
 
