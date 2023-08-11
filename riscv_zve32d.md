@@ -1,5 +1,6 @@
 # Extension: Remove non-existing `Zve32d`
 
+*   Status: Merged for Binutils 2.42
 *   Branch: [`riscv-zve32d`](https://github.com/a4lg/binutils-gdb/tree/riscv-zve32d)
 *   Tracking PR: [#116 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/116)
 *   Mailing List:
