@@ -115,7 +115,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 ## Merged
 
 *   [Extension: Code size reduction version 1.0.4-1](./riscv_zc_1.0.4_1_fixes)
-*   [Extension: version of `Ztso`](./riscv_ztso_ver)
+*   [Extension: Version of `Ztso`](./riscv_ztso_ver)
 *   [Extension: Remove non-existing `Zve32d`](./riscv_zve32d)
 *   [Extension: Implication from `Zve32x` to `Zicsr`](./riscv_zve32x_imply_zicsr)
 *   [Extension: `Zvfh` and `Zvfhmin`](./riscv_zvfh) (Vector FP16 Operations)

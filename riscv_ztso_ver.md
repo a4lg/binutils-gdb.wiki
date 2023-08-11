@@ -1,4 +1,4 @@
-# Extension: version of `Ztso`
+# Extension: Version of `Ztso`
 
 *   Status: Merged for Binutils 2.42
 *   Branch: [`riscv-ztso-ver`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-ztso-ver)
