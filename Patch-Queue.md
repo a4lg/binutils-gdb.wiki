@@ -22,6 +22,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Disassembler: Support special (non-standard) encodings (widening FP ops)](./riscv_dis_support_special_encodings_1)
 *   [RISC-V: Test refinements (Batch 1)](./riscv_test_refine_1)
 *   [RISC-V: Add `INSN_DREF` to memory read/write instructions](./riscv_opcode_dref)
+*   [GAS: Add `OP_P` to `.insn` directive](./riscv_gas_insn_opp)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
 

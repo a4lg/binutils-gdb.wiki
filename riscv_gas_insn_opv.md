@@ -7,6 +7,10 @@
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-July/121680.html) (2022-07-09)
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2022-July/122052.html) (2022-07-28)
 
+# Related
+
+*   [GAS: Add `OP_P` to `.insn` directive](./riscv_gas_insn_opp)
+
 # Feature Description
 
 OP-V (`0x57`) is an opcode for vector instructions (defined on now ratified `V` extension).
