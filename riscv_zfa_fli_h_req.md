@@ -3,7 +3,7 @@
 *   Branch: [`riscv-zfa-fli-h-req`](https://github.com/a4lg/binutils-gdb/tree/riscv-zfa-fli-h-req)
 *   Tracking PR: [#130 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/130)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/129002.html) (2023-08-12)
 
 # Issue Solved
 

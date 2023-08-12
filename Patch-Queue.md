@@ -15,6 +15,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Fix: Add conflicting combination `E` and `H`](./riscv_ext_rve_h_fix)
+*   [Fix: Make `fli.h` also available to `Zfa` + `Zvfh`](./riscv_zfa_fli_h_req)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
 *   [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching)
@@ -38,7 +39,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` / `RV64E` support](./riscv_dis_rv32e)
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
-*   [Fix: Make `fli.h` also available to `Zfa` + `Zvfh`](./riscv_zfa_fli_h_req)
 
 # Proposed
 
