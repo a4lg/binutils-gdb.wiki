@@ -3,7 +3,7 @@
 *   Branch: [`riscv-gas-insn-opp`](https://github.com/a4lg/binutils-gdb/tree/riscv-gas-insn-opp)
 *   Tracking PR: [#129 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/129)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128998.html) (2023-08-12)
 
 # Related
 
