@@ -1,5 +1,6 @@
 # Extension: `Zihintntl`
 
+*   Status: Merged for Binutils 2.42
 *   Branch: [`riscv-zihintntl`](https://github.com/a4lg/binutils-gdb/tree/riscv-zihintntl)
 *   Tracking PR: [#11 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/11)
 *   Mailing List:

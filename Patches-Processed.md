@@ -115,6 +115,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 
 ## Merged
 
+*   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
 *   [Extension: Code size reduction version 1.0.4-1](./riscv_zc_1.0.4_1_fixes)
 *   [Extension: Version of `Ztso`](./riscv_ztso_ver)
 *   [Extension: Remove non-existing `Zve32d`](./riscv_zve32d)
@@ -122,5 +123,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Extension: `Zvfh` and `Zvfhmin`](./riscv_zvfh) (Vector FP16 Operations)
 *   [Extension: `Zvkt`](./riscv_zvkt) (Vector Data-Independent Execution Latency)
 *   [Fix: Opcode entries of `vmsge{,u}.vx`](./riscv_opcode_fix_vmsge_vx)
+*   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
+*   [Fix: Make `fli.h` also available to `Zfa` + `Zvfh`](./riscv_zfa_fli_h_req)
 *   [GAS: Enable RVC when `Zca` is enabled via `.option arch`](./riscv_gas_option_arch_zca)
 *   ...and [2 commits to fix typos](./typo)

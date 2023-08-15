@@ -1,5 +1,6 @@
 # Fix: Make `fli.h` also available to `Zfa` + `Zvfh`
 
+*   Status: Merged for Binutils 2.42
 *   Branch: [`riscv-zfa-fli-h-req`](https://github.com/a4lg/binutils-gdb/tree/riscv-zfa-fli-h-req)
 *   Tracking PR: [#130 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/130)
 *   Mailing List:
