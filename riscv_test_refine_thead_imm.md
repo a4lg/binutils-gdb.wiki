@@ -1,7 +1,7 @@
 # Fix: Make T-Head testing pattern more generic
 
 *   Status: Merged for Binutils 2.42
-*   Branch: [`riscv-test-refine-thead-imm`](https://github.com/a4lg/binutils-gdb/tree/riscv-test-refine-thead-imm)
+*   Branch: [`riscv-test-refine-thead-imm`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-test-refine-thead-imm)
 *   Tracking PR: [#98 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/98)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2022-December/125344.html) (2022-12-29)

@@ -1,7 +1,7 @@
 # Extension: `Zihintntl`
 
 *   Status: Merged for Binutils 2.42
-*   Branch: [`riscv-zihintntl`](https://github.com/a4lg/binutils-gdb/tree/riscv-zihintntl)
+*   Branch: [`riscv-zihintntl`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-zihintntl)
 *   Tracking PR: [#11 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/11)
 *   Mailing List:
     *   [REVIEW ONLY v1](https://sourceware.org/pipermail/binutils/2022-July/121682.html) (2022-07-09)
