@@ -1,5 +1,7 @@
 # Draft Extension: `Zjpm`
 
+*   Status: WITHDRAWN  
+    (as pointer masking proposal 0.6 finally removed new CSRs and no longer contains `Zjpm`; took over by [new one](./riscv_pointer_masking))
 *   Branch: [`riscv-zjpm`](https://github.com/a4lg/binutils-gdb/tree/riscv-zjpm)
 *   Tracking PR: [#93 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/93)
 *   Mailing List:

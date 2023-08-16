@@ -16,6 +16,8 @@
     (as the Supervisor Counter Delegation proposal has completely changed as well as extension names)
 *   [Fix: Support Extension version 0.0](./riscv_ext_support_version_0p0)  
     (as 0.0 is intentionally handled as invalid)
+*   [Draft Extension: `Zjpm`](./riscv_zjpm) (Pointer masking)  
+    (as pointer masking proposal 0.6 finally removed new CSRs and no longer contains `Zjpm`; took over by [new one](./riscv_pointer_masking))
 
 # 2022
 
