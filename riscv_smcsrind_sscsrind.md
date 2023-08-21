@@ -1,4 +1,4 @@
-# Draft Extension: `Smcsrind` and `Sscsrind`
+# Extension: `Smcsrind` and `Sscsrind`
 
 *   Branch: [`riscv-smcsrind-sscsrind`](https://github.com/a4lg/binutils-gdb/tree/riscv-smcsrind-sscsrind)
 *   Tracking PR: [#125 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/125)
