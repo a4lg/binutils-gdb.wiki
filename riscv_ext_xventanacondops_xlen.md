@@ -3,7 +3,7 @@
 *   Branch: [`riscv-ext-xventanacondops-xlen`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-xventanacondops-xlen)
 *   Tracking PR: [#132 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/132)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/129277.html) (2023-08-30)
 
 # Issue Solved
 
