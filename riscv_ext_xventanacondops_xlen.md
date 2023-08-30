@@ -1,6 +1,6 @@
 # Extension: Make `XVentanaCondOps` instructions RV64-only
 
-*   Status: Approved (waiting for feedback from Ventana)
+*   Status: Merged for Binutils 2.42
 *   Branch: [`riscv-ext-xventanacondops-xlen`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-xventanacondops-xlen)
 *   Tracking PR: [#132 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/132)
 *   Mailing List:

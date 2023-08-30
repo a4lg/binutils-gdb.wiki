@@ -5,7 +5,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 ## Approved but Pending for Other Reasons
 
 *   [Extension: Multiple extensions from RISC-V Profiles](./riscv_profile_exts) (Platform property/capability portion)
-*   [Extension: Make `XVentanaCondOps` instructions RV64-only](./riscv_ext_xventanacondops_xlen)
 
 ## Submitted
 

@@ -122,6 +122,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Extension: Implication from `Zve32x` to `Zicsr`](./riscv_zve32x_imply_zicsr)
 *   [Extension: `Zvfh` and `Zvfhmin`](./riscv_zvfh) (Vector FP16 Operations)
 *   [Extension: `Zvkt`](./riscv_zvkt) (Vector Data-Independent Execution Latency)
+*   [Extension: Make `XVentanaCondOps` instructions RV64-only](./riscv_ext_xventanacondops_xlen)
 *   [Fix: Opcode entries of `vmsge{,u}.vx`](./riscv_opcode_fix_vmsge_vx)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Fix: Make `fli.h` also available to `Zfa` + `Zvfh`](./riscv_zfa_fli_h_req)
