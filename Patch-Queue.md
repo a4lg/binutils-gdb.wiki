@@ -5,6 +5,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 ## Approved but Pending for Other Reasons
 
 *   [Extension: Multiple extensions from RISC-V Profiles](./riscv_profile_exts) (Platform property/capability portion)
+*   [Extension: Make `XVentanaCondOps` instructions RV64-only](./riscv_ext_xventanacondops_xlen)
 
 ## Submitted
 
@@ -13,7 +14,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
 *   [Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR Access)
-*   [Extension: Make `XVentanaCondOps` instructions RV64-only](./riscv_ext_xventanacondops_xlen)
 *   [Fix: Add conflicting combination `E` and `H`](./riscv_ext_rve_h_fix)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
