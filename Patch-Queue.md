@@ -12,6 +12,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: Complex implications](./riscv_ext_imply_complex) (such like `C` + `F` or `D`)
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
+*   [Extension: `Smcntrpmf`](./riscv_smcntrpmf) (Cycle and Instret Privilege Mode Filtering)
 *   [Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR Access)
 *   [Fix: Add conflicting combination `E` and `H`](./riscv_ext_rve_h_fix)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
@@ -37,7 +38,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   Waiting for Some Prerequisites: [Disassembler: Implement "generic subsets"](./riscv_dis_generics)
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` / `RV64E` support](./riscv_dis_rv32e)
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
-*   [Extension: `Smcntrpmf`](./riscv_smcntrpmf)
 
 # Proposed
 

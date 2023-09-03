@@ -3,7 +3,7 @@
 *   Branch: [`riscv-smcntrpmf`](https://github.com/a4lg/binutils-gdb/tree/riscv-smcntrpmf)
 *   Tracking PR: [#133 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/133)
 *   Mailing List:
-    *   Not yet
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-September/129358.html) (2023-09-03)
 
 # Feature Description
 
