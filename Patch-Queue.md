@@ -14,6 +14,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
 *   [Extension: `Smcntrpmf`](./riscv_smcntrpmf) (Cycle and Instret Privilege Mode Filtering)
 *   [Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR Access)
+*   [Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
 *   [Fix: Add conflicting combination `E` and `H`](./riscv_ext_rve_h_fix)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
@@ -55,7 +56,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Draft Extension: `Smrnmi`](./riscv_smrnmi) (Resumable NMI)
 *   [Draft Extension: `Sspmp`](./riscv_sspmp) (SPMP - Supervisor-mode PMP)
 *   [Draft Extension: `Ssqosid`](./riscv_ssqosid) (Capacity and Bandwidth Controller QoS Register Interface)
-*   [Draft Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
 
 # Unratified (and to be changed significantly)
 
