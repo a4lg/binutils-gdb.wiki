@@ -1,0 +1,13 @@
+# Extension: `Smcntrpmf`
+
+*   Branch: [`riscv-smcntrpmf`](https://github.com/a4lg/binutils-gdb/tree/riscv-smcntrpmf)
+*   Tracking PR: [#133 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/133)
+*   Mailing List:
+    *   Not yet
+
+# Feature Description
+
+This branch adds now stable and approved `Smcntrpmf` extension defined by the RISC-V Cycle and Instret Privilege Mode Filtering specification.
+
+This is based on the specification version v1.0_rc1 (Frozen):
+<https://github.com/riscv/riscv-smcntrpmf/commit/32b752c40d59c1b5e95de83399c1f54be6669163>
