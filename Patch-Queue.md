@@ -13,7 +13,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
 *   [Extension: `Smcsrind` and `Sscsrind`](./riscv_smcsrind_sscsrind) (Indirect CSR Access)
-*   [Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
 *   [Disassembler: Core reorganization for Optimization (Batch 1)](./riscv_dis_opt1_req_reorganize)
 *   [Disassembler: Add overridable `priv-spec` and `arch` options](./riscv_dis_arch_priv_spec)
 *   [Disassembler: Core Optimization 1-1 (Hash table and Caching)](./riscv_dis_opt1_1_hashtable_and_caching)

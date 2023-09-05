@@ -123,6 +123,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Extension: `Zvfh` and `Zvfhmin`](./riscv_zvfh) (Vector FP16 Operations)
 *   [Extension: `Zvkt`](./riscv_zvkt) (Vector Data-Independent Execution Latency)
 *   [Extension: `Smcntrpmf`](./riscv_smcntrpmf) (Cycle and Instret Privilege Mode Filtering)
+*   [Extension: `Svadu`](./riscv_svadu) (Hardware Updating of PTE A/D Bits)
 *   [Extension: Make `XVentanaCondOps` instructions RV64-only](./riscv_ext_xventanacondops_xlen)
 *   [Fix: Add conflicting combination `E` and `H`](./riscv_ext_rve_h_fix)
 *   [Fix: Opcode entries of `vmsge{,u}.vx`](./riscv_opcode_fix_vmsge_vx)
