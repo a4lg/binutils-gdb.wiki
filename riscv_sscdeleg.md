@@ -9,7 +9,7 @@
 
 # Requires
 
-*   [Draft Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
+*   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 
 # Feature Description
 
