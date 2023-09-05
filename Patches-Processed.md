@@ -129,4 +129,4 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Fix: Make `fli.h` also available to `Zfa` + `Zvfh`](./riscv_zfa_fli_h_req)
 *   [GAS: Enable RVC when `Zca` is enabled via `.option arch`](./riscv_gas_option_arch_zca)
-*   ...and [2 commits to fix typos](./typo)
+*   ...and [3 commits to fix typos](./typo)
