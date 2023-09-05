@@ -5,6 +5,7 @@
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-July/128583.html) (2023-07-25)
     *   [PATCH v2](https://sourceware.org/pipermail/binutils/2023-August/129314.html) (2023-08-31)
+    *   [PATCH v3](https://sourceware.org/pipermail/binutils/2023-September/129396.html) (2023-09-05)
 
 # Feature Description
 
