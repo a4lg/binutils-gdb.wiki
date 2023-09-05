@@ -1,6 +1,7 @@
 # Fix: Add conflicting combination `E` and `H`
 
-*   Branch: [`riscv-ext-rve-h-fix`](https://github.com/a4lg/binutils-gdb/tree/riscv-ext-rve-h-fix)
+*   Status: Merged for Binutils 2.42
+*   Branch: [`riscv-ext-rve-h-fix`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-ext-rve-h-fix)
 *   Tracking PR: [#123 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/123)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128898.html) (2023-08-08)

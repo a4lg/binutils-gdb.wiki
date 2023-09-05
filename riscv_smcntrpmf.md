@@ -1,6 +1,8 @@
 # Extension: `Smcntrpmf`
 
-*   Branch: [`riscv-smcntrpmf`](https://github.com/a4lg/binutils-gdb/tree/riscv-smcntrpmf)
+*   Status: Merged for Binutils 2.42  
+    (with minor modifications as suggested by Nelson)
+*   Branch: [`riscv-smcntrpmf`](https://github.com/a4lg/binutils-gdb/tree/old/riscv-smcntrpmf)
 *   Tracking PR: [#133 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/133)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-September/129358.html) (2023-09-03)
