@@ -24,6 +24,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
 *   [Linker: Preparation for more generic linker relaxation (Batch 1)](./riscv_linker_relax_1)
+*   [Fix: Minor improvements to mapping symbol handling with dot suffix](./riscv_mapping_sym_dot_handling)
 
 ## Submitted (may withdraw or redesign significantly)
 
