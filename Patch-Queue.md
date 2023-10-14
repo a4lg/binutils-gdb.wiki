@@ -23,6 +23,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [GAS: Add `OP_P` to `.insn` directive](./riscv_gas_insn_opp)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
+*   [Linker: Preparation for more generic linker relaxation (1)](./riscv_linker_relax_1)
 
 ## Submitted (may withdraw or redesign significantly)
 
