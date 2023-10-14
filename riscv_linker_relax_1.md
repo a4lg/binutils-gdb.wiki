@@ -1,4 +1,4 @@
-# Linker: Preparation for more generic linker relaxation (1)
+# Linker: Preparation for more generic linker relaxation (Batch 1)
 
 *   Branch: [`riscv-linker-relax-1`](https://github.com/a4lg/binutils-gdb/tree/riscv-linker-relax-1)
 *   Tracking PR: [#134 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/134)
