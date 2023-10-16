@@ -9,6 +9,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 ## Submitted
 
 *   [ISA: ratified RV32E and RV64E](./riscv_rve) (GDB Part)
+*   [Extension: Version of `Zfa`](./riscv_zfa_ratified)
 *   [Extension: Complex implications](./riscv_ext_imply_complex) (such like `C` + `F` or `D`)
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
@@ -26,7 +27,6 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Linker: Preparation for more generic linker relaxation (Batch 1)](./riscv_linker_relax_1)
 *   [Linker: Strict relocation handling](./riscv_linker_reloc_strict_1)
 *   [Fix: Minor improvements to mapping symbol handling with dot suffix](./riscv_mapping_sym_dot_handling)
-
 ## Submitted (may withdraw or redesign significantly)
 
 *   [RISC-V: `Zfinx`-related fixes (2)](./riscv_float_combined_2)
