@@ -1,5 +1,6 @@
 # ISA: ratified RV32E and RV64E
 
+*   Status: Merged for Binutils 2.42 (GDB part is pending)
 *   Branch: [`riscv-rve`](https://github.com/a4lg/binutils-gdb/tree/riscv-rve)
 *   Tracking PR: [#110 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/110)
 *   Mailing List:

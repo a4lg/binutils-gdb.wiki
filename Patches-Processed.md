@@ -115,6 +115,7 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 
 ## Merged
 
+*   [ISA: ratified RV32E and RV64E](./riscv_rve) (Binutils Part)
 *   [Extension: `Zihintntl`](./riscv_zihintntl) (Non Temporal Locality Hint)
 *   [Extension: Code size reduction version 1.0.4-1](./riscv_zc_1.0.4_1_fixes)
 *   [Extension: Version of `Ztso`](./riscv_ztso_ver)

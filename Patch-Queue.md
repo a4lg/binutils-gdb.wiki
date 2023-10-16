@@ -8,7 +8,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 
 ## Submitted
 
-*   [ISA: ratified RV32E and RV64E](./riscv_rve)
+*   [ISA: ratified RV32E and RV64E](./riscv_rve) (GDB Part)
 *   [Extension: Complex implications](./riscv_ext_imply_complex) (such like `C` + `F` or `D`)
 *   [Extension: `Zicntr` and `Zihpm`](./riscv_zicntr_zihpm) (Hardware Performance Counters)
 *   [Extension: `Zce`](./riscv_zce) (Compressed instruction superset for embedded systems)
