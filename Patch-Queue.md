@@ -40,6 +40,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   Waiting for Some Prerequisites: [Disassembler: `RV32E` / `RV64E` support](./riscv_dis_rv32e)
 *   [Cleaning: BFD Tidying (Batch 1)](./riscv_bfd_tidying_1)
 *   [Extension: `Zacas`](./riscv_zacas) (Atomic CAS)
+*   [Extension: `Zabha`](./riscv_zabha) (Subword AMOs)
 
 # Proposed
 
