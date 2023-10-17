@@ -27,6 +27,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [Linker: Preparation for more generic linker relaxation (Batch 1)](./riscv_linker_relax_1)
 *   [Linker: Strict relocation handling](./riscv_linker_reloc_strict_1)
 *   [Fix: Minor improvements to mapping symbol handling with dot suffix](./riscv_mapping_sym_dot_handling)
+
 ## Submitted (may withdraw or redesign significantly)
 
 *   [RISC-V: `Zfinx`-related fixes (2)](./riscv_float_combined_2)
