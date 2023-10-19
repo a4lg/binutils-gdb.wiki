@@ -4,6 +4,7 @@
 *   Tracking PR: [#136 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/136)
 *   Mailing List:
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-October/129971.html) (2023-10-16)
+    *   [PATCH v2](https://sourceware.org/pipermail/binutils/2023-October/130048.html) (2023-10-19)
 
 
 # Issue Solved
@@ -11,6 +12,8 @@
 ## Background
 
 RISC-V BFD ELF handler has many relocation types but some of them are internal use only (must not be placed on either object file or resulting executable/shared library file).
+
+**WARNING**: Below is the description of the PATCH v1 and there are some changes in PATCH v2.
 
 
 ## PATCH 2/2
