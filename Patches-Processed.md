@@ -130,5 +130,6 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Fix: Opcode entries of `vmsge{,u}.vx`](./riscv_opcode_fix_vmsge_vx)
 *   [Fix: Make T-Head testing pattern more generic](./riscv_test_refine_thead_imm)
 *   [Fix: Make `fli.h` also available to `Zfa` + `Zvfh`](./riscv_zfa_fli_h_req)
+*   [Cleaning: Remove semicolons from `DECLARE_INSN` entries](./riscv_opcode_tidying_insn_semicolon)
 *   [GAS: Enable RVC when `Zca` is enabled via `.option arch`](./riscv_gas_option_arch_zca)
 *   ...and [3 commits to fix typos](./typo)
