@@ -132,4 +132,4 @@ For withdrawn / combined works, see [Patch Withdrawn](./Patches-Withdrawn).
 *   [Fix: Make `fli.h` also available to `Zfa` + `Zvfh`](./riscv_zfa_fli_h_req)
 *   [Cleaning: Remove semicolons from `DECLARE_INSN` entries](./riscv_opcode_tidying_insn_semicolon)
 *   [GAS: Enable RVC when `Zca` is enabled via `.option arch`](./riscv_gas_option_arch_zca)
-*   ...and [3 commits to fix typos](./typo)
+*   ...and [4 commits to fix typos](./typo)
