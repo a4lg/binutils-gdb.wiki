@@ -24,6 +24,7 @@ For works in the past, see [Patches Processed](./Patches-Processed).
 *   [GAS: Add `OP_P` to `.insn` directive](./riscv_gas_insn_opp)
 *   [Cleaning: Opcode Tidying (Batch 1)](./riscv_opcode_tidying_1)
 *   [Cleaning: Logic for State Enable extensions](./riscv_ext_refine_stateen) (remaining: 1 of 2)
+*   [Cleaning: Remove semicolons from `DECLARE_INSN` entries](./riscv_opcode_tidying_insn_semicolon)
 *   [Linker: Preparation for more generic linker relaxation (Batch 1)](./riscv_linker_relax_1)
 *   [Linker: Strict relocation handling](./riscv_linker_reloc_strict_1)
 *   [Fix: Minor improvements to mapping symbol handling with dot suffix](./riscv_mapping_sym_dot_handling)
