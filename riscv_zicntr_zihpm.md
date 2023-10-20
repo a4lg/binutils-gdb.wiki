@@ -7,7 +7,7 @@
 
 # Feature Description
 
-This patch adds support for two extensions, splitted from the RISC-V Unprivileged ISA version 2.2:
+This patch adds support for two extensions, split from the RISC-V Unprivileged ISA version 2.2:
 
 1.  `Zicntr`  
     Basic hardware performance counters
