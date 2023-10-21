@@ -4,6 +4,7 @@
 *   Tracking PR: [#102 (view Pull Request and Diff)](https://github.com/a4lg/binutils-gdb/pull/102)
 *   Mailing List:
     *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128895.html) (2023-08-08)
+    *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-October/130091.html) (2023-10-21)
 
 # Feature Description
 
