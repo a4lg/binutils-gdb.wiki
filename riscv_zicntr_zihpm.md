@@ -5,6 +5,7 @@
 *   Mailing List:
     *   [RFC PATCH v1](https://sourceware.org/pipermail/binutils/2023-August/128895.html) (2023-08-08)
     *   [PATCH v1](https://sourceware.org/pipermail/binutils/2023-October/130091.html) (2023-10-21)
+    *   [PATCH v2](https://sourceware.org/pipermail/binutils/2023-October/130093.html) (2023-10-21)
 
 # Feature Description
 
